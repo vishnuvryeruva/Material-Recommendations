@@ -1,0 +1,5776 @@
+[
+  {
+    "material_group": "SPARES",
+    "group_name": "SPARES PARTS",
+    "count": 48685,
+    "sample_descriptions": [
+      "BEARING WITH PILLOW BLOCK SET",
+      "WIPER MOTOR",
+      "4 MODULE SWITCH BOX",
+      "Bearings",
+      "CARBON BUSH SET"
+    ]
+  },
+  {
+    "material_group": "PIPE&FITT",
+    "group_name": "PIPES & PIPE FITTING",
+    "count": 21072,
+    "sample_descriptions": [
+      "RUBBER GASKET UPVC 110MM",
+      "RUBBER GASKET DI 200MM",
+      "BEND,PIPE;REF:12510008573,30DEG",
+      "DI GASKET RINGS 250MM",
+      "RUBBER GASKET DI 800 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0326",
+    "group_name": "MAT0326",
+    "count": 20150,
+    "sample_descriptions": [
+      "D-SHACKLE;SZ:20MM",
+      "5 TON CAPACITY X 6 MTR LONG WEB SLNG",
+      "FUEL COCK;REF:8.37.901.1",
+      "54.27.01.08 DOWL PIN",
+      "FLOW PIPE LOCK;REF:99DE0743"
+    ]
+  },
+  {
+    "material_group": "MAT0330",
+    "group_name": "MAT0330",
+    "count": 13749,
+    "sample_descriptions": [
+      "CO2 REGULATOR DOUBLE GAUGE",
+      "TIMING COVER PACKING",
+      "Belt-Lifting-2Ton x 6mtr",
+      "HOSE;HYDRAULIC,OEM:VOE11114735,VOLVO",
+      "KIT;REPLACEMENT,REF:64125017009"
+    ]
+  },
+  {
+    "material_group": "MAT0467",
+    "group_name": "MAT0467",
+    "count": 9626,
+    "sample_descriptions": [
+      "4 PANEL HIGH G SHAKER DERRICK HYPERPOOL",
+      "4 PANEL HIGH G MUD CLEANER DERRICK HYPER",
+      "C2AR3 RECEPTICLE FOR 40HP MOTOR-47605280",
+      "C2AR3 MUD TANK AREA LIGHT -47605289",
+      "C2AR3 ELCB FOR MAST LIGHT -47605288"
+    ]
+  },
+  {
+    "material_group": "MAT0073",
+    "group_name": "MAT0073",
+    "count": 9097,
+    "sample_descriptions": [
+      "BOLT,ANCHOR;SZ:M12X200MM",
+      "H.T BOLT, NUT WITH WASHER M28 X 100MM",
+      "MS BOLT & NUT, PLAIN WASHER M20 X 200MM",
+      "BOLT;WHEEL,REAR,REF:439010296",
+      "BOLT - 18 X 110MM"
+    ]
+  },
+  {
+    "material_group": "ELEC MAT",
+    "group_name": "ELECTRICAL MATERIALS",
+    "count": 6368,
+    "sample_descriptions": [
+      "SOCKET;6A,5PIN",
+      "Box Switch-8 Module",
+      "Box-Switch-6 Module",
+      "Switches-6Amp",
+      "Switches-16Amp"
+    ]
+  },
+  {
+    "material_group": "MAT0323",
+    "group_name": "MAT0323",
+    "count": 6278,
+    "sample_descriptions": [
+      "TRACTOR TRALLY",
+      "BOLT;ALLEN,SZ:M10X35MM",
+      "Mobile Cascad TATA RAMA4.5KWL",
+      "Mobile Cascad TATA EKC4.5KWL",
+      "Mobile Cascad EICHER RAM4.5KWL"
+    ]
+  },
+  {
+    "material_group": "MAT0327",
+    "group_name": "MAT0327",
+    "count": 5839,
+    "sample_descriptions": [
+      "DISC INSULATOR 160KN",
+      "DISC INSULATOR;120KN",
+      "RIGID SPACER FOR MOOSE",
+      "REPAIR SLEEVE FOR E/W",
+      "Contactor-Power-12 A 230 AC"
+    ]
+  },
+  {
+    "material_group": "CAP001",
+    "group_name": "CAP001",
+    "count": 5577,
+    "sample_descriptions": [
+      "MIXER GRINDER",
+      "2BURNER INDUCTION & LPG STOVE",
+      "DESKTOP COMPUTER SET",
+      "6 SEATER DINING TABL-64817",
+      "FILING CABINET"
+    ]
+  },
+  {
+    "material_group": "MAT0324",
+    "group_name": "MAT0324",
+    "count": 5410,
+    "sample_descriptions": [
+      "LOADER TUBE NALLI",
+      "LOADER TEETH",
+      "LOADER PIN",
+      "FLANGE;PN:484731,D60F/AGITATOR MOUNT",
+      "SHELL CUP BODY 210/55/30 - 10014012"
+    ]
+  },
+  {
+    "material_group": "MAT0347",
+    "group_name": "MAT0347",
+    "count": 5082,
+    "sample_descriptions": [
+      "ROTARY HAMMER DRILL MACHINE;GBH2-26E,2KG",
+      "DRILLING MACHINE BIG",
+      "CUB MAGNETIC DRILLING MACHINE",
+      "TRIDENT MAGNETIC DRILLING MACHINE",
+      "CUB AUTO MAGNETIC DRILLING MACHINE"
+    ]
+  },
+  {
+    "material_group": "MAT0333",
+    "group_name": "MAT0333",
+    "count": 4865,
+    "sample_descriptions": [
+      "MS CONCENTRI REDUCER-57018",
+      "Cap-End-4\" S-40",
+      "Socket-3\"-MS",
+      "MS SLUICE GATES 100MM X 600 MM",
+      "Elbow-MS-90 Degress-3\""
+    ]
+  },
+  {
+    "material_group": "MAT0155",
+    "group_name": "MAT0155",
+    "count": 4724,
+    "sample_descriptions": [
+      "Sleeve-6625-17/1K Dirax",
+      "FLANGE ASTM A105- 90-62634",
+      "FLANGE ASTM A105- 90-62636",
+      "FLANGE ASTM A105-600-62639",
+      "FLANGE ASTM A105- 30-62642"
+    ]
+  },
+  {
+    "material_group": "STR STEEL",
+    "group_name": "STR STEEL",
+    "count": 3801,
+    "sample_descriptions": [
+      "HR COIL 8 X 1000 MM IS 2062 E250 BR",
+      "HR COIL 8 X 1980 MM IS 2062 E250 BR",
+      "HR COIL 14 X 1980 MM IS 2062 E250 BR",
+      "HR COIL 14.60 X 1400 MM",
+      "HR COIL 8 X 1250 MM IS 2062 E250 BR"
+    ]
+  },
+  {
+    "material_group": "MAT0015",
+    "group_name": "MAT0015",
+    "count": 3493,
+    "sample_descriptions": [
+      "MS PLATES 10MM",
+      "MS PLATE B CLASS",
+      "MS PLATES - 25 MM THICK   350 MM",
+      "MS PLATE 5X1500X3000MM",
+      "PLATES"
+    ]
+  },
+  {
+    "material_group": "MAT0334",
+    "group_name": "MAT0334",
+    "count": 3103,
+    "sample_descriptions": [
+      "HOSE JCB",
+      "FORK TUBE FOR CAMPER",
+      "MOUNTING FLANGE - 80003074",
+      "PROPELLER SHAFT FLANGE TATA608/709",
+      "45 DEG PIPE BEND;REF:10004581"
+    ]
+  },
+  {
+    "material_group": "MAT0147",
+    "group_name": "MAT0147",
+    "count": 3040,
+    "sample_descriptions": [
+      "600MM DI FLANGE SPIGOT PN16",
+      "DID/S BRANCH FLANGE -57589",
+      "DI 150MM K7 SOCKET&SPIGOT PIPE",
+      "DI PIPE 125MM K7",
+      "DI BEND 100MM X 22 1/2DEG"
+    ]
+  },
+  {
+    "material_group": "FASTENERS",
+    "group_name": "FASTENERS",
+    "count": 3038,
+    "sample_descriptions": [
+      "CONE;ANCHOR,REF:12DP13",
+      "MS ANCHOR FOUNDATION-69216",
+      "MS STUDS 16 MM X 75 MM",
+      "ATB M16X75",
+      "ATB M16X80"
+    ]
+  },
+  {
+    "material_group": "MECH HARD",
+    "group_name": "MECHANICALHARDWARE",
+    "count": 2968,
+    "sample_descriptions": [
+      "Wheels-Grinding-AG7",
+      "CARBON BRUSH HOLDER",
+      "NUT & BOLTS ( ALL SIZES )",
+      "BOLT NUT 3/4 X 5\"",
+      "Wheel-Buffing"
+    ]
+  },
+  {
+    "material_group": "VALVES",
+    "group_name": "VALVES",
+    "count": 2663,
+    "sample_descriptions": [
+      "50 MM BRASS BALL VALVE",
+      "Valve-Ball-1\"",
+      "Valve-Ball-1/2\"",
+      "BALL VALVE 2INCH",
+      "BALL VOLVE 2 \""
+    ]
+  },
+  {
+    "material_group": "MAT0090",
+    "group_name": "MAT0090",
+    "count": 2455,
+    "sample_descriptions": [
+      "Try Square-12\"",
+      "HAMMER  5 LB",
+      "BENCH VISE 2 1/4\"",
+      "Plier-Cutting",
+      "DE SPANNER  8 - 9"
+    ]
+  },
+  {
+    "material_group": "TOOL&TACK",
+    "group_name": "TOOLS & TACKLES",
+    "count": 2394,
+    "sample_descriptions": [
+      "LIFTING V-BELT  (6MTR X 5MT )",
+      "CROW BAR 32 MM",
+      "NAIL PULLER HAMMER",
+      "TROWEL;THAPI,SZ:3IN",
+      "SPIRIT LEVEL;SZ:300MM"
+    ]
+  },
+  {
+    "material_group": "MAT0283",
+    "group_name": "MAT0283",
+    "count": 2368,
+    "sample_descriptions": [
+      "INTERNAL CIRCLIP - B 72",
+      "HOT CRANE WITH RAIL -55391",
+      "MS MONORAIL BEND 90DEG LENGH-250MM/500MM",
+      "DOUBLE WHEEL TRAILING CARRIAGE ASSEMBLY",
+      "EOT,S-GIRDER LINEAR,S-4.4M,L-13.0M,H-5.0"
+    ]
+  },
+  {
+    "material_group": "MAT0390",
+    "group_name": "MAT0390",
+    "count": 2352,
+    "sample_descriptions": [
+      "2\" BLIND FLANGE FB-15A-105NG",
+      "2\" BLIND FLANGE FB-15C-105N",
+      "2\" BLIND FLANGE FB-15C-105NG",
+      "2\" BLIND FLANGE FB-15C-105N-IBR",
+      "2\" BLIND FLANGE FB-15C-LF2"
+    ]
+  },
+  {
+    "material_group": "MAT0003",
+    "group_name": "MAT0003",
+    "count": 2251,
+    "sample_descriptions": [
+      "PVC COLLER 6INCH",
+      "Pipe-Connection-24\"-PVC",
+      "CPVC MAPT - 3/4 IN",
+      "CI MANHOLE COVER 300 X 300 MM",
+      "TAFLON TAPE"
+    ]
+  },
+  {
+    "material_group": "MAT0343",
+    "group_name": "MAT0343",
+    "count": 2057,
+    "sample_descriptions": [
+      "DG SET LT PANEL",
+      "DG SET CONTROL RELAY",
+      "DC TACHOGENERATOR - E SM60, 30VDC",
+      "MANDATORY SPARES FOR 250KVA DG SET",
+      "DG SET PANELS"
+    ]
+  },
+  {
+    "material_group": "MAT0320",
+    "group_name": "MAT0320",
+    "count": 2056,
+    "sample_descriptions": [
+      "VALVE ASSEMBLY;OEM:7022155400,KOMATSU",
+      "VALVE BODY;OEM:3115098280,ATLAS COPCO",
+      "VALVE;COMPLETE,REF:3131001080",
+      "VALVE;OEM:VOE 14562315,VOLVO",
+      "VALVE,CONTROL;REF:VOE 11024922/15170348"
+    ]
+  },
+  {
+    "material_group": "MAT0388",
+    "group_name": "MAT0388",
+    "count": 1778,
+    "sample_descriptions": [
+      "2\" 45\u00c3\u201a\u00c2\u00ba ELBOW LTE-3-105NG FITTINGS",
+      "2\" 45\u00c3\u201a\u00c2\u00ba ELBOW LW-XS-234B FITTINGS",
+      "2\" 45\u00c3\u201a\u00c2\u00ba ELBOW LW-XS-234B-IBR FITTINGS",
+      "2\" 45\u00c3\u201a\u00c2\u00ba ELBOW LW-XS-WPL6 FITTINGS",
+      "3\" 45\u00c3\u201a\u00c2\u00ba ELBOW LW-STD-234B FITTINGS"
+    ]
+  },
+  {
+    "material_group": "RIGS",
+    "group_name": "RIGS",
+    "count": 1742,
+    "sample_descriptions": [
+      "DI7525048016,M30 FLAT WASHER NORD-LOCK",
+      "DI7530001047, TESTERS",
+      "DI7528001064 LUBRICATION ELECTRIC PUMP",
+      "PISTION SET 4 1/2 FOR 12T-1600MUD PUMP",
+      "6ES71556AU010CN0-INTERFACE MODULE"
+    ]
+  },
+  {
+    "material_group": "MAT0011",
+    "group_name": "MAT0011",
+    "count": 1735,
+    "sample_descriptions": [
+      "GASKET;REF:V16160060",
+      "GASKET;REF:50.01333.0",
+      "RUBBER GASKET UPVC 125MM",
+      "RUBBER GASKET UPVC 160MM",
+      "RUBBER GASKET UPVC 250MM"
+    ]
+  },
+  {
+    "material_group": "MAT0092",
+    "group_name": "MAT0092",
+    "count": 1682,
+    "sample_descriptions": [
+      "SANDING DISC 120 GRIT X 102 MM",
+      "BENCH WISE 8\"",
+      "Wheel Grinding 4\"",
+      "INSERT PLATES DOUBLE HOOK",
+      "INSERT PLATES SINGLE HOOK"
+    ]
+  },
+  {
+    "material_group": "MAT0041",
+    "group_name": "MAT0041",
+    "count": 1482,
+    "sample_descriptions": [
+      "DEEP GRROVE BALL BERING",
+      "BALL BEARING 54.31.01.02",
+      "BEARING;BALL,REF:54310109",
+      "BALL BEARING 54.31.01.10",
+      "BEARING  60 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0280",
+    "group_name": "MAT0280",
+    "count": 1427,
+    "sample_descriptions": [
+      "24024CC/W33C3S1 (22224R)-",
+      "CONTRACTOR;REF:80400090",
+      "ACTUATOR;REF:CP-126",
+      "CENTRAL ARM SMALL",
+      "CONNECTOR;REF:1600V/50A"
+    ]
+  },
+  {
+    "material_group": "MAT0336",
+    "group_name": "MAT0336",
+    "count": 1425,
+    "sample_descriptions": [
+      "FILTER TRANS OIL",
+      "FUEL FILTER  ELEMENT 06.474.50.0.00",
+      "FILTER,OIL;REF:2654408,LUB",
+      "FILTER,ELEMENT;REF:SPY.2026.001",
+      "FILTER,OIL;REF:F4000100"
+    ]
+  },
+  {
+    "material_group": "MAT0153",
+    "group_name": "MAT0153",
+    "count": 1420,
+    "sample_descriptions": [
+      "SS 304 FLANGE ,150# - 2 1/2\" NB",
+      "SS X NIPPLE(1 INCH X-38255",
+      "SS PEEK SEAT SEAL KI-66088",
+      "Ball-Steel",
+      "Dummy-20mm-SS"
+    ]
+  },
+  {
+    "material_group": "MAT0116",
+    "group_name": "MAT0116",
+    "count": 1418,
+    "sample_descriptions": [
+      "SEAL,OIL;REF:T1024801",
+      "OIL SEAL FOR STEERING",
+      "KIT,SEAL;REF:285000675,F/GEAR",
+      "SEAL;SHAFT,REF:449000421",
+      "SEAL;OEM:40/303398,JCB"
+    ]
+  },
+  {
+    "material_group": "MAT0276",
+    "group_name": "MAT0276",
+    "count": 1387,
+    "sample_descriptions": [
+      "ELECTRICAL INSULATIO-40165",
+      "Strip-Weather-VOE 14880437",
+      "NOSE MASK-FILTER TYPE",
+      "Speed Breaker-500L x 400W x50H mm-Rubber",
+      "EQ TO KIT BN80 TORCH KIT"
+    ]
+  },
+  {
+    "material_group": "MAT0325",
+    "group_name": "MAT0325",
+    "count": 1353,
+    "sample_descriptions": [
+      "Filter-Tea-SS",
+      "SPRING ONIONS",
+      "PLASTIC SEAL WRAP",
+      "Dustbins",
+      "Glass-Tea-Steel"
+    ]
+  },
+  {
+    "material_group": "MAT0109",
+    "group_name": "MAT0109",
+    "count": 1314,
+    "sample_descriptions": [
+      "PANEL BOARD WITH ACCESSORIES",
+      "RELAY VEALVE - 272010005",
+      "S/A OF RELAY BRKT ON-3093",
+      "RELAY;REF:22216610",
+      "RELAY - 3217966602"
+    ]
+  },
+  {
+    "material_group": "MAT0130",
+    "group_name": "MAT0130",
+    "count": 1307,
+    "sample_descriptions": [
+      "Angle-60 x 60 x 6mm-MS",
+      "MS ANGLE 110 X 110 X 12MM",
+      "MS ANGLE, GR.E250  - 130 X 130 X 12 MM",
+      "65 X 65 X 6MM  ANGLERS",
+      "MS ANGLE, GR.E250  - 200 X 200 X 20 MM"
+    ]
+  },
+  {
+    "material_group": "C.BILLING",
+    "group_name": "CLIENT BILLING",
+    "count": 1296,
+    "sample_descriptions": [
+      "HYDRAULIC HOIST",
+      "MAIN CONTROL PANEL",
+      "EYE END BEARING",
+      "GATE POSITION SENSOR",
+      "ILLUMINATION LAMPS"
+    ]
+  },
+  {
+    "material_group": "MAT0156",
+    "group_name": "ROUNDS STRUCTURE STEEL",
+    "count": 1240,
+    "sample_descriptions": [
+      "Rod-MS",
+      "MS ROUND BAR 90MM",
+      "ROUND BARS 20MM",
+      "MS ROUNDS",
+      "MS SQ RODS 10MM"
+    ]
+  },
+  {
+    "material_group": "MAT0466",
+    "group_name": "MAT0466",
+    "count": 1229,
+    "sample_descriptions": [
+      "DI7526029015,GRATING L2700 X W920 XT30MM",
+      "DI7526029016,GRATING L1000X W550 XT30MM",
+      "DI7526029017,GRATING L700 X W220 XT30MM",
+      "SHORT RADIUS, SWIVEL JOINT FIG 602, 2FT",
+      "SHORT RADIUS,SWIVEL JOINT FIG 602, 1.5FT"
+    ]
+  },
+  {
+    "material_group": "MAT0322",
+    "group_name": "MAT0322",
+    "count": 1201,
+    "sample_descriptions": [
+      "Disk-Flap-AG4 4\" x 5/8\" x 60 Grit",
+      "Screen Wash-50 990J0M999H2 260",
+      "Pad Pedal S055943028",
+      "Diaphragms-Carburator-3874998",
+      "Mirro-Interior-WA9069220"
+    ]
+  },
+  {
+    "material_group": "PACK&JOIN",
+    "group_name": "PACKING & JOINTINGS",
+    "count": 1182,
+    "sample_descriptions": [
+      "GASKET;RUBBER,SZ:6MM",
+      "RUBBER GASKET DI 350MM",
+      "RUBBER GASKET DI 400MM",
+      "RUBBER GASKET DI 450MM",
+      "RUBBER GASKET DI 100MM"
+    ]
+  },
+  {
+    "material_group": "MAT0101",
+    "group_name": "MAT0101",
+    "count": 1181,
+    "sample_descriptions": [
+      "HPSV FLOOD LIGHT FIT-4752",
+      "BULB - 11716829",
+      "BULB - 55000041",
+      "FLOOD LIGHT WITH CON-13053",
+      "FLOOD LIGHT COMPLETE-25309"
+    ]
+  },
+  {
+    "material_group": "MAT0317",
+    "group_name": "MAT0317",
+    "count": 1168,
+    "sample_descriptions": [
+      "C2AR5 STRINGER SECTION 2",
+      "AIR COMPRESSOR HEAD - 408010141",
+      "COMPRESSOR HOSE PIPE - 1/4IN",
+      "ASSLY COMPRESSOR BRACKET",
+      "AIR COMPRESSOR B/PLT MODEL-2340 X 3 WIT"
+    ]
+  },
+  {
+    "material_group": "MAT0161",
+    "group_name": "MAT0161",
+    "count": 1161,
+    "sample_descriptions": [
+      "150 MM DI GATE VALVE WITH FLANGE SET",
+      "50 MM BRASS GATE VALVE",
+      "GATE VALVE SCREW END 1 IN",
+      "GATE VALVE SCREWD 1/2 IN",
+      "GATE VALVE SCREW END 1 1/2 IN"
+    ]
+  },
+  {
+    "material_group": "MAT0262",
+    "group_name": "MAT0262",
+    "count": 1140,
+    "sample_descriptions": [
+      "GRIZZLY BARS 200 TPH",
+      "VSI TOP LINER MOTHER PLATE 200 TPH",
+      "ROTOR LOCKING PLATE VSI840",
+      "STAR DELTA TIMMER 240V DC",
+      "RIB LINER FOR CONE CRUSHER BOTTOM BODY"
+    ]
+  },
+  {
+    "material_group": "MAT0344",
+    "group_name": "MAT0344",
+    "count": 1099,
+    "sample_descriptions": [
+      "32A4POLE ELCB 30MA",
+      "MCCB 100 AMPS",
+      "MCCB 63 AMPS",
+      "RCCB - 40 A 4 POLE (100 MA)",
+      "MCCB 200 AMPS 3POLE"
+    ]
+  },
+  {
+    "material_group": "MAT0115",
+    "group_name": "MAT0115",
+    "count": 1027,
+    "sample_descriptions": [
+      "O-RING;REF:0663214501,SZ:89.1X5.7MM,90SH",
+      "O-RING;REF:CHS 0112018",
+      "O-RING;OEM:CHS0112060",
+      "O-RING;OEM:CHS0113065,BEML",
+      "O-RING;OEM:CHS0172090,BEML"
+    ]
+  },
+  {
+    "material_group": "MAT0026",
+    "group_name": "MAT0026",
+    "count": 995,
+    "sample_descriptions": [
+      "Paint-Epoxy-Part A",
+      "GREY BASE",
+      "ZP PRIMER RED",
+      "Z P PRIMER GREY",
+      "CEEKOLACK INSULATING VARNISH"
+    ]
+  },
+  {
+    "material_group": "FAB MATRL",
+    "group_name": "FABRICATED MATERIALS",
+    "count": 959,
+    "sample_descriptions": [
+      "1806-C-001 COLUMN INTERNALS",
+      "1806-C-002 COLUMN INTERNALS",
+      "1806-C-003 A COLUMN INTERNALS",
+      "1806-C-003 B COLUMN INTERNALS",
+      "1806-C-001 COLUMN"
+    ]
+  },
+  {
+    "material_group": "MAT0166",
+    "group_name": "MAT0166",
+    "count": 938,
+    "sample_descriptions": [
+      "CI FULCRUM BRKT ZF9S1110GB,REF:602090000",
+      "CI FLANGE END SWING -49044",
+      "C.I.DETACHABLE JOINT 315 MM",
+      "CID JOINTS 280MMM DIA",
+      "BEND CI 700MMX90 DEG"
+    ]
+  },
+  {
+    "material_group": "MAT0418",
+    "group_name": "PUMPS",
+    "count": 910,
+    "sample_descriptions": [
+      "1806-P-001 A/B PUMPS",
+      "1806-P-002 A/B PUMPS",
+      "1806-P-003 A/B PUMPS",
+      "1806-P-004 A/B PUMPS",
+      "1806-P-005 A/B PUMPS"
+    ]
+  },
+  {
+    "material_group": "MAT0049",
+    "group_name": "MAT0049",
+    "count": 853,
+    "sample_descriptions": [
+      "ROTOR COMPLETE G702TE",
+      "HOLDER;DIFFUSER,REF:16001130,G502T",
+      "DIFFUSER RING;REF:17000280",
+      "SPACER;REF:60007140,F/GLAND",
+      "STEERING PUMP ADAPTOR (SMALL)"
+    ]
+  },
+  {
+    "material_group": "MAT0300",
+    "group_name": "MAT0300",
+    "count": 801,
+    "sample_descriptions": [
+      "TWO WHEELER TUBE",
+      "TUBES",
+      "TUBELIGHT STARTER - 40W",
+      "TUBE 2.75 X 18",
+      "FLAP - 11.00 X 20"
+    ]
+  },
+  {
+    "material_group": "MAT0460",
+    "group_name": "MAT0460",
+    "count": 778,
+    "sample_descriptions": [
+      "INSTALLATION OF D. T. CONE",
+      "INSTALLATION OF D. T. CONE (LOOSE ITEMS)",
+      "INSTALLATION OF D. T. BEND LINER",
+      "D. T. BEND LINER (LOOSE ITEMS)",
+      "EMBEDMENTS & PIPES IN FIRST STAGE-SHOP"
+    ]
+  },
+  {
+    "material_group": "WELD ACC",
+    "group_name": "ELECTRODES & WELDING",
+    "count": 711,
+    "sample_descriptions": [
+      "CUTTING SCISSOR",
+      "CUTTING NOZZLE;B-TY,SZ:3/64IN",
+      "CUTTING NOZZLE",
+      "LPG REGLUATOR",
+      "CUTTING NOZZLE 1/16"
+    ]
+  },
+  {
+    "material_group": "TRANS&SUB",
+    "group_name": "TRANSMISSION & SUBST",
+    "count": 701,
+    "sample_descriptions": [
+      "ACSR MOOSE CONDUCTOR",
+      "SINGLE SUSPENSION IN-1062",
+      "MID SPAN JOINT FOR E/W",
+      "OPGW 24 FIBRE OPGW -24 B1-80(83.9:43.0)",
+      "TENDION SETS FOR OPGW"
+    ]
+  },
+  {
+    "material_group": "CAP004",
+    "group_name": "CAP004",
+    "count": 694,
+    "sample_descriptions": [
+      "MOBILE PHONE",
+      "CPU",
+      "Monitor",
+      "D LINK MODULE SMDEM 310GT",
+      "NETWORK RACK 6U"
+    ]
+  },
+  {
+    "material_group": "MAT0273",
+    "group_name": "MAT0273",
+    "count": 690,
+    "sample_descriptions": [
+      "Kit-Oil Spillage",
+      "SERVO SUPER MULTI GRD 20 W40",
+      "SERVO GEAR HP90",
+      "SERVO PREMIMUM CF415W40",
+      "SERVO S.MG 20W40"
+    ]
+  },
+  {
+    "material_group": "MAT0046",
+    "group_name": "MAT0046",
+    "count": 677,
+    "sample_descriptions": [
+      "PUMP;CENTRIFUGAL,S101-P-1701 A",
+      "CENTRIFUGAL PUMP MOD-27387",
+      "LINERS STD MK-25 - 167068",
+      "DE COMPRESSION LEVER ASSY - D40580",
+      "FLOOT ASSY MK-25 - 163171"
+    ]
+  },
+  {
+    "material_group": "MAT0060",
+    "group_name": "MAT0060",
+    "count": 677,
+    "sample_descriptions": [
+      "COLLAR;PVC,REF:2683102020",
+      "Gland-Shroud-LSF-16MM-PVC",
+      "Gland-Shroud-LSF-19MM-PVC",
+      "Gland-Shroud-LSF-25MM-PVC",
+      "Adaptor-Water"
+    ]
+  },
+  {
+    "material_group": "MAT0098",
+    "group_name": "MAT0098",
+    "count": 672,
+    "sample_descriptions": [
+      "GLAND;CABLE,BASE,REF:23502721",
+      "GLAND,CABLE;REF:66009300,W/GRIP",
+      "GLAND,CABLE;W/GRIP,REF:005025029",
+      "GLAND,CABLLE;W/GRIP,REF:66009300",
+      "GLAND;CABLE,BASE,REF:23500921"
+    ]
+  },
+  {
+    "material_group": "MAT0288",
+    "group_name": "MAT0288",
+    "count": 654,
+    "sample_descriptions": [
+      "SET COMPLETE - 3128313524",
+      "1838 MINOR OVERHAUL KIT - 3115923890",
+      "2238 MAJOR OVERHAUL KIT - 3115916791",
+      "2238 MAJOR OVERHAUL KIT - 3115916792",
+      "KIT MOTOR COUPLING-9718004100"
+    ]
+  },
+  {
+    "material_group": "MAT0082",
+    "group_name": "MAT0082",
+    "count": 642,
+    "sample_descriptions": [
+      "SCREW CLAMP - 0347610500",
+      "CLAMP;OEM:VOE 1542778,VOLVO",
+      "CLAMP;OEM:VOE 14881234,VOLVO",
+      "CLAMP;CABLE,REF:08502221",
+      "CLAMP;REF:278609134204,F/PIPE"
+    ]
+  },
+  {
+    "material_group": "MAT0128",
+    "group_name": "MAT0128",
+    "count": 629,
+    "sample_descriptions": [
+      "Spray-Air",
+      "Poison-Grass",
+      "NATURAL GAS ODORISIN-62497",
+      "JAR;MEASURMENT",
+      "BOTTLE;REAGENT,SZ:250ML"
+    ]
+  },
+  {
+    "material_group": "MAT0070",
+    "group_name": "MAT0070",
+    "count": 625,
+    "sample_descriptions": [
+      "NITRILE RUBBER 16MM DIA",
+      "NITRILE RUBBER 20MM DIA",
+      "NITRILE RUBBER CORD 14 MM",
+      "HTLP-W SLEEVE 80\"",
+      "HT RUBBER CORD - 100 X 80 MM,HARD.65-70A"
+    ]
+  },
+  {
+    "material_group": "MAT0345",
+    "group_name": "MAT0345",
+    "count": 624,
+    "sample_descriptions": [
+      "STEEL CUTTING MACHINE SPRING",
+      "EIGHTH LEAF90X13X100-2886",
+      "SPRING,LEAF;REF:430010019",
+      "WASHER;SPRING,REF:900060000,M6",
+      "RETURN SPRING BRAKE SHOE;REF:437010072"
+    ]
+  },
+  {
+    "material_group": "MAT0095",
+    "group_name": "MAT0095",
+    "count": 600,
+    "sample_descriptions": [
+      "CABLE ASSEMBLY;THRTLE CNTL;REF:133090044",
+      "Cable-Wire-10sqmm(10 Pair)",
+      "CABLE;ARMD,CU,SZ:25MM2X4C,A2XFYALO",
+      "3CX4 SUBMIRSIBLE CABLE",
+      "FLEXBLE ALUMINUM CABLE  2.5 SQ X 2 CORE"
+    ]
+  },
+  {
+    "material_group": "MAT0302",
+    "group_name": "MAT0302",
+    "count": 599,
+    "sample_descriptions": [
+      "SMPS;REF:SG526387,24V,20AMP",
+      "CHUTE SUPPORT - 373.317",
+      "SOLENOID COIL 12V - 245363007",
+      "GROUTING PUMP NOZZLE 12 MM",
+      "THERMO PROBE 25,REF:453554"
+    ]
+  },
+  {
+    "material_group": "MAT0129",
+    "group_name": "MAT0129",
+    "count": 575,
+    "sample_descriptions": [
+      "SECURITY STAMPS",
+      "Tags-Cable",
+      "WEIGHING MACHINE 100KG",
+      "BOX FILE",
+      "Envelopes"
+    ]
+  },
+  {
+    "material_group": "MAT0157",
+    "group_name": "MAT0157",
+    "count": 566,
+    "sample_descriptions": [
+      "ALUM.BRONZE BUSH ID89 X OD121 X 91 MM L",
+      "BUSH,ALU.BRONZE,AB1,IS305,OD92XID68X82L",
+      "BUSH,ALU.BRONZE,AB1,IS305,OD82XID58X73L",
+      "PB BUSH 210 X 175 X 190 MM",
+      "PB BUSH 75 X 60 X 110 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0154",
+    "group_name": "MAT0154",
+    "count": 565,
+    "sample_descriptions": [
+      "THREE WAY TAP",
+      "DISC 21 DIN - 60093475",
+      "ELEMENT-O2645408",
+      "CATCHER 12MM",
+      "CATCHER 10 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0057",
+    "group_name": "MAT0057",
+    "count": 561,
+    "sample_descriptions": [
+      "TEE;GI,FEMALE THREADED,SZ:75X25 MM",
+      "GI HEAVY PIPE WITH SOCKET 4\"",
+      "PLUG;GI MALE THREAD,REF:60076682,DIN 50",
+      "GI COLOR COATED SHEETS",
+      "Pipe-B Class 15mm-GI-Jindal"
+    ]
+  },
+  {
+    "material_group": "PAINTS",
+    "group_name": "PAINTS",
+    "count": 561,
+    "sample_descriptions": [
+      "TUFFKOTE HIGH BUILD BITUMEN BLACK PAINT",
+      "POWERCRETE R150 - PART A",
+      "POWERCRETE R150 - PART B",
+      "SPEED DRYN MIX-PAINT -VINTAGE STUCCO",
+      "POLYURETHANE FINISH PAINT"
+    ]
+  },
+  {
+    "material_group": "MAT0123",
+    "group_name": "MAT0123",
+    "count": 558,
+    "sample_descriptions": [
+      "MS SHEET 1250X2500X2MM",
+      "MS SHEET 1250X2500X3.15MM",
+      "MS SHEET 1.5MM",
+      "HR SHEET 4MM",
+      "Sheet-3.15-MS"
+    ]
+  },
+  {
+    "material_group": "MAT0172",
+    "group_name": "MAT0172",
+    "count": 554,
+    "sample_descriptions": [
+      "WOODEN LADER  12  IN",
+      "WOODEN RUNNER 2 IN X 3 IN X 8 FT",
+      "WOODEN RUNNER 1.5 IN X 3 IN X 8 FT",
+      "WOODEN RUNNERS 8F X 3.5I X 2.5 I",
+      "THICK PLYWOOD SHEET 2MM"
+    ]
+  },
+  {
+    "material_group": "MAT0091",
+    "group_name": "MAT0091",
+    "count": 549,
+    "sample_descriptions": [
+      "VERNIER CALIPER  200 MM",
+      "VERNIER CALIPERS 0-200MM",
+      "WATER LEVEL CONTROLLER",
+      "VERNIER CALIPER;SZ:200MM",
+      "TANK LEVEL GUAGE;REF:MFL-1000,10MTR"
+    ]
+  },
+  {
+    "material_group": "MAT0319",
+    "group_name": "MAT0319",
+    "count": 533,
+    "sample_descriptions": [
+      "Metal-40mm",
+      "Elbow-1/2\"",
+      "Elbow Socket Forged Weld A105 1\",#300",
+      "Elbow 2\"",
+      "CARRIER JUMBO HYDRAULIC PIPS & FITTINGS"
+    ]
+  },
+  {
+    "material_group": "MAT0078",
+    "group_name": "MAT0078",
+    "count": 532,
+    "sample_descriptions": [
+      "WOVEN WIRE MESH - 12-4335",
+      "WOVEN WIRE MESH - 30-4338",
+      "WOVEN WIRE MESH - 40-4339",
+      "MS WELD MESH 100 X 1-14648",
+      "SS WIRE MESH -5MMX5X-22399"
+    ]
+  },
+  {
+    "material_group": "MAT0342",
+    "group_name": "MAT0342",
+    "count": 528,
+    "sample_descriptions": [
+      "SHAFT KEY FOR MOTOR",
+      "COOLAR MOTOR",
+      "MOTOR PROCTECTION;REF:100019805",
+      "22A MOTOR STATER",
+      "SELF MOTOR CORBUN BRUSH"
+    ]
+  },
+  {
+    "material_group": "MAT0022",
+    "group_name": "MAT0022",
+    "count": 523,
+    "sample_descriptions": [
+      "FILLER WIRE 2 MM ER 316L",
+      "FILLER WIRE;SZ:2.0X1000MM,ER70S-2",
+      "FILLER WIRE SPOOLS --58940",
+      "SAW FILLER WIRE 1.2MM",
+      "SS FILLER WIRE ER-316L 1.6MM"
+    ]
+  },
+  {
+    "material_group": "MAT0430",
+    "group_name": "MAT0430",
+    "count": 504,
+    "sample_descriptions": [
+      "1 1/2\" x 285mmLG Stud Bolts & Nuts",
+      "1 1/2\" x 285mmLG Stud Hot Dip Galv",
+      "1 1/2\" x 475mmLG Stud Bolts & Nuts",
+      "1 1/4\" x 220mmLG Stud Bolts & Nuts",
+      "1 1/4\" x 235mmLG Stud Bolts & Nuts"
+    ]
+  },
+  {
+    "material_group": "MAT0335",
+    "group_name": "MAT0335",
+    "count": 497,
+    "sample_descriptions": [
+      "Sheet-Plain-4Ft x 8Ft x1.5mm Thick-GI",
+      "CR SHEET PILE OZ 20 A_Q345 B_S_12M",
+      "Sheet-CR-18 Gauge",
+      "AC SHEETS 2.50 MTRS",
+      "GI SHEETS  10FT - 0.30 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0052",
+    "group_name": "MAT0052",
+    "count": 497,
+    "sample_descriptions": [
+      "C CHANNEL",
+      "Channel-100 x 50mm-MS",
+      "DP TOP CHANNEL (OR) \"D.C\" CROSS ARMS",
+      "MS.CHANNEL 300",
+      "Channel-50 x 50 x 5mm-MS"
+    ]
+  },
+  {
+    "material_group": "FIRE&SFTY",
+    "group_name": "FIRE & SAFETY",
+    "count": 490,
+    "sample_descriptions": [
+      "Belt-Double Hook-Full body-Safety",
+      "Safety Belt-Full Body Harness",
+      "SSELEC-SAFETY SHOES-ELECTRICAL",
+      "Umberella",
+      "UMBRELLAS"
+    ]
+  },
+  {
+    "material_group": "MAT0350",
+    "group_name": "MAT0350",
+    "count": 488,
+    "sample_descriptions": [
+      "EXPLDB-EXPLOSIVE DAY BOX",
+      "EYWSPO-EYE WASH STATION - PORTABLE",
+      "GOGGOS-GOGGLES - OVER SPECTACLES",
+      "EYWSWM-EYE WASH STATION - WALL MOUNTED",
+      "MIRCVX-MIRROR CONVEX-45 CMS"
+    ]
+  },
+  {
+    "material_group": "MAT0274",
+    "group_name": "LUBRICANTS",
+    "count": 487,
+    "sample_descriptions": [
+      "Lock-Small",
+      "Oil Elite Do Maximile",
+      "Lock",
+      "Lock Set-IMN2TKEY",
+      "Lubricant-Rubber"
+    ]
+  },
+  {
+    "material_group": "MAT0162",
+    "group_name": "MAT0162",
+    "count": 481,
+    "sample_descriptions": [
+      "GM GLOBE VALVE 50MM S/E PN1.6",
+      "CS GLOBE VALVE 65 MM,1500#,A105",
+      "CS GLOBE VALVE 18 IN 600CL RF ASTM A216",
+      "GLOBE VALVE, S/W, 25NB, CL800, A105",
+      "Valve-Globe-4\" 300# 1092 WCB"
+    ]
+  },
+  {
+    "material_group": "MAT0186",
+    "group_name": "MAT0186",
+    "count": 478,
+    "sample_descriptions": [
+      "AVR PANEL TRANSM.WBV334SO1-0.75MV-4-20MA",
+      "AVR VOLT.TRANSM.WBV334SO1-0.75MV-4-20MA",
+      "AVR THERM.RESIST.TRANSM.DYSBWZ-PT100-1D",
+      "LEVEL TRANSMITTER 0-6M",
+      "LEVEL TRANSMITTER 0-10M"
+    ]
+  },
+  {
+    "material_group": "GUAG&METR",
+    "group_name": "GUAGES & METERS",
+    "count": 474,
+    "sample_descriptions": [
+      "ELECTRO MAGNETIC FLOW METER 900MM",
+      "ELECTRO MAGNETIC FLOWMETER 300MM",
+      "ELECTRO MAGNETIC FLOWMETER 150MM",
+      "ELECTRO MAGNETIC FLOWMETER 100MM",
+      "WATER FLOW METER"
+    ]
+  },
+  {
+    "material_group": "MAT0152",
+    "group_name": "MAT0152",
+    "count": 474,
+    "sample_descriptions": [
+      "O RING-30Z3260502",
+      "ROLLER BEARING-06001-00213",
+      "LOCK WASHER-0165826223",
+      "COVER-30Z3240366",
+      "O RING -0700065110"
+    ]
+  },
+  {
+    "material_group": "MAT0042",
+    "group_name": "MAT0042",
+    "count": 453,
+    "sample_descriptions": [
+      "NYLON V-BELT12 MTR X 250 MM",
+      "V-BELT;D:B-42",
+      "V.V-BELT- C174",
+      "Belt-V-01179480",
+      "DOOR BELT"
+    ]
+  },
+  {
+    "material_group": "DOOR&WIND",
+    "group_name": "DOORS, WINDOWS & ACC",
+    "count": 433,
+    "sample_descriptions": [
+      "HINCHES - 5 IN",
+      "Lock Pad",
+      "CC BLOCKS 16X8X6 INCH",
+      "ALUMINIUM WINDOWS 2.0X1.2 MTR",
+      "ALUMINIUM WINDOWS 3.0X4.0 MTR"
+    ]
+  },
+  {
+    "material_group": "MAT0303",
+    "group_name": "MAT0303",
+    "count": 425,
+    "sample_descriptions": [
+      "HYDRAULIC RETURN FILTER-80018056",
+      "CONTROL PANEL-80403680",
+      "3/8 LHN CATRIDGE-80006532",
+      "POWER RELAY HOLDER - 80401454",
+      "DISCONNECTABLE LUG-80401454"
+    ]
+  },
+  {
+    "material_group": "MAT0072",
+    "group_name": "MAT0072",
+    "count": 419,
+    "sample_descriptions": [
+      "WIRE FEEDER PCB",
+      "NA-5 LOGIC PCB ASSLY - L6242-2",
+      "SWAN NECK STD - 4651691976",
+      "STEEL LINER 1.2 MM X-76339",
+      "Coil-Shunt-# 600IJ SC 01"
+    ]
+  },
+  {
+    "material_group": "MAT0164",
+    "group_name": "MAT0164",
+    "count": 410,
+    "sample_descriptions": [
+      "VALVE;REF:272-41-0059,HAND CONTROL",
+      "Valve Control Directional control valve",
+      "VALVE,CONTROL;REF:100038572",
+      "VALVE,CONTROL;REF:100060660",
+      "VALVE;DIRECTIONL CONTROL,REF:Z9926001434"
+    ]
+  },
+  {
+    "material_group": "MAT0005",
+    "group_name": "MAT0005",
+    "count": 407,
+    "sample_descriptions": [
+      "DONT USE",
+      "CR COIL 1.200 X 1.250 MM",
+      "CR COIL/SHEETS 14G 8 X 4",
+      "CR COIL/SHEETS 18G 8 X 4",
+      "PIPE,SPIRAL WELDED,MS,,ID700 X 9.5 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0103",
+    "group_name": "MAT0103",
+    "count": 406,
+    "sample_descriptions": [
+      "CURRENT TRANSFORMERS 200/5A",
+      "CURRENT TRANSFORMERS 600/5A",
+      "CURRENT TRANSFORMERS 800/5A",
+      "AUTO TRANSFORMER 440-14420",
+      "TRANSFORMER 750V 415V-42V 24V-12V"
+    ]
+  },
+  {
+    "material_group": "MAT0002",
+    "group_name": "MAT0002",
+    "count": 404,
+    "sample_descriptions": [
+      "STRAIGHT COUPLING  - 57823577",
+      "Y-COUPLING 100003642",
+      "LUBE MOTOR COUPLING RRL 110/100",
+      "COUPLING - 1711000300",
+      "1/2\" IBR COUPLING 35-36786"
+    ]
+  },
+  {
+    "material_group": "MAT0089",
+    "group_name": "MAT0089",
+    "count": 403,
+    "sample_descriptions": [
+      "VOLT METER 0-500 (72MM)",
+      "VOLT METER 1000 AMPS",
+      "VOLT METER 1200 AMPS",
+      "0-1250V AMMETER 96 X 96 ANALOG",
+      "0-500V VOLT METER 96 X 96 ANALOG"
+    ]
+  },
+  {
+    "material_group": "MAT0085",
+    "group_name": "MAT0085",
+    "count": 401,
+    "sample_descriptions": [
+      "Gun-Glue",
+      "Gel Lime Myshaldan 990J0M999Gd050Prf",
+      "Installation Charges",
+      "LEAKAGE CHECK BOOK",
+      "CP COMPRESSOR BOOK SPIRAL BINDING"
+    ]
+  },
+  {
+    "material_group": "MAT0339",
+    "group_name": "MAT0339",
+    "count": 392,
+    "sample_descriptions": [
+      "GEAR REV;REF:8.20.27.0",
+      "GEAR;REF:T85.20.801.0",
+      "GEAR SLIDE T 10.20.002.0",
+      "GEAR SLIDE T 85.20.003.0",
+      "GEAR BOX WITH SHAFT 1500 RPM"
+    ]
+  },
+  {
+    "material_group": "MAT0096",
+    "group_name": "MAT0096",
+    "count": 386,
+    "sample_descriptions": [
+      "CABLE;REMOTE COMPLETE,REF:100016088",
+      "CABLE;REMOT W/O CONNECTOR,REF:100008641",
+      "OPTICAL FIBRE CABLE -71285",
+      "INTERNET CABLE",
+      "CAT 5E CABLE"
+    ]
+  },
+  {
+    "material_group": "MAT0131",
+    "group_name": "MAT0131",
+    "count": 383,
+    "sample_descriptions": [
+      "MS BEAM JOIST",
+      "H-BEAM152X 152 MM X13 MTR",
+      "MS H.BEAM150X150MM",
+      "FENCING GATES & ISMB POLES",
+      "MS BEAM 150 X 75MM"
+    ]
+  },
+  {
+    "material_group": "MAT0168",
+    "group_name": "MAT0168",
+    "count": 383,
+    "sample_descriptions": [
+      "Closer Set-Door",
+      "Stopper-Door",
+      "DOORS LH",
+      "CLOSER;DOOR,REF:TS 73 V",
+      "TS 73 V DOOR CLOSER -12216"
+    ]
+  },
+  {
+    "material_group": "MAT0013",
+    "group_name": "BALL VALVE",
+    "count": 370,
+    "sample_descriptions": [
+      "Valve-Ball-SS-AF-SS12-0002017054-SS",
+      "BALL VOLVE 2 1/2 \"",
+      "CI BALL VALVE 150MM",
+      "BALL VALVE - IBR A105,3/4\",#800",
+      "BALL VALVES SS 316 1 1/2\""
+    ]
+  },
+  {
+    "material_group": "MAT0158",
+    "group_name": "BUTTERFLY VALVE",
+    "count": 368,
+    "sample_descriptions": [
+      "BUTTER FLY VALVES PN16 350MM",
+      "VALVE;BUTTERFLY,SZ:450MM",
+      "2000MM DIA BUTTERFLY VALVES",
+      "BUTTERFLY VALVE 100M-17758",
+      "EKN- BUTTERFLY VALVE-20946"
+    ]
+  },
+  {
+    "material_group": "MAT0159",
+    "group_name": "MAT0159",
+    "count": 365,
+    "sample_descriptions": [
+      "Valve-Check- Z922-084",
+      "3/4 IN NON RETURN VALVE",
+      "NRV FLANGE 6 IN",
+      "NRV END 2 1/2 IN",
+      "VALVE,CHECK;REF:56075930"
+    ]
+  },
+  {
+    "material_group": "FLOR&ROOF",
+    "group_name": "FLOORING & ROOFING M",
+    "count": 365,
+    "sample_descriptions": [
+      "GRANITE STONE",
+      "KADAPA STONE 6 FEET X 2 FEET",
+      "KADAPA STONE 1.5 X 6 FEET",
+      "KADAPA STONE - 2FT X 4FT",
+      "POLISHED BLACK GRANITE SLAB"
+    ]
+  },
+  {
+    "material_group": "MAT0132",
+    "group_name": "MAT0132",
+    "count": 362,
+    "sample_descriptions": [
+      "MS FLAT  50 X 8 MM",
+      "Flat-100 x 8mm-MS",
+      "MS FLAT 100X16MM",
+      "MS FLAT 32MM",
+      "MS FLAT 75X20MM"
+    ]
+  },
+  {
+    "material_group": "MAT0145",
+    "group_name": "MAT0145",
+    "count": 353,
+    "sample_descriptions": [
+      "AA RECHARGEABLE BATT-13604",
+      "VRLA BATTERY 110V 12-58857",
+      "24V,425AH PLANTE BAT-75870",
+      "220V 50A FLOAT & 75A-77614",
+      "24V 50A FLOAT & 75A -77615"
+    ]
+  },
+  {
+    "material_group": "MAT0054",
+    "group_name": "MAT0054",
+    "count": 352,
+    "sample_descriptions": [
+      "VALVE ACTUATOR 5 INCH",
+      "VALVE ACTUATOR 2 INCH",
+      "PLUG VALVE ACTUATOR ASSY. 50NB",
+      "Valve Actuator Rotex",
+      "AXIAL FAN 15 HP DIA 1200MM WITH VFD DRIV"
+    ]
+  },
+  {
+    "material_group": "MAT0180",
+    "group_name": "MAT0180",
+    "count": 344,
+    "sample_descriptions": [
+      "Gauge-Pressure",
+      "PRESSURE GUAGE RANGE-25185",
+      "DIAL PRESSURE GUAGE -43226",
+      "PRESSURE GUAGE SP,15-61672",
+      "PRESSURE GUAGE (0 - -64569"
+    ]
+  },
+  {
+    "material_group": "MAT0019",
+    "group_name": "MAT0019",
+    "count": 343,
+    "sample_descriptions": [
+      "5HB ZINC PHOSPHATE PRIMERY GREY",
+      "Paint-Epoxy-Part B",
+      "THINNER 825",
+      "PAINT - ADVOGAURD 36-80769",
+      "PAINT - CLEAN TEC CTE 400 BLACK"
+    ]
+  },
+  {
+    "material_group": "MAT0112",
+    "group_name": "MAT0112",
+    "count": 323,
+    "sample_descriptions": [
+      "CAPACITOR BOX 10 KVR",
+      "CAPACITOR BOX 4 KVR",
+      "2.5 MICRO F CAPACITOR",
+      "25 KVA LT SHUNT CAPACITOR HD",
+      "4 MICRO F CAPACITOR"
+    ]
+  },
+  {
+    "material_group": "MAT0264",
+    "group_name": "MAT0264",
+    "count": 323,
+    "sample_descriptions": [
+      "CONVEYOR BOTTOM DEGR-22096",
+      "500 MM CONVEYOR FRAME",
+      "1000 MM CONVEYOR FRAME",
+      "AIR RECEIVING FOR CONVEYING AIR (3M3)",
+      "CONVEYOR SPARES & ACCE."
+    ]
+  },
+  {
+    "material_group": "MAT0298",
+    "group_name": "MAT0298",
+    "count": 319,
+    "sample_descriptions": [
+      "HOSE;FLEXIBLE,REF:575128102",
+      "CONNECTOR 14 MM",
+      "THRUST COLLAR WITH RING",
+      "ALTERNATOR;SA45 24V 85A,REF:26021597",
+      "NARROW MOUTH LABORATORY BOTTLES 500ML"
+    ]
+  },
+  {
+    "material_group": "MAT0290",
+    "group_name": "MAT0290",
+    "count": 309,
+    "sample_descriptions": [
+      "FRONT COVER - 55093808",
+      "RIM - 55188480",
+      "GEAR PUMP - 77009694",
+      "CARTRIDGE - 87226799",
+      "PANEL MOTOR - 55171072"
+    ]
+  },
+  {
+    "material_group": "MAT0341",
+    "group_name": "MAT0341",
+    "count": 302,
+    "sample_descriptions": [
+      "22-C-3-108A PULLY",
+      "PULLEY SMALL(ROPE PULLY)",
+      "CHAIN PULLEY BLOCK 5 TONES",
+      "PULLEY;REF:408000660,CRANKSHAFT,215HP",
+      "PULLEY;WHEEL,REF:3128078534"
+    ]
+  },
+  {
+    "material_group": "MAT0340",
+    "group_name": "MAT0340",
+    "count": 296,
+    "sample_descriptions": [
+      "TC CROSS BIT R32 X 45MM EXX CAST",
+      "Bit-Core cutting-50mm",
+      "Drill Head Set-For GD130C LS HDD Machine",
+      "BSW CHEESER BIT 20 MM",
+      "BSW CHEESER BIT 25 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0412",
+    "group_name": "MAT0412",
+    "count": 294,
+    "sample_descriptions": [
+      "20\" SR NOZZLE C-003A PART NO. 151",
+      "24\" SR NOZZLE V-005 PART NO. 119",
+      "24\" SR NOZZLE C-001 PART NO. 145",
+      "24\" SR NOZZLE C-002 PART NO. 113",
+      "24\" SR NOZZLE C-003B PART NO. 121"
+    ]
+  },
+  {
+    "material_group": "MAT0328",
+    "group_name": "MAT0328",
+    "count": 290,
+    "sample_descriptions": [
+      "PCB CARD;REF:461-1642-430,EASB",
+      "MODUEL AI 523 ANALOG INPUT MODUEL 16 AI",
+      "MODULE;REF:D1524B8",
+      "MODULES DC505 FBP A7",
+      "DCRM MODULE IN-BUILT-23080"
+    ]
+  },
+  {
+    "material_group": "MAT0074",
+    "group_name": "ELECTRODES",
+    "count": 284,
+    "sample_descriptions": [
+      "Electrode-Spring-6\"",
+      "Electrode-Spring-4\"",
+      "Electrode-Spring-2\"",
+      "Electrode-Spring-8\"",
+      "ELECTRODS 7018 \" X \" 3.15 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0309",
+    "group_name": "MAT0309",
+    "count": 283,
+    "sample_descriptions": [
+      "Matress",
+      "MATTRESSES -D.004",
+      "Mat-Door",
+      "Chair-Plastic",
+      "REVOLVING CHAIR"
+    ]
+  },
+  {
+    "material_group": "MAT0148",
+    "group_name": "MAT0148",
+    "count": 279,
+    "sample_descriptions": [
+      "MARBLE CUTTING MACHINE",
+      "MARBLE CUTTER",
+      "MARBLE CUTTING MACHINE 4",
+      "MARBLE CUT TK CM4SA 8467",
+      "MARBLE CUT KCA 4 -110SA"
+    ]
+  },
+  {
+    "material_group": "MAT0086",
+    "group_name": "MAT0086",
+    "count": 275,
+    "sample_descriptions": [
+      "Golden Yellow T-200ml",
+      "Harpik",
+      "Gel-Silica",
+      "Glue stick",
+      "Hanger-Toilet-SS"
+    ]
+  },
+  {
+    "material_group": "MAT0004",
+    "group_name": "AGGREGATES",
+    "count": 268,
+    "sample_descriptions": [
+      "Gravel",
+      "STONE DUST",
+      "AGGREGATE 10MM",
+      "COARCE AGGREGATES SI-38480",
+      "IRONITE FLOORING IRON ORE"
+    ]
+  },
+  {
+    "material_group": "MAT0018",
+    "group_name": "MAT0018",
+    "count": 262,
+    "sample_descriptions": [
+      "CLAY TILES",
+      "VETRIFIED TILES VERT-12218",
+      "VETRIFIED TILES VERT-12219",
+      "WALL TILE BEADING 7MM (WHITE)",
+      "WALL TILE BEADING 7 MM (DARK)"
+    ]
+  },
+  {
+    "material_group": "MAT0249",
+    "group_name": "MAT0249",
+    "count": 260,
+    "sample_descriptions": [
+      "SKID IGF VESSEL",
+      "GLAND PACKING V501GM-6161-8-5B-P6528",
+      "GLAND PACKING V501GM-6161-9-1B-P4519",
+      "PACKING;GLAND,REF:VNB1021-1B",
+      "FULLERS EARTH CARTRIGES,C/F REGEN.SYSTEM"
+    ]
+  },
+  {
+    "material_group": "MAT0163",
+    "group_name": "MAT0163",
+    "count": 254,
+    "sample_descriptions": [
+      "SAFETY VALVE - 0832100078",
+      "SAFETY VALVE-X - FGSF V01000",
+      "VALVE;SAFETY,OEM:3173104,VOLVO",
+      "Valve-Safety-1/2\"",
+      "Valve-Safety"
+    ]
+  },
+  {
+    "material_group": "MAT0329",
+    "group_name": "MAT0329",
+    "count": 253,
+    "sample_descriptions": [
+      "GROUTING PACKERS",
+      "MECHANICAL PACKER 58MM X 200 MM 1 MTR",
+      "MECHANICAL PACKER 58 MM X 200MM 4 MTR",
+      "GROUTING PUMP",
+      "DIFFERENTIAL SENSING - 3716644001"
+    ]
+  },
+  {
+    "material_group": "MAT0239",
+    "group_name": "MAT0239",
+    "count": 244,
+    "sample_descriptions": [
+      "ALTERNATOR FAN",
+      "COACH FAN - 200MM",
+      "750MM PEDESTAL FANS",
+      "EXACT FAN",
+      "SUPPORT FAN"
+    ]
+  },
+  {
+    "material_group": "SCAFFOLD",
+    "group_name": "SCAFFOLDING",
+    "count": 244,
+    "sample_descriptions": [
+      "RE WALL PANEL MOULD",
+      "SHUTTERING MOULD,MS,1.1 MTR X 1.7 MTR",
+      "BEAM MOULD",
+      "PSC GIRDER SHUTTERING 2.3 MTRX37.5 MTR",
+      "PSC GIRDER SHUTTERING 2.075 X 32.2MTR"
+    ]
+  },
+  {
+    "material_group": "MAT0138",
+    "group_name": "MAT0138",
+    "count": 242,
+    "sample_descriptions": [
+      "500 MVA, 400 KV 3PH AUTO-TRANSFORMER",
+      "125 MVAR, 400KV 3PH SHUNT REACTOR",
+      "TF  400KV, 500MVA",
+      "TF BUSHING 220KV, 500MVA",
+      "TF BUSHING 36 KV 3.15KA, 500MVA"
+    ]
+  },
+  {
+    "material_group": "MAT0348",
+    "group_name": "MAT0348",
+    "count": 239,
+    "sample_descriptions": [
+      "PUSH ROD;REF:51043020062",
+      "ALUMINIUM SHEET 22 SWG",
+      "ALUMINIUM FLAT 100X10MM",
+      "SHAFT_BRIGHT_SS_SS304_50MM DIA",
+      "SS SHAFT 100MM DIA"
+    ]
+  },
+  {
+    "material_group": "MAT0185",
+    "group_name": "MAT0185",
+    "count": 234,
+    "sample_descriptions": [
+      "SENSOR;PRESSURE,OEM:VOE 21302639,VOLVO",
+      "SENSOR;OEM:VOE 20700060,VOLVO",
+      "SENSOR;TEMPERATURE,REF:342000038",
+      "SENSOR;OEM:20513343,VOLVO,FLY WHEEL",
+      "VIBRATION FEMALE SENSORS"
+    ]
+  },
+  {
+    "material_group": "MAT0331",
+    "group_name": "MAT0331",
+    "count": 234,
+    "sample_descriptions": [
+      "Packing",
+      "Packing Kit",
+      "Packing(W.P)-0304EB0190N",
+      "Packing-Rear Axle",
+      "Packing-Clips-GI"
+    ]
+  },
+  {
+    "material_group": "MAT0084",
+    "group_name": "MAT0084",
+    "count": 233,
+    "sample_descriptions": [
+      "HEAVYDUTY STEEL CORE-13833",
+      "HEAVYDUTY STEEL CORE-13834",
+      "POLYESTER WEBBING SL-23457",
+      "POLYESTER NYLON WEBB-25188",
+      "POLYESTER NYLON WEBB-25563"
+    ]
+  },
+  {
+    "material_group": "MAT0064",
+    "group_name": "MAT0064",
+    "count": 233,
+    "sample_descriptions": [
+      "BRASS FTA 1/2IN",
+      "TEST SIEVE;BRASS,200MM",
+      "BOLERO BRASS BUSH",
+      "BRASS SIEVE 10MM",
+      "BRASS SIEVE 2.65MM"
+    ]
+  },
+  {
+    "material_group": "MAT0338",
+    "group_name": "MAT0338",
+    "count": 233,
+    "sample_descriptions": [
+      "CABLE TRAY COUPLING PLATES",
+      "CABLE TRAY 300X50X2MM",
+      "40MM CABLE TRAY JOINT PLATE",
+      "45MM CABLE TRAY JOINT PLATE",
+      "HDG LADDER TYPE CABL-27312"
+    ]
+  },
+  {
+    "material_group": "MAT0190",
+    "group_name": "MAT0190",
+    "count": 227,
+    "sample_descriptions": [
+      "Regulator-21mbar- 2.5SCMH-Double Stage",
+      "Regulator-Direct Operat.100SCMH,500 MBAR",
+      "REGULATOR L WINDOW - W02359560",
+      "Regulators-Domestic Stage-CNG",
+      "Regulator-Pressure-LPG Gas-R4411"
+    ]
+  },
+  {
+    "material_group": "MAT0065",
+    "group_name": "MAT0065",
+    "count": 227,
+    "sample_descriptions": [
+      "PIPE,SMSL,BE,A335,P11,IBR,SXS,1IN",
+      "PIPE,SMSL,BE,A335,P11,IBR,XS,10IN",
+      "PIPE,SMSL,BE,A335,P5,IBR,XS,10IN",
+      "PIPE,SMSL,BE,A335,P9,IBR,SXS,10IN",
+      "PIPE,SMSL,BE,A335,P9,IBR,XS,12IN"
+    ]
+  },
+  {
+    "material_group": "MAT0094",
+    "group_name": "MAT0094",
+    "count": 225,
+    "sample_descriptions": [
+      "EPKT 3352 3CX95SQ.MM-8814",
+      "1P X 1.5 SQRM CABEL",
+      "400SQR MMX1CORE ALUMINIUARMN CABLE 11KV",
+      "COPPER FLEXIBLE CABLE 24 CORE",
+      "OD/ID JOINT KIT 25SQ.MM X 2CORE"
+    ]
+  },
+  {
+    "material_group": "MAT0355",
+    "group_name": "MAT0355",
+    "count": 220,
+    "sample_descriptions": [
+      "1806-K-001 HPC",
+      "1806-K-002 NRC",
+      "1806-AC-002 AIR COOLER",
+      "136-K-0304 A/B HB Compressor",
+      "136-K-4003/4303 CG Compressor"
+    ]
+  },
+  {
+    "material_group": "MAT0059",
+    "group_name": "MAT0059",
+    "count": 214,
+    "sample_descriptions": [
+      "TRANSITION COUPLER 3-70901",
+      "Weld Trans.Fit-125mmX4\"-PE100 BK 4P\"",
+      "MDPE PIPE DN25  P-80 PN-10",
+      "Fitting-Transition- 125MMx3\" SDR11 PE100",
+      "Fitting-Transition- 32MMx1\" SDR11 PE100"
+    ]
+  },
+  {
+    "material_group": "MAT0102",
+    "group_name": "MAT0102",
+    "count": 209,
+    "sample_descriptions": [
+      "32AMP 3PH METACLAD SOCKET",
+      "16AMP 3PH METACLAD SOCKET PLUG TOP",
+      "SWITCH BLACK",
+      "SWITCH,PRESSURE;REF:408010476",
+      "SOLENIOD SWITCH 24V"
+    ]
+  },
+  {
+    "material_group": "MAT0088",
+    "group_name": "MAT0088",
+    "count": 204,
+    "sample_descriptions": [
+      "HYDRAULIC JACK 30 TON",
+      "HYDRAULIC JACK 3TON",
+      "Jack-Hydraulic-10 Ton",
+      "Squeeze OFF Tool Manual 63-90MM",
+      "GROUTING PUMP 40 PSI"
+    ]
+  },
+  {
+    "material_group": "MAT0346",
+    "group_name": "MAT0346",
+    "count": 202,
+    "sample_descriptions": [
+      "GRP FITTINGS - 400MM PIPE",
+      "GRP FITTINGS - ACETONE",
+      "GRP FITTINGS - COBALT",
+      "GRP FITTINGS - CSM",
+      "GRP FITTINGS - MEKP"
+    ]
+  },
+  {
+    "material_group": "LAND SCAP",
+    "group_name": "LANDSCAPING",
+    "count": 200,
+    "sample_descriptions": [
+      "FRP PLANTER-P CUP - 24 X 24IN",
+      "WATER APPLE PLANT",
+      "METAL CHAINS FOR HANGING PLANTERS",
+      "PLANT,IYPOMEA BLACK",
+      "PLANT,IYPOMOEA YELLOW"
+    ]
+  },
+  {
+    "material_group": "MAT0242",
+    "group_name": "MAT0242",
+    "count": 199,
+    "sample_descriptions": [
+      "LUBE OIL PUMP-COAL MILL",
+      "1416MM ODX8MM THICK X 6MTR LENTH",
+      "MS DD +9MTR TOWER",
+      "MS DD NT TOWER",
+      "55C8 SHAFT-460 DIA"
+    ]
+  },
+  {
+    "material_group": "MAT0139",
+    "group_name": "MAT0139",
+    "count": 194,
+    "sample_descriptions": [
+      "MOTOR TRANSFORMER 30MVA,220KV/11KV",
+      "POWER SUPPLY TRANSFORMER",
+      "POWER TRANSFORMER 13 MVA, 66/6.6 KV",
+      "POWER TRANSFORMER 20 MVA,220/11 KV",
+      "POWER TRANSFORMER 35MVA,220/11KV3PH"
+    ]
+  },
+  {
+    "material_group": "MAT0039",
+    "group_name": "MAT0039",
+    "count": 192,
+    "sample_descriptions": [
+      "VENTILATION GRILL (ABS) - 215190008",
+      "VENTILATION DISTRIBUTION BOARD VDB",
+      "EXHAUST VENTILATION DISTRIBUTION BOARD",
+      "VENTILATOR;RCC,SZ:18X12X6IN",
+      "VENTILATION & AIR CONDITIONING"
+    ]
+  },
+  {
+    "material_group": "MAT0170",
+    "group_name": "MAT0170",
+    "count": 192,
+    "sample_descriptions": [
+      "MS. DOUBLE DOOR SHUTTER DOOR NO D115",
+      "ALUMINIUM FRAME WITH 12MM DOOR SHUTTER",
+      "MS GATES",
+      "HPL FLOOR PANEL 600 X 600 MM",
+      "WINDOW ROLLER BLIND"
+    ]
+  },
+  {
+    "material_group": "CHEMICALS",
+    "group_name": "CHEMICALS",
+    "count": 190,
+    "sample_descriptions": [
+      "PLATE;PROTECTION,GP220,REF:MM1054579",
+      "PLATE;PROTECTION,GP220,REF:MM1055411",
+      "RESIN BASED CONCRETE CURING COMPOUND",
+      "ADMIXTURE SP RM 100",
+      "CEBEX  100  /  225 GRM"
+    ]
+  },
+  {
+    "material_group": "MAT0080",
+    "group_name": "MAT0080",
+    "count": 187,
+    "sample_descriptions": [
+      "Tape-Seal-Pipeline",
+      "Gum Bottle-PK800012L",
+      "EPOXY S1301-M-PART-B-18L-4.75GAL",
+      "Epoxy-RP 09 Part A",
+      "Epoxy-RP 09 Part B"
+    ]
+  },
+  {
+    "material_group": "MAT0040",
+    "group_name": "MAT0040",
+    "count": 186,
+    "sample_descriptions": [
+      "SLEEVE;WEAR,OEM:90406201,JCB",
+      "SLEEVE;REF:3115082400",
+      "GI SLEEVES",
+      "RUBBER SLEEVE 60MM",
+      "SPACER SLEEVE;REF:20847685"
+    ]
+  },
+  {
+    "material_group": "MAT0113",
+    "group_name": "MAT0113",
+    "count": 186,
+    "sample_descriptions": [
+      "11KV HT SWITCHGEAR P-26403",
+      "11KV HT SWITCHGEAR P-26406",
+      "11KV HT SWITCHGEAR P-26408",
+      "11KV HT SWITCHGEAR P-26411",
+      "11KV HT SWITCHGEAR P-26412"
+    ]
+  },
+  {
+    "material_group": "MAT0081",
+    "group_name": "MAT0081",
+    "count": 185,
+    "sample_descriptions": [
+      "EXTER.CIRCLIP PLIER STRAIGHT NOSE 145 MM",
+      "INTER.CIRCLIP PLIER STRAIGHT NOSE 145 MM",
+      "CIRCLIP;REF:08001108",
+      "CIRCLIP;REF:54620418",
+      "CIRCLIP;REF:08001808"
+    ]
+  },
+  {
+    "material_group": "MAT0169",
+    "group_name": "MAT0169",
+    "count": 183,
+    "sample_descriptions": [
+      "Window-Sliding-2.5Track-2Pannel-UPVC",
+      "UPVC WINDOWS",
+      "MS WINDOW 1500 X 1800 MM",
+      "STEEL WINDOW WITH 5 -78390",
+      "MS PRESSED LOUVER 450 X 600 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0465",
+    "group_name": "MAT0465",
+    "count": 182,
+    "sample_descriptions": [
+      "DI7525067002,S690QL PLATE-100THK",
+      "DI7525070010,CROSBY MCK BLK WLL12T M-491",
+      "3.1/2X144 IN,API-8C-PSL1,500TON ELEVATOR",
+      "1 7/8 IN STUD, 11 IN-3 5/8 INX10000 PSI",
+      "DI7525003010,PIPE D.152MM 5.5M,MXF,HU6IN"
+    ]
+  },
+  {
+    "material_group": "MAT0321",
+    "group_name": "MAT0321",
+    "count": 180,
+    "sample_descriptions": [
+      "BIKE LOCK AND KEY",
+      "BRAKE ROD ASSEMBLY FOR BIKE",
+      "HONDA PLUG CAP",
+      "Cover-Seat",
+      "Cover-Tank-Bike"
+    ]
+  },
+  {
+    "material_group": "MAT0119",
+    "group_name": "DC MOTORS",
+    "count": 179,
+    "sample_descriptions": [
+      "FLASH MIXER  3HP",
+      "SCPT 80-340 HA PUMPSET -8157785",
+      "CENTRIFUGAL DRIVEN HYDR.PUMP 96M3,56 MWC",
+      "HORIZ.CENTRIF.DIES.ENG.DRIVEN96M3-56MWC",
+      "236 HINO HOUSING BUSH MSP"
+    ]
+  },
+  {
+    "material_group": "MAT0291",
+    "group_name": "MAT0291",
+    "count": 178,
+    "sample_descriptions": [
+      "ENGINE ASSEMBLY QSB 3.3,110HP-5727000537",
+      "Button Bit -64 MM",
+      "SLIDING PIECE - 3162143900",
+      "WIPER BLADE-9106090705",
+      "ELASTIC PAD-3363112038"
+    ]
+  },
+  {
+    "material_group": "MAT0285",
+    "group_name": "MAT0285",
+    "count": 177,
+    "sample_descriptions": [
+      "ADDITIVE SYSTEM - L900390",
+      "ALLEN SCREW CS M16X65 UNI 88-340001665",
+      "ASSEMBLY AIR CLEANER - 4H181010000",
+      "BATTERY BOX MTG. BKT - L026199",
+      "BEARING BALL - 1350000012"
+    ]
+  },
+  {
+    "material_group": "MAT0107",
+    "group_name": "MAT0107",
+    "count": 174,
+    "sample_descriptions": [
+      "SOCKET - 16A, 2PIN+E # 55584",
+      "WTI MERCURY TYPE",
+      "PROFIBUS BOARD DPV1",
+      "METAL PLATE 18 MODEL",
+      "EOT CRANE PENDENT W/8 NO PB 1NO EMG STOP"
+    ]
+  },
+  {
+    "material_group": "MAT0099",
+    "group_name": "MAT0099",
+    "count": 170,
+    "sample_descriptions": [
+      "EARTH WIRE VIBRATIONDAMPERS",
+      "SHIELD EARTH WIRE 3MMX7LEADS",
+      "EARTH WIRE;GS,SZ:73.15MM",
+      "18 MODUL FRAMES-6755",
+      "12 MODUL SURFACE"
+    ]
+  },
+  {
+    "material_group": "PLNT&MACH",
+    "group_name": "PLANT & MACHINERY",
+    "count": 168,
+    "sample_descriptions": [
+      "ELECTRICAL VIBRATOR",
+      "COMPRESSION TESTING MACHINE",
+      "SNAP RING LEAK OFF RAIL;REF:320/07277",
+      "SHIM JCB",
+      "U.J.CROSS"
+    ]
+  },
+  {
+    "material_group": "MAT0293",
+    "group_name": "MAT0293",
+    "count": 164,
+    "sample_descriptions": [
+      "DOUBLE FITTING 52432275",
+      "REMOTE CONTROL-100196421",
+      "U SIT SEAL RING 52390283 NORMET",
+      "SEAL RING-100149555",
+      "SEAL KIT-100166884"
+    ]
+  },
+  {
+    "material_group": "MAT0061",
+    "group_name": "MAT0061",
+    "count": 163,
+    "sample_descriptions": [
+      "CONCRETE HOSE WITH FLANGE DIA 150",
+      "CONCRETE HOSE WITH FLANGE DIA 200",
+      "SCP 125-290 HA PUMP SET CAP 15KW",
+      "COOLING WATER PUMP HEAD 90 MTRS -9.3KW",
+      "HSC PUMP,7.5KW,117.12 M3/HR,HEAD-15 MTR"
+    ]
+  },
+  {
+    "material_group": "MAT0012",
+    "group_name": "MAT0012",
+    "count": 162,
+    "sample_descriptions": [
+      "MS SQUARE PIPE 30X30X2MM",
+      "MS SQUARE PIPE 50 X 50 X 6MM",
+      "MS SQUARE PIPE 100X100X3MM THK",
+      "MS SQUARE PIPE 40 X 40 X 2.41 MM",
+      "MS SQUARE PIPE 50 X 50 X 2.79 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0187",
+    "group_name": "MAT0187",
+    "count": 161,
+    "sample_descriptions": [
+      "MULTIPURPOSE DIGITAL TESTER",
+      "FLAMMABLE GAS DETECTOR RANGE 0-100",
+      "MAIN MONITORING BOARD 415V AC",
+      "HIGHVOLT.PHASE FAIL PH.REVE.CIRCU.CONTR.",
+      "SCR 800A/1000PIV"
+    ]
+  },
+  {
+    "material_group": "MAT0045",
+    "group_name": "MAT0045",
+    "count": 161,
+    "sample_descriptions": [
+      "SS PIPE,10INX4.19MM THK,ASTM A358 CL1",
+      "SS PIPE,12INX8.38MM THK,ASTM A358 CL1",
+      "SS PIPE,10INX9.2MM THK,ASTM A358 CL1 NC",
+      "FLAT,SS304,50 X 32 MM",
+      "FLAT,SS304,100 X 16 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0207",
+    "group_name": "MAT0207",
+    "count": 158,
+    "sample_descriptions": [
+      "EPSON LX-300+ PRINTE-13591",
+      "Catridge-HP Ink Jet",
+      "Catridge 925",
+      "Catridge-Black ink HP862",
+      "CANON INK JET BLUE 130ML"
+    ]
+  },
+  {
+    "material_group": "MAT0111",
+    "group_name": "MAT0111",
+    "count": 157,
+    "sample_descriptions": [
+      "SCADA SYSTEM",
+      "ULTRASONIC TYPE FLOW METER 3000 MM",
+      "PROFIBUS DP MASTER-IC693PBM200-DE",
+      "PROFIBUS CONNECTOR 9 PIN-A94374-1",
+      "FREQUENCY DRIVE;VARIABLE,FRA74002160NA"
+    ]
+  },
+  {
+    "material_group": "MAT0108",
+    "group_name": "MAT0108",
+    "count": 157,
+    "sample_descriptions": [
+      "3.5 PULLING TOOL ASSEMBLY/DIS TOOL",
+      "DRS-500SCMH-IP:19-26BAR,OP:4-6BAR",
+      "DRS-1000SCMH-IP:19-26BAR,OP:4-6BAR",
+      "DRS-3000SCMH-IP:19-26BAR,OP:4-6BAR",
+      "HYDAULIC POWER PACK, RIG UP HPU"
+    ]
+  },
+  {
+    "material_group": "MAT0120",
+    "group_name": "MAT0120",
+    "count": 156,
+    "sample_descriptions": [
+      "SPARE EXCITER ROTOR",
+      "SPARE EXCITER STATOR",
+      "AC OUTDOOR UNIT FAN MOTOR 230V 75W",
+      "6.6 KV 435 KW INDUCTION MOTOR",
+      "6.6 KV 480 KW INDUCTION MOTOR"
+    ]
+  },
+  {
+    "material_group": "LAB&SURVY",
+    "group_name": "QC AND LAB EQUIPMENT",
+    "count": 155,
+    "sample_descriptions": [
+      "AGGREGATE IMPACT TEST APPARATUS",
+      "AUTO LEVELING STAND",
+      "AUTO LEVEL STAND",
+      "CUBE MOULD 50MMX50MMX50MM",
+      "AGGREGATE IMPACT VALUE"
+    ]
+  },
+  {
+    "material_group": "FURN&FIX",
+    "group_name": "FURNITURES & FIXTURE",
+    "count": 155,
+    "sample_descriptions": [
+      "SINGLE IRON COTS, MATTRESS AND PILLOW",
+      "LED TV 32 IN",
+      "REFRIGERATOR",
+      "MIXER-GRINDER",
+      "1.5 TON SPLIT AC (STAB AND O/D STAND)"
+    ]
+  },
+  {
+    "material_group": "IT & SOFT",
+    "group_name": "IT EQUIPMENTS & SOFT",
+    "count": 154,
+    "sample_descriptions": [
+      "NVR 8 CHANNEL",
+      "BULLET CAMERA",
+      "CAMERA DOMES",
+      "SURVILENCE HARD DISC 4 TB",
+      "SURVEILLANCE HARD DISC 6TB"
+    ]
+  },
+  {
+    "material_group": "MAT0183",
+    "group_name": "MAT0183",
+    "count": 152,
+    "sample_descriptions": [
+      "MAGNETIC LEVEL INDICATOR 2100MM,16KG/CM2",
+      "MAGNETIC LEVEL INDICATOR 2800MM 11KG/CM2",
+      "MAGNETIC LEVEL INDICATOR 6KFG/CM2",
+      "BOARD & FLOAT TYPE LEVEL INDICATOR 5.4M",
+      "BOARD & FLOAT TYPE LEVEL INDICATOR 6.3 M"
+    ]
+  },
+  {
+    "material_group": "MAT0114",
+    "group_name": "MAT0114",
+    "count": 151,
+    "sample_descriptions": [
+      "ELECTRIC POWER DRIVE WINCH MACHINE 10TON",
+      "22KW,30HP,480V VARIABLE SPEED DRIVE",
+      "MLDB FEEDER WITH DC ELDB",
+      "2ND AUXILIARY CONTACT KIT FN315(1NO+1NC)",
+      "2 PHASE BARRIERS-3VA9482-0WA00, 400A/630"
+    ]
+  },
+  {
+    "material_group": "MAT0192",
+    "group_name": "MAT0192",
+    "count": 151,
+    "sample_descriptions": [
+      "RPD GAS FLOW METER & EVCG65 0.65-100SCMH",
+      "RPD GAS FLOW METER & EVC G400 0-650SCMH",
+      "Gas Flow Meter-RPD &EVC G65 0.65-100SCMH",
+      "Meter-Diaphragm-G-16",
+      "Meter-LUX-Digital"
+    ]
+  },
+  {
+    "material_group": "MAT0062",
+    "group_name": "MAT0062",
+    "count": 149,
+    "sample_descriptions": [
+      "RCCB TESTER SEW-1810",
+      "63A 4POLE RCCS 30MA",
+      "PIPE;RCC,SZ:350MM,CL-NP3",
+      "CHAMBER;WALL,RCC,SZ:930X560MM",
+      "RCC MANHOLE COVERS & FRAMES 930 X 560 MM"
+    ]
+  },
+  {
+    "material_group": "SHEETS",
+    "group_name": "SHEETS",
+    "count": 146,
+    "sample_descriptions": [
+      "GI PLAIN SHEET 10 X 3F X 0.5MM THICK",
+      "MS PERFORATED SHEET 1.2MM THICKX5MM HOLE",
+      "GRP SHEET - 4.5 MTR X 3.5 MTR X 1.1 MTR",
+      "GRP SHEET - 4.5 MTR X 2.5 MTR X 1.1 MTR",
+      "Sheet-Plain-GI"
+    ]
+  },
+  {
+    "material_group": "MAT0383",
+    "group_name": "MAT0383",
+    "count": 145,
+    "sample_descriptions": [
+      "MOTOR CONTROL PANEL",
+      "DIST.PANEL MCCB 320A/400A ,TPN I/C,8 O/G",
+      "PNL ACB/MCCB 1600A/125A,FP/TPN I/C 13O/G",
+      "PNL ACB/MCCB 1600A/500A,TPN I/C 14 O/G",
+      "ICSS ROOM 12.0 MTR X 3.0 MTR"
+    ]
+  },
+  {
+    "material_group": "MAT0140",
+    "group_name": "MAT0140",
+    "count": 141,
+    "sample_descriptions": [
+      "132KV CVT",
+      "132KV CT-200-100/1-1",
+      "132KV CT-200-100/1-1-1A",
+      "132KV CT-600-300/1-1-1A,5P20,PS,0.2S",
+      "132KV CT-150/1A,0.2S.5VA"
+    ]
+  },
+  {
+    "material_group": "MAT0173",
+    "group_name": "MAT0173",
+    "count": 140,
+    "sample_descriptions": [
+      "FRP PULTRUDED GRATING 485 X 1234 MM",
+      "ORTHO RESIN",
+      "ISO RESIN",
+      "PACKING - MT31086510",
+      "PACKING - MT31020410"
+    ]
+  },
+  {
+    "material_group": "MAT0075",
+    "group_name": "MAT0075",
+    "count": 139,
+    "sample_descriptions": [
+      "Glass-Window-6mmX1.5FX6mm",
+      "WINDOW GLASS 3 FT X 1.5 FT X 3.5 MM",
+      "WINDOW GLASS 2 FT X 1.5 FT X 3.5 MM",
+      "PLAIN GLASS 40 MM",
+      "PLAIN GLASS 04 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0364",
+    "group_name": "MAT0364",
+    "count": 138,
+    "sample_descriptions": [
+      "121-LW-1001  WH Boiler",
+      "121-LW-2001 WH Boiler",
+      "121-LZ-1009 Incinerator Boiler",
+      "121-LZ-2009 Incinerator Boiler",
+      "M 30 HSFG WASHER"
+    ]
+  },
+  {
+    "material_group": "MAT0189",
+    "group_name": "MAT0189",
+    "count": 137,
+    "sample_descriptions": [
+      "SOLENOID VALVE COIL 03 SIZE",
+      "SOLENOID COIL;REF:57991130",
+      "SOLENOID COIL;REF:57825283",
+      "SOLENOID COIL;REF:57701880",
+      "SOLENOID VALVE;REF:WSNF8316E044VCO"
+    ]
+  },
+  {
+    "material_group": "MAT0434",
+    "group_name": "MAT0434",
+    "count": 136,
+    "sample_descriptions": [
+      "POWER TRANSFORMER",
+      "INPUT TRANSFORMER",
+      "042-TR-101 A/B POWER TRANSFORMER",
+      "042-TR-104 A/B DISTRIBUTION TRANSFORMER",
+      "042-TR-105 A/B, 109 DISTRIBUTION TRANS"
+    ]
+  },
+  {
+    "material_group": "MAT0268",
+    "group_name": "MAT0268",
+    "count": 134,
+    "sample_descriptions": [
+      "POTASSIUM CHLORIDE",
+      "PH BUFFER CAPSULES 4 PH",
+      "BUFFER CAPSULES PH-7",
+      "BUFFER CAPSULES PH-9.2",
+      "PETROLEUM ETHER 60-80C"
+    ]
+  },
+  {
+    "material_group": "MAT0397",
+    "group_name": "MAT0397",
+    "count": 134,
+    "sample_descriptions": [
+      "1806-E-001 DFB EXCHANGER",
+      "1806-E-002 DB COOLER",
+      "1806-E-003 A/B D REBOILER",
+      "1806-E-004 A/B  D CONDENSER",
+      "1806-E-005 D REBOILER"
+    ]
+  },
+  {
+    "material_group": "MAT0038",
+    "group_name": "MAT0038",
+    "count": 133,
+    "sample_descriptions": [
+      "TUBE AXIAL FLOW FAN -34304",
+      "TUBE AXIAL FLOW FAN -34305",
+      "TUBE AXIAL FLOW FAN -34307",
+      "TUBE AXIAL FLOW FAN -34308",
+      "TUBE AXIAL FLOW FAN CAPACITY: 500 CUM/HR"
+    ]
+  },
+  {
+    "material_group": "MAT0068",
+    "group_name": "MAT0068",
+    "count": 132,
+    "sample_descriptions": [
+      "CPVC FOURWAY TEE 0.75 INCH",
+      "4\" CPVC ADJUSTABLE FLANGES",
+      "CPVC PIPE 90 MM",
+      "CPVC FTA 15MM",
+      "CPVC REDUCER 18X12MM"
+    ]
+  },
+  {
+    "material_group": "THERMLPWR",
+    "group_name": "THERMAL POWER",
+    "count": 132,
+    "sample_descriptions": [
+      "TERMINAL PLATE EF-8148",
+      "TERMINAL PLATE EF-8107",
+      "TERMINAL PLATE EF-8150",
+      "TERMINAL PLATE EF-8188",
+      "TERMINAL PLATE EF-8066"
+    ]
+  },
+  {
+    "material_group": "MAT0069",
+    "group_name": "MAT0069",
+    "count": 131,
+    "sample_descriptions": [
+      "CAVITY CONNECTORS 198 X 169 X 141 MM",
+      "STAINLESS STEEL WOOL",
+      "LOCK SPRING 10 IN X 1.5 MM THK WIRE",
+      "LOCK SPRING 10 IN X 3 MM THK WIRE",
+      "LOCK SPRING 12 IN X 4 MM THK WIRE"
+    ]
+  },
+  {
+    "material_group": "MAT0282",
+    "group_name": "MAT0282",
+    "count": 130,
+    "sample_descriptions": [
+      "TURNING BORING BAR -S12QSCLCR-06",
+      "BAR;TURNING BORING,REF:S12QSDUCL-07",
+      "TURNING BORING BAR -A25R PSKNR12",
+      "TURNING BORING BAR -A32SDCLNR12",
+      "INSERTS CGMTO60208ENSMF CTC2135"
+    ]
+  },
+  {
+    "material_group": "MAT0142",
+    "group_name": "MAT0142",
+    "count": 128,
+    "sample_descriptions": [
+      "SHUNT REACTOR 125 MVAR 400KV",
+      "AUTO-TRANSFORMER 500 MVA 400/220/33 KV",
+      "BUCHOLTZ RELAY",
+      "WTI - CCU REMOTE INDICATOR",
+      "OIL TEMPERATURE INDICATOR"
+    ]
+  },
+  {
+    "material_group": "MAT0071",
+    "group_name": "MAT0071",
+    "count": 126,
+    "sample_descriptions": [
+      "SAW POWER SOURCE",
+      "CURRENT POTENTIOMETER WITH KNOB MMA 400G",
+      "ARC FORCE POTENTIO METER & KNOB MMA 400G",
+      "SHD 160-2-2 CYLENDER SHAFT - 01.D4.004",
+      "SERVICING/OILING AND GREASING"
+    ]
+  },
+  {
+    "material_group": "MAT0292",
+    "group_name": "MAT0292",
+    "count": 123,
+    "sample_descriptions": [
+      "STRAIGHT COUPLING - 52421013",
+      "FILTER - 56054133",
+      "ADDITIVE PUMP 45933900",
+      "AXLE LOAD END TEMP SWITCH - 100063900",
+      "BACK UP RING - 57219503"
+    ]
+  },
+  {
+    "material_group": "RFM STEEL",
+    "group_name": "REINFORCEMENT STEEL",
+    "count": 120,
+    "sample_descriptions": [
+      "STEEL  25 MM",
+      "TMT BAR 8 MM IS 1786 GR FE 500D",
+      "TMT BAR 10 MM IS 1786 GR FE 500D",
+      "TMT BAR 12 MM IS 1786 GR FE 500D",
+      "TMT BAR 16 MM IS 1786 GR FE 500D"
+    ]
+  },
+  {
+    "material_group": "OIL&LUB",
+    "group_name": "OILS & LUBRICANTS",
+    "count": 119,
+    "sample_descriptions": [
+      "DRIVE TRAIN C4 SAE 3-5939",
+      "COOLANT;RADIATOR,GREEN,REF:189200110210",
+      "ADBLUE;REF:64210350002",
+      "CAT DEO;15W/40,REF:3E9848",
+      "TRIBOL;GREASE,3020/1000,REF:825018200"
+    ]
+  },
+  {
+    "material_group": "MAT0210",
+    "group_name": "MAT0210",
+    "count": 116,
+    "sample_descriptions": [
+      "Element-NC-10A,240V",
+      "Element-10A,240V",
+      "SELETOR SWITCH 3 POSITION 22 MM",
+      "LED LAMP 220/240V AC RED",
+      "LED LAMP 240V AC YELLOW"
+    ]
+  },
+  {
+    "material_group": "MAT0286",
+    "group_name": "MAT0286",
+    "count": 114,
+    "sample_descriptions": [
+      "HYDRAULIC OIL FILTER-4700372229",
+      "COPPER WASHER-00108618R1-PB",
+      "WASHER SEALING-006011056B1",
+      "AIR FILTER CATRDIGE - 2869357",
+      "FUEL FILTER - 001081778R92"
+    ]
+  },
+  {
+    "material_group": "MAT0464",
+    "group_name": "MAT0464",
+    "count": 114,
+    "sample_descriptions": [
+      "WALL PANEL PUF 50 MM",
+      "WALL PANEL PUF80 MM",
+      "BOILER MAIN STRUCTURE-BBU.10",
+      "BOILER STAIRCASE & ACCESSORIES-BBU.20",
+      "HANDRAILS & ACCESSORIES-BBU.30"
+    ]
+  },
+  {
+    "material_group": "MAT0275",
+    "group_name": "MAT0275",
+    "count": 113,
+    "sample_descriptions": [
+      "FIRE EXTINGUISH DCO 4 KG",
+      "FIRE EXTINGUISH WATER TYPE 9 LTR",
+      "Extinguisher-Fire-ABC-9kg",
+      "FIRE EXTINGUISHER;2KG",
+      "FIRE EXTINGUISHER;ABC DRY POWDER,6KG"
+    ]
+  },
+  {
+    "material_group": "MAT0247",
+    "group_name": "MAT0247",
+    "count": 113,
+    "sample_descriptions": [
+      "MAIN ARD TRANSFORMER 3.3KVA,50HZ",
+      "MAIN ARD TRANSFORMER 3.3KVA,750 VA,50HZ",
+      "TRANSFORMER CHARGER,CT-750VA/0118/61",
+      "150NB BEARING",
+      "150NB SEAL SPACER"
+    ]
+  },
+  {
+    "material_group": "MAT0035",
+    "group_name": "MAT0035",
+    "count": 105,
+    "sample_descriptions": [
+      "15T DGEOT CRANE",
+      "DIA 1900MM BUTTERFLY VALVES",
+      "DIA 1600MM BUTTERFLY\u00a0 VALVES",
+      "DIA 1600MM DPCV VALVES",
+      "FRP STRAIGHT LADDER-2.80 METER  HEIGHT"
+    ]
+  },
+  {
+    "material_group": "MAT0167",
+    "group_name": "MAT0167",
+    "count": 103,
+    "sample_descriptions": [
+      "Paint-Spray Gun",
+      "HP PAINT HOSE - 1/4 IN X 1 MTR",
+      "PAINT - PENTAZONE 10-24397",
+      "PAINTER SUITS FULL APRON",
+      "HP PAINT HOSE - 3/8 IN X 5 MTR"
+    ]
+  },
+  {
+    "material_group": "PUMPMOTOR",
+    "group_name": "PUMPS & MOTORS",
+    "count": 102,
+    "sample_descriptions": [
+      "SLEEVE;OEM:P2200134,F\\PTO&PUMP",
+      "OPENWELL SUBMERSIBLE PUMPSET 1HP 1 PH",
+      "SUBMERSIBLE PUMP SET",
+      "OPENWELL SUBMERSIBLE PUMP 5HP",
+      "OPENWELL SUBMERSIBLE PUMP 5HP"
+    ]
+  },
+  {
+    "material_group": "MAT0279",
+    "group_name": "MAT0279",
+    "count": 102,
+    "sample_descriptions": [
+      "AQUEOUS FILM FORMING FOAM 3%",
+      "FIRE WATER PUMPS 96 -72390",
+      "FIRE WATER PUMPS 96 -72391",
+      "SPARES FOR FIRE FIGHTING PUMP",
+      "FOAM MAKER WITH VAPO-74249"
+    ]
+  },
+  {
+    "material_group": "MAT0133",
+    "group_name": "MAT0133",
+    "count": 101,
+    "sample_descriptions": [
+      "RATCHET LEVER HOIST -43792",
+      "TOWER HOIST WITH 150-64953",
+      "ELECTRIC HOIST 7.5 TON CAPACITY",
+      "ELECTRIC HOIST 1 TON CAPACITY",
+      "ELECTRIC HOIST 10 TON CAPACITY"
+    ]
+  },
+  {
+    "material_group": "MAT0174",
+    "group_name": "MAT0174",
+    "count": 101,
+    "sample_descriptions": [
+      "Handle Rotary MCCB 160A",
+      "Handle-T",
+      "Handle-Window",
+      "Key-Lock",
+      "Hings-4\""
+    ]
+  },
+  {
+    "material_group": "MAT0410",
+    "group_name": "MAT0410",
+    "count": 99,
+    "sample_descriptions": [
+      "LED TV 55 INCH",
+      "LIU 48 PORT",
+      "48 CORE SM ARMOURED OFC CABLE",
+      "AIR REPEATER VHF BAND",
+      "AIR REPEATER UHF BAND"
+    ]
+  },
+  {
+    "material_group": "MAT0020",
+    "group_name": "MAT0020",
+    "count": 98,
+    "sample_descriptions": [
+      "MS RAIL 60 LB",
+      "SINGLE TOWEL RAIL 450 MM",
+      "S.S.RAILLING CAPS 50-13724",
+      "TOWER RAILS",
+      "RAILS 1.07 MTRS LENGTH"
+    ]
+  },
+  {
+    "material_group": "MAT0311",
+    "group_name": "MAT0311",
+    "count": 96,
+    "sample_descriptions": [
+      "CEILING FAN 1200MM",
+      "EXHAUST FAN 225 MM S-51328",
+      "Fan-Exhaust-Heavy Duty-300mm",
+      "Fan-Wall Mounting-400mm",
+      "Mixer-100013558"
+    ]
+  },
+  {
+    "material_group": "MDCL&HELT",
+    "group_name": "MEDICAL & HEALTH CAR",
+    "count": 94,
+    "sample_descriptions": [
+      "MEDICAL OXYGEN CYLIN-65393",
+      "MEDICAL COPPER GAS PIPE LINE",
+      "MEDICAL ADHESIVE TAPE 1 INCH",
+      "MEDICAL PROCEDURE TRAY",
+      "MEDICAL RESUSCITATION CRASH CART"
+    ]
+  },
+  {
+    "material_group": "MAT0093",
+    "group_name": "MAT0093",
+    "count": 93,
+    "sample_descriptions": [
+      "FLOOR TILES - 600 MM X 1200 MM",
+      "WALL TILES 300 MM X 450 MM",
+      "TILES,PAISLEY DK,200 X 300 MM",
+      "TILES,ONDE LIGHT,200 X 300 MM",
+      "TILES,ONDE DK,200 X 300 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0067",
+    "group_name": "MAT0067",
+    "count": 90,
+    "sample_descriptions": [
+      "PIPE UPVC 200MM",
+      "PIPE UPVC 250MM",
+      "UPVC BALVALVE - 1/2IN",
+      "UPVC MABT 25MM",
+      "UPVC METAL ELBOW - 1/2IN"
+    ]
+  },
+  {
+    "material_group": "MAT0269",
+    "group_name": "MAT0269",
+    "count": 89,
+    "sample_descriptions": [
+      "RO WATERPLANT-250L/HR",
+      "WATERPLANT, RO -250l/HR",
+      "RO WATERPLANT-500L/HR",
+      "RO WATERPLANT-1000L/HR",
+      "MAKE-UP WATER TANK"
+    ]
+  },
+  {
+    "material_group": "MAT0149",
+    "group_name": "MAT0149",
+    "count": 86,
+    "sample_descriptions": [
+      "LOAD CELL 1.5T CAP",
+      "LOAD CELL;2TON",
+      "LOAD CELL;20KG",
+      "3500Kg 1804001 Load Cell-1804001",
+      "LOAD CELL;CABLE,REF:ETCX000032,0.1T&12M"
+    ]
+  },
+  {
+    "material_group": "MAT0100",
+    "group_name": "MAT0100",
+    "count": 86,
+    "sample_descriptions": [
+      "19.0 SWG COPPER WINDING WIRE",
+      "23SWG COPPER WINDING WIRE 5HP",
+      "CABEL TRAY HDG P 200X50X2MM",
+      "HEAT SHRINK TUBING 63 MM",
+      "WINDING COPPER WIRE 1.2 SWG"
+    ]
+  },
+  {
+    "material_group": "PRNT&STNR",
+    "group_name": "PRINTING & STATIONER",
+    "count": 85,
+    "sample_descriptions": [
+      "SCISSOR - 190 MM",
+      "SHARPNER",
+      "Scale-1F-Steel",
+      "Tape-Cello-2\"",
+      "Stamp Pad"
+    ]
+  },
+  {
+    "material_group": "MAT0127",
+    "group_name": "MAT0127",
+    "count": 85,
+    "sample_descriptions": [
+      "ADMIXTURE JAR 10 LTR",
+      "CARDIUM COMPOUND",
+      "ADMIXTURE CFLOW 251U",
+      "RENDEROC SP40",
+      "ADMIXTURE CONPLAST WL"
+    ]
+  },
+  {
+    "material_group": "SEMFINMAT",
+    "group_name": "SEMI-FINISHED MATERI",
+    "count": 85,
+    "sample_descriptions": [
+      "BUSH,GUN METAL,TOP ROLLER-ID275XOD315MM",
+      "BUSH,GUN METAL,B/ROLLER-ID255XOD295MM",
+      "MS FLANGE-ID1232XOD1530XPCD1380X1200MM",
+      "MS FLANGE-ID1232XOD1485XPCD380X1200MM",
+      "MS FLANGE,PN16-OD840XID625XPCD770X20MM"
+    ]
+  },
+  {
+    "material_group": "MAT0104",
+    "group_name": "MAT0104",
+    "count": 84,
+    "sample_descriptions": [
+      "TRANSFARMER BREATHER",
+      "DISTRIB.TRANSFORMER-500KVA,6.6/0.433KV",
+      "DISTRIBUTION TRANSFO-27320",
+      "VOLTAGE TRANSFERMER -63291",
+      "VOLTAGE TRANSFERMER -63413"
+    ]
+  },
+  {
+    "material_group": "GROCERIES",
+    "group_name": "GROCERIES",
+    "count": 84,
+    "sample_descriptions": [
+      "ALUMINIUM SAMPLE JAR CONTAINER & COVER",
+      "TOOTH PASTE",
+      "TASKI R-3;CLEANER-CUM-SANITISER",
+      "TASKI R-2;CLEANER-CUM-SANITISER",
+      "TASKI R-5"
+    ]
+  },
+  {
+    "material_group": "MAT0296",
+    "group_name": "MAT0296",
+    "count": 84,
+    "sample_descriptions": [
+      "THROTTLE VALVE LEVER-3121006500",
+      "ADAPTER - 3131014100",
+      "BRAKE RING - 3132001800",
+      "BUSHING - 3132000500",
+      "CHUCK INSERT 22 MM-G5609282"
+    ]
+  },
+  {
+    "material_group": "MAT0097",
+    "group_name": "MAT0097",
+    "count": 83,
+    "sample_descriptions": [
+      "1.1 KV CABLE JOINT K-56088",
+      "1.1KV CABLE JOINT KI-56094",
+      "1.1KV CABLE JOINT KI-56145",
+      "ACC 50 CABLE JOINT PASTE",
+      "WELDING CABLE JOINTS"
+    ]
+  },
+  {
+    "material_group": "MAT0165",
+    "group_name": "MAT0165",
+    "count": 82,
+    "sample_descriptions": [
+      "RELIEF VALVE - 11708326",
+      "PRESSURE RELIEF VALVE - 88177889",
+      "SPARES FOR VACUUM RELIEF VALVE",
+      "Valve-Pressure",
+      "DIESEL RELIEF VALVE"
+    ]
+  },
+  {
+    "material_group": "MAT0408",
+    "group_name": "MOTOR",
+    "count": 82,
+    "sample_descriptions": [
+      "6.6KV,2P,700KW MOTOR,AWP08-P-203A/B/C",
+      "6.6KV,2P,450KW, MOTOR,NA1-P-201C/D",
+      "MOTOR GP-STG -3829606",
+      "DRILLING MOTOR1150HP 858KW-5GEB22D4",
+      "ELECTRIC FLANGE MOTOR 2HP,3PH,1440RPM"
+    ]
+  },
+  {
+    "material_group": "MAT0310",
+    "group_name": "MAT0310",
+    "count": 80,
+    "sample_descriptions": [
+      "Headset-Mobile",
+      "Headphones",
+      "MODULAR WORKSTATION -164260",
+      "CHAIR STANDS ONLY",
+      "WHEELS FOR CHAIRS"
+    ]
+  },
+  {
+    "material_group": "TEXT&FABR",
+    "group_name": "TEXTILES & FABRICS",
+    "count": 80,
+    "sample_descriptions": [
+      "WHITE SHIRT",
+      "T SHIRTS",
+      "MEIL SHIRTS 2016",
+      "BLUE SHIRT",
+      "RNCTPS-RAIN COAT-PANT-SHIRT TYPE"
+    ]
+  },
+  {
+    "material_group": "MAT0387",
+    "group_name": "MAT0387",
+    "count": 80,
+    "sample_descriptions": [
+      "1806-G-001 A/B FILTERS",
+      "120-G-0001 A/B Filters",
+      "120-G-1002 A/B AND 120-G-2002 A/B Filter",
+      "121-G-0201 A/B Filters",
+      "121-G-0203 A/B Filters"
+    ]
+  },
+  {
+    "material_group": "MAT0181",
+    "group_name": "TEMPARATURE GAUGES",
+    "count": 78,
+    "sample_descriptions": [
+      "TEMPERATURE GAUGE DS-61671",
+      "TEMPERATURE GAUGE;OEM:85648909,SANDVIK",
+      "TEMPERATURE GAUGE 0-1500 C",
+      "TEMPERATURE GAUGE 0-2500 C",
+      "TEMPERATURE GAUGE 0-4000 C"
+    ]
+  },
+  {
+    "material_group": "MAT0301",
+    "group_name": "MAT0301",
+    "count": 78,
+    "sample_descriptions": [
+      "AX 28 POKER VIBRATOR NEEDLE",
+      "CONNECTING TUBE 40MM",
+      "MK 12 GOV ASSLY",
+      "AX65 POKER VIBRATOR NEEDLE",
+      "VIBRATOR N TIP 60MM"
+    ]
+  },
+  {
+    "material_group": "MAT0010",
+    "group_name": "MAT0010",
+    "count": 78,
+    "sample_descriptions": [
+      "ROUGH SAND",
+      "SAND FOR RO PLANT",
+      "SANDAL POWDER",
+      "ROBO SAND",
+      "R SAND"
+    ]
+  },
+  {
+    "material_group": "PLST&RUB",
+    "group_name": "PLASTIC AND RUBBER S",
+    "count": 77,
+    "sample_descriptions": [
+      "BITUMEN MASTIC PAD --4204",
+      "TARPAULIN;HDPE,SZ:18X24FT",
+      "TARPAULIN;HDPE,SZ:30X24FT",
+      "TARPAULIN;HDPE,SZ:40X40FT",
+      "Tarpauline"
+    ]
+  },
+  {
+    "material_group": "MAT0468",
+    "group_name": "MAT0468",
+    "count": 76,
+    "sample_descriptions": [
+      "SS THREE SEATER CHAIR",
+      "STEEL REVOLVING STOOL",
+      "STRETCHER TROLLY WITH OXYGEN CAGE",
+      "FOLDING WHEEL CHAIR",
+      "FIXED WHEEL CHAIR"
+    ]
+  },
+  {
+    "material_group": "AGGREGATE",
+    "group_name": "AGGREGATES",
+    "count": 74,
+    "sample_descriptions": [
+      "METAL 12MM",
+      "GRAVEL - RED",
+      "PEBBLES 40 MM TO 60 MM",
+      "PEBBLES 20 MM TO 40 MM",
+      "PEBBLES 12 MM TO 20 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0354",
+    "group_name": "MAT0354",
+    "count": 74,
+    "sample_descriptions": [
+      "136-MX-4052 Agitator",
+      "136-MX-4078 Agitator",
+      "136-MX-4089 Agitator",
+      "136-MX-4352 Agitator",
+      "136-MX-4378 Agitator"
+    ]
+  },
+  {
+    "material_group": "CANTEEN",
+    "group_name": "CANTEEN",
+    "count": 74,
+    "sample_descriptions": [
+      "SS KITCHEN VESSELS",
+      "ALUMINIUM KITCHEN VESSELS",
+      "SS CAN-1LTR",
+      "SS HOTEL CHAMUKA-3.5IN",
+      "ALUMINIUM TOPE WITH LID 10KG"
+    ]
+  },
+  {
+    "material_group": "SER018",
+    "group_name": "SER018",
+    "count": 73,
+    "sample_descriptions": [
+      "Composite Supply of Works contract",
+      "Composite Supply of Works contract",
+      "Tower & Stubs",
+      "Bolts, Nuts & spring washers",
+      "Tower Accessories"
+    ]
+  },
+  {
+    "material_group": "MAT0437",
+    "group_name": "MAT0437",
+    "count": 71,
+    "sample_descriptions": [
+      "1806-V-004",
+      "136-V-1004 A/B Vessel",
+      "136-V-1030 A/B Vessel",
+      "136-V-2110 Vessel",
+      "136-V-2112 A/B Vessel"
+    ]
+  },
+  {
+    "material_group": "MAT0151",
+    "group_name": "MAT0151",
+    "count": 68,
+    "sample_descriptions": [
+      "PIPE COMPLETE - MT31012813",
+      "PIN - RC68166560",
+      "ASSY ALTERNATOR - 1735664014",
+      "BELT FAN - 1A48097010",
+      "ASSY TANK RESERVE - 4810058474"
+    ]
+  },
+  {
+    "material_group": "MAT0001",
+    "group_name": "MAT0001",
+    "count": 67,
+    "sample_descriptions": [
+      "Bit-Vermeer-Hard-4 width,10long",
+      "GRE PIPE 10\" CUT",
+      "Bit-Vermeer-Crocodile-4 width,10long",
+      "Bit-Pilot-114.3mm",
+      "Bit-Core-102mm x 1000mm"
+    ]
+  },
+  {
+    "material_group": "MAT0016",
+    "group_name": "MAT0016",
+    "count": 67,
+    "sample_descriptions": [
+      "AC METAL BOX ANCHOR",
+      "TOP ANCHOR PLATE",
+      "ANCHOR PLATE 10X100X100MM",
+      "ANCHOR PLATE 12-30/740 PCD",
+      "SELF DRILLING ANCHOR-49117"
+    ]
+  },
+  {
+    "material_group": "MAT0056",
+    "group_name": "PSLV VALVE",
+    "count": 67,
+    "sample_descriptions": [
+      "ZERO VELOCITY VALVE (PSLC ) 3000MM PN16",
+      "PROPORTIONAL VALVE STW0366-1X/X2-40",
+      "PSLC 3200 VALVE",
+      "SEALING STRIP 2MM THICK, 8MM HIGHT",
+      "ANGULAR CONTACT BALL BEARING 7202B"
+    ]
+  },
+  {
+    "material_group": "MAT0144",
+    "group_name": "MAT0144",
+    "count": 66,
+    "sample_descriptions": [
+      "CHARGER BOARD FOR UPS SYSTEM",
+      "UPS Set 1KVA",
+      "COMPOSITE DECK PANEL 1.25MM THK",
+      "COMPOSITE DECK PANEL 0.8 MM",
+      "EDGE ANGLE,E250,GSM-275,75X75X1.6 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0006",
+    "group_name": "MAT0006",
+    "count": 66,
+    "sample_descriptions": [
+      "RESINE CAUPLES FAST SETTING",
+      "RESINE CAUPLES SLOW SETTING 40MM",
+      "RESIN",
+      "EPOXY RESIN SOLUTION",
+      "POLYMINE RESIN SOLUTION"
+    ]
+  },
+  {
+    "material_group": "MAT0141",
+    "group_name": "MAT0141",
+    "count": 65,
+    "sample_descriptions": [
+      "HDB ISOLATOR 3150A 63KA/S ,420KV, 1ES",
+      "HDB ISOLATOR 3150A 63KA/S ,420KV, 2ES",
+      "HDB ISOLATOR 2000A 63KA/S ,420KV, 1ES",
+      "HDB ISOLATOR 2000A 63KA/S ,420KV,2ES",
+      "420KV ISOLATOR FEMALE CONTACT ASSEMBLY"
+    ]
+  },
+  {
+    "material_group": "MAT0117",
+    "group_name": "MAT0117",
+    "count": 62,
+    "sample_descriptions": [
+      "MODBUS MASTER MODULE,RS-485-IC200CMM020",
+      "RX31 CPE330 WITH ENERGY PACK-IC695ACC402",
+      "ANALOG OUTPUT,13B,8C-IC200ALG326",
+      "POS LOGIC 0.5amp,24VDC &ESCP16-IC-MDL741",
+      "RMX CABLE;REF:VMICBL000F6002"
+    ]
+  },
+  {
+    "material_group": "MAT0463",
+    "group_name": "MAT0463",
+    "count": 62,
+    "sample_descriptions": [
+      "DOUBLE SEA SAW",
+      "TRY SQUARE 36 INCH",
+      "TURNING BORING BAR -A20QPDUNR-11",
+      "LKM-SER-001 PANEL",
+      "PANEL ELECTRICAL LT MOVDB 18WAY"
+    ]
+  },
+  {
+    "material_group": "MAT0246",
+    "group_name": "MAT0246",
+    "count": 62,
+    "sample_descriptions": [
+      "PRESSURE CONTROLLER PU5400-SEG14-B-DVG",
+      "PRESSURE TRANSDUCER PT5-30M-7/1, 6\"",
+      "BEARING HOUSING PUMP FOR PPH-5",
+      "HIGH PRESSURE HOSE PIPE 330BAR 4.3MTR",
+      "HYD OIL FILTER ELEMENT - HP3202A10ANP01"
+    ]
+  },
+  {
+    "material_group": "MAT0194",
+    "group_name": "MAT0194",
+    "count": 58,
+    "sample_descriptions": [
+      "ADD-ON BLOCK-3RH2911-1HA22",
+      "ALALOG METER 0-10A",
+      "CONVERTER BOARD 220V AC,24VDC",
+      "VOLTMETER 0-300V AC",
+      "CYCLIC TIMER-QT,240VAC,16A"
+    ]
+  },
+  {
+    "material_group": "MAT0349",
+    "group_name": "Gas products",
+    "count": 58,
+    "sample_descriptions": [
+      "PNG-Domestic",
+      "PNG-Industrial",
+      "PNG-Commercial",
+      "CNG-Own bunks",
+      "Compressed Natural Gas"
+    ]
+  },
+  {
+    "material_group": "MAT0459",
+    "group_name": "MAT0459",
+    "count": 58,
+    "sample_descriptions": [
+      "VRAY SOLO ANNUL NODE LOCK LICENSE",
+      "PTC CREO DESIGN ESSENTIALS",
+      "WEBX MEETING CENTER",
+      "NAVISWORKS MANAGE",
+      "BIM SOFTWARE AND REVIT"
+    ]
+  },
+  {
+    "material_group": "MAT0238",
+    "group_name": "MAT0238",
+    "count": 57,
+    "sample_descriptions": [
+      "LOVE JOY COUPLING L 70",
+      "LOVE JOY COUPLING L 75",
+      "LOVE JOY COUPLING L 95",
+      "LOVE JOY COUPLING SW 190",
+      "LOVE JOY COUPLING SW 275"
+    ]
+  },
+  {
+    "material_group": "MAT0337",
+    "group_name": "MAT0337",
+    "count": 56,
+    "sample_descriptions": [
+      "FUEL SEPARATOR - TE20760/SFS1280",
+      "FILTER;FUEL,WATER SEPARATOR;REF:398300",
+      "SEPARATOR;FUEL WATER,REF:F0341340",
+      "OIL SEPARATOR KIT-PT NO:2901162600",
+      "OIL SEPARATOR KIT 8000HRS - 29101056622"
+    ]
+  },
+  {
+    "material_group": "MAT0176",
+    "group_name": "MAT0176",
+    "count": 55,
+    "sample_descriptions": [
+      "ELEVATOR CAPACITY 680KG",
+      "RACK & PINION LIFT TRAVEL HEIGHT 35.0MTR",
+      "CABLE GUIDE;ASSY-N-,REF:PELF908000",
+      "ELECTRO HYD. THRUSTER BRAKE MDT 400-68",
+      "THIMBLE ROD"
+    ]
+  },
+  {
+    "material_group": "MAT0014",
+    "group_name": "TMT BARS",
+    "count": 55,
+    "sample_descriptions": [
+      "BRASS RECTANGULAR ROD 20MM X 8MM",
+      "SQUARE BAR,MS,E250,50 X 50 MM",
+      "RECTANGULAR TUBE,NS,YST240,80X40X4.0 MM",
+      "SQUARE TUBE(SHS),MS,E350,150X150X8.0 MM",
+      "SQUARE TUBE(SHS),MS,E250,200X200X8.0 MM"
+    ]
+  },
+  {
+    "material_group": "HEM",
+    "group_name": "HEM",
+    "count": 53,
+    "sample_descriptions": [
+      "Backhoe loader",
+      "GANTRY CRANE",
+      "TRUCK MOUNTED CRANE-150TON",
+      "MAN LIFTER,32MTR,360KG",
+      "TRUCK MOUNTED CRANE-50TON"
+    ]
+  },
+  {
+    "material_group": "MAT0252",
+    "group_name": "MAT0252",
+    "count": 52,
+    "sample_descriptions": [
+      "SOLAR WATER HEATER SYSTEMS",
+      "SOXHLET EXTRACTION HEATER",
+      "CO2 REGULATOR HEATERS",
+      "WATER HEATER EXCHANGER 850MMLG (BIG)",
+      "CO2 GAS PREHEATERS"
+    ]
+  },
+  {
+    "material_group": "MAT0146",
+    "group_name": "MAT0146",
+    "count": 51,
+    "sample_descriptions": [
+      "48V/100A FLOAT CUM BOOST CHARGER",
+      "220V/50A FLOAT CUM BOOST CHARGER",
+      "110V/40A FLOAT CUM BOOST CHARGER",
+      "110V/45A FLOAT CUM BOOST CHARGER",
+      "Charger-Turbo-64091007003"
+    ]
+  },
+  {
+    "material_group": "MAT0053",
+    "group_name": "MAT0053",
+    "count": 50,
+    "sample_descriptions": [
+      "Ball-Foot",
+      "FOOT VALVE;CI,SZ:6 IN,BALL TYP WITH F/E",
+      "CI FOOT VALVE 2\" BALL TYPE WITH S/E",
+      "BREAK FOOT VALVE ASSYMBLY",
+      "BREAK FOOT VALVE KIT"
+    ]
+  },
+  {
+    "material_group": "MAT0076",
+    "group_name": "MAT0076",
+    "count": 50,
+    "sample_descriptions": [
+      "CURRING PUMP - 1.5 HP",
+      "HIGH TEMP SILICON HOSE \u00c3\u0192\u00c6\u2019\u00c3\u2039\u00c5\u201c125 MM 50",
+      "TEE,PVC,PN6,63 X 32 MM",
+      "HYDROCYCLONE FILTER 25M3/HR,W/BEND",
+      "FLANGE,PVC,ID111.85,OD184,PCD145,H-18/8"
+    ]
+  },
+  {
+    "material_group": "MAT0253",
+    "group_name": "MAT0253",
+    "count": 49,
+    "sample_descriptions": [
+      "GI STRIP HEATER - 250 X 160 MM",
+      "HEATER ELEMENT 1000 WATT",
+      "HEATER ELEMENT 1500 WATT",
+      "M TYPE HEATER 415 V-800W",
+      "PENCIL HEATER,15 X 50 MM,150W,240V"
+    ]
+  },
+  {
+    "material_group": "MAT0371",
+    "group_name": "MAT0371",
+    "count": 48,
+    "sample_descriptions": [
+      "120\u00e2\u20ac\u0090C\u00e2\u20ac\u00901002 Column",
+      "120\u00e2\u20ac\u0090C\u00e2\u20ac\u00902002 Column",
+      "120\u00e2\u20ac\u0090C\u00e2\u20ac\u00901001 Column",
+      "120\u00e2\u20ac\u0090C\u00e2\u20ac\u00902001 Column",
+      "121\u00e2\u20ac\u0090C\u00e2\u20ac\u00901201 Column"
+    ]
+  },
+  {
+    "material_group": "MAT0044",
+    "group_name": "MAT0044",
+    "count": 47,
+    "sample_descriptions": [
+      "SNOWCEM BRICK RED",
+      "RED BRICKS (215 X 95 X 65)",
+      "ARENA CEMENT BEIGE 600X600MM",
+      "ACID RESISTANT BRICKS 230 X 114 X 75 MM",
+      "FLY ASH BRICKS 11 X 8 X 5.5 IN"
+    ]
+  },
+  {
+    "material_group": "MAT0240",
+    "group_name": "MAT0240",
+    "count": 47,
+    "sample_descriptions": [
+      "PNEUMATIC POWER CYLINDER,PCD 04IN X 08IN",
+      "EXHAUST FAN 3570 CUM/HR 15MM WC",
+      "EXHAUST FAN 8240CUM/HR 15 MM WC",
+      "LOUVERS FOR 450MM EXHUAST FAN",
+      "LOUVERS FOR FLP 450MM EXHUAST FAN"
+    ]
+  },
+  {
+    "material_group": "MAT0449",
+    "group_name": "MAT0449",
+    "count": 45,
+    "sample_descriptions": [
+      "ELECTRO CHLORINATOR 125 TO 200 KLD",
+      "ELECTRO CHLORINATOR 25 TO 100 KLD",
+      "ELECTRO CHLORINATOR 225 TO 500 KLD",
+      "ELECTRO CHLORINATOR 550 TO 1000 KLD",
+      "NITROGEN GENERATION PACKAGE 63NM3/HR"
+    ]
+  },
+  {
+    "material_group": "MAT0051",
+    "group_name": "MAT0051",
+    "count": 44,
+    "sample_descriptions": [
+      "1/2 SS NEEDLE VALVE -SCREW END",
+      "3/4\"NB SS NEEDLE VALVE FLANGED END",
+      "NEEDLE VALVE 1\" 800#",
+      "Valve-Needle-1/2\"",
+      "NEEDLE VALVE - 1/4\" -60600"
+    ]
+  },
+  {
+    "material_group": "MAT0087",
+    "group_name": "MAT0087",
+    "count": 42,
+    "sample_descriptions": [
+      "PNEUMATIC JACK STAND 2 TON",
+      "PNEUMATIC JACK STAND 3 TON",
+      "PNEUMATIC JACK STAND 6 TON",
+      "AIR HYDRAULIC JACK 30 TON",
+      "NEEDLE SCALER/CHISEL - 8941071200"
+    ]
+  },
+  {
+    "material_group": "MAT0063",
+    "group_name": "MAT0063",
+    "count": 42,
+    "sample_descriptions": [
+      "COPPER PIPE 0.5 MM",
+      "Pipe-6mm-Copper",
+      "COPPER PIPE 10MM DIA",
+      "COPPER PIPE 30MM X 1000MM LONG",
+      "COPPER PIPE -15 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0271",
+    "group_name": "MAT0271",
+    "count": 42,
+    "sample_descriptions": [
+      "AC REFRIGERANT GAS R134A",
+      "CO2 20% AND ARGON 80%  GAS CYLENDER",
+      "CHLORINE GAS CYLINDER CAP:900KG",
+      "REFRIGERANT GAS R22",
+      "ARGON GAS"
+    ]
+  },
+  {
+    "material_group": "MAT0316",
+    "group_name": "MAT0316",
+    "count": 42,
+    "sample_descriptions": [
+      "Fork Lift",
+      "FILTER PA RFM185 - 4174140",
+      "HIRE CHARGES FOR 10 TON FORK LIFT",
+      "HIRE CHARGES FOR 5 TON FORK LIFT",
+      "RADIAL TUBE - 9.00X20"
+    ]
+  },
+  {
+    "material_group": "MAT0287",
+    "group_name": "MAT0287",
+    "count": 42,
+    "sample_descriptions": [
+      "AIR BREAK CONTACTOR-3TS34010AZ908K",
+      "AIR COOLER MOTOR 450W,415V,RPM-1400 3PH",
+      "BUCKET(POLYURETHANE MESH)",
+      "CSK HT BOLTS WITH DOUBLE NUTS M40X1MTR",
+      "CYLINDER BODY PCC 22100"
+    ]
+  },
+  {
+    "material_group": "MAT0191",
+    "group_name": "MAT0191",
+    "count": 41,
+    "sample_descriptions": [
+      "FLOW ELEMENT 2 IN 600#",
+      "CI MECHANICAL FLOW METER 2IN-0TO 40M3/HR",
+      "TRAVELING WATER SCREEN SYSTEM",
+      "SPARES FOR TRAVELING WATER SCREENS - TWS",
+      "ELECTROMA.FLOW METER,DN500,0-0.43 M3/SE"
+    ]
+  },
+  {
+    "material_group": "MAT0398",
+    "group_name": "MAT0398",
+    "count": 41,
+    "sample_descriptions": [
+      "136-E-1202 Electric Heaters",
+      "136-E-2114 Electric Heaters",
+      "1807-PA-131   Heater",
+      "1807-EE-114   Heater",
+      "1807-EE-150   Heater"
+    ]
+  },
+  {
+    "material_group": "MAT0415",
+    "group_name": "MAT0415",
+    "count": 41,
+    "sample_descriptions": [
+      "PWTP-APFC-01 APFC Panel",
+      "PWTP-HVP-01 HV Panel",
+      "MUD PCC PANEL SP8715",
+      "FRONT TRIM PANEL TOP 400X200 MM",
+      "BUS BAR BOX 63AMP - 400 X 300 X 150MM"
+    ]
+  },
+  {
+    "material_group": "MAT0188",
+    "group_name": "MAT0188",
+    "count": 41,
+    "sample_descriptions": [
+      "SWITCH MANAGED  16 PORT POE",
+      "SWITCH , 16 PORT POE",
+      "UNIFI AC IN-WALL ACCESS POINT",
+      "ROUTER -WI-FI",
+      "11 KV OUTDOOR RMU UNIT IP55 1250A"
+    ]
+  },
+  {
+    "material_group": "MAT0452",
+    "group_name": "MAT0452",
+    "count": 41,
+    "sample_descriptions": [
+      "ANALOG AMPLIFIER MODULE - VT 11118-10",
+      "STRAIGHT RUN OF INDOOR BUSDUCT-415V",
+      "STRAIGHT RUN OF OUTDOOR BUSDUCT-415V",
+      "WALL FRAME ASSEMBLY-415V",
+      "MARSHALLING BOX-415V"
+    ]
+  },
+  {
+    "material_group": "MAT0438",
+    "group_name": "MAT0438",
+    "count": 39,
+    "sample_descriptions": [
+      "VARIABLE FREQUENCY DRIVE - 10 MVA",
+      "Mixer Motor VFD & T/F for 136-LZ-7301",
+      "Mixer Motor  VFD & T/F for 136-LZ-7001",
+      "Gear pump Motor VFD& T/F for 136-LZ-7301",
+      "Gear Pump Motor VFD& T/F for 136-LZ-7001"
+    ]
+  },
+  {
+    "material_group": "MAT0232",
+    "group_name": "MAT0232",
+    "count": 38,
+    "sample_descriptions": [
+      "AUTO CAD/OTHER CD LAICENCE",
+      "NAVIS MANAGER",
+      "DIALUX SOFTWARE",
+      "DELL POWEREDGE T440 SERVER",
+      "TAB M9-TB 310FU/ZAC40038IN"
+    ]
+  },
+  {
+    "material_group": "MAT0033",
+    "group_name": "MAT0033",
+    "count": 38,
+    "sample_descriptions": [
+      "SCAFFOLDING PROP JACK 2.0 TO 3.5 MTR",
+      "1ST STAGE BODY GASKET FOR PUMP3006-101-3",
+      "1ST STAGE LATERN GLAND FOR PUMP 3006-10",
+      "1ST STAGE SLINGER SPRING FORPUMP3006-3-1",
+      "2ND STAGE CONE FOR PUMP 3006-605"
+    ]
+  },
+  {
+    "material_group": "MAT0037",
+    "group_name": "MAT0037",
+    "count": 37,
+    "sample_descriptions": [
+      "SPLIT AIR CONDITIONER 2.0 TON",
+      "HORIZONTAL OPENWELL -81119",
+      "FILL SHT MX75-8.1 LEH 86-4500-1,HVAC CT",
+      "FILL SHT MX75-8.1 LEH 86-4500-2,HVAC CT",
+      "S.T.NOZZLE 68-3738-051 PP, HVAC CT FAN"
+    ]
+  },
+  {
+    "material_group": "MAT0043",
+    "group_name": "MAT0043",
+    "count": 37,
+    "sample_descriptions": [
+      "ROUND BAR,EN36,190 MM",
+      "ROUND BAR,EN-353,180 MM",
+      "ROUND BAR,EN-36,330 MM",
+      "ROUND BAR,EN-36,420 MM",
+      "ROUND BAR,EN-36,590 MM"
+    ]
+  },
+  {
+    "material_group": "D.G.SET",
+    "group_name": "D.G.SET",
+    "count": 37,
+    "sample_descriptions": [
+      "Dg Set",
+      "62.5KVA DG set",
+      "10 KVA DG SET",
+      "15 KVA DG SET",
+      "250 KVA DG SET WITH AUTO LOGIC PANEL"
+    ]
+  },
+  {
+    "material_group": "CEMENT",
+    "group_name": "CEMENT",
+    "count": 36,
+    "sample_descriptions": [
+      "CEMENT OPC 43 GRADE BAGS",
+      "CEMENT;GR:OPC-53,BAGS",
+      "GROUND GRANULATED BLAST SLAG (GGBS)",
+      "CEMENT;GR:PSC,BAGS",
+      "CEMENT;GR:OPC-43,BULK"
+    ]
+  },
+  {
+    "material_group": "MAT0295",
+    "group_name": "MAT0295",
+    "count": 36,
+    "sample_descriptions": [
+      "ADAPTER 3100962300",
+      "BUTTON - 3106267800",
+      "CHECK NUT - 3125122100",
+      "CHUCK NUT - M31151221",
+      "COPPER WASHER 40MM FOR JACK HAMMER"
+    ]
+  },
+  {
+    "material_group": "MAT0171",
+    "group_name": "MAT0171",
+    "count": 35,
+    "sample_descriptions": [
+      "CS PIPE 10IN SCH STD A106 GR.B NACE",
+      "WINDOW,UPVC, 750X1200 MM",
+      "WINDOW,UPVC, 750X1800 MM",
+      "WINDOW,UPVC, 1200X1500 MM",
+      "VENTILATOR,UPVC, 1500X900 MM"
+    ]
+  },
+  {
+    "material_group": "CAP002",
+    "group_name": "CAP002",
+    "count": 35,
+    "sample_descriptions": [
+      "SCADA SYSTEM TAGS",
+      "HANDYCAM CAMCORDER",
+      "MS IRON RACK 1800X2125X600 MM",
+      "ROLD GOLD KANTA HARALU",
+      "MAC BOOK PRO 16IN"
+    ]
+  },
+  {
+    "material_group": "MAT0266",
+    "group_name": "MAT0266",
+    "count": 34,
+    "sample_descriptions": [
+      "ASH CONDITIONER WATER PUMP",
+      "LP WATER PUMP",
+      "ECO BOOSTER WATER PUMP",
+      "EXPANSION JOINT (GLAND TYPE) 125NB",
+      "PD PUMP (SLAVE) 35/12/5"
+    ]
+  },
+  {
+    "material_group": "MAT0017",
+    "group_name": "MAT0017",
+    "count": 34,
+    "sample_descriptions": [
+      "KADAPA STONE 23 INCH X 23 INCH",
+      "GRANITES",
+      "KADAPA STONE 1 X 5 FEET",
+      "4 SEATER TOP GRANITE-64565",
+      "LIMESTONE"
+    ]
+  },
+  {
+    "material_group": "MAT0218",
+    "group_name": "MAT0218",
+    "count": 34,
+    "sample_descriptions": [
+      "CARTRIDGE TONER-36A",
+      "HP CARTRIDGE 202A MAGENTA",
+      "HP CARTRIDGE 202A CYAN",
+      "HP CARTRIDGE 202A YELLOW",
+      "HP CARTRIDGE 680 TRI COLOR"
+    ]
+  },
+  {
+    "material_group": "MAT0150",
+    "group_name": "QRDA VALVES",
+    "count": 32,
+    "sample_descriptions": [
+      "QRDA MS VALVES 350MM DIA 16KG/CM2",
+      "QRDA VALVE TOP BODY CASTING DIA 150MM",
+      "QRDA NAME PLATE  1X70X110MM",
+      "MS QRDA VALVE 200 MM DIA PN 10",
+      "MS QRDA VALVE 250 MM DIA PN 10"
+    ]
+  },
+  {
+    "material_group": "MAT0423",
+    "group_name": "MAT0423",
+    "count": 32,
+    "sample_descriptions": [
+      "1807-FH-340 A/B ROTARY FEEDER",
+      "1807-FH-341 A/B ROTARY FEEDER",
+      "RF GEAR MOTOR, 137-LZ-7001-FH-1-24IN",
+      "RF GEAR MOTOR, 137-LZ-7001-FH-2-24IN",
+      "RF GEAR MOTOR,137-FH-3401A-28IN"
+    ]
+  },
+  {
+    "material_group": "OFF ESTAB",
+    "group_name": "OFFICE ESTABLISHMENT",
+    "count": 32,
+    "sample_descriptions": [
+      "CONTAINER DINING 40 X 10 X 8.6FT",
+      "CONTAINER DINING 20 X 10 X 8.6FT",
+      "CONTAINER TOILET BLOCK 20 X 8 X 8.6FT",
+      "PREFABRICATED, DINING & KITCHEN",
+      "PREFABRICATED, QA & QC BLOCK"
+    ]
+  },
+  {
+    "material_group": "MAT0243",
+    "group_name": "MAT0243",
+    "count": 32,
+    "sample_descriptions": [
+      "BALANCE BUSH DRUM,BFP-FK4E36,POS NO-1",
+      "COAL FEEDER GEARBOX SIGHT GAUGE GLASS",
+      "COPPER GASKET,BFP-FK4E36,POS NO-10",
+      "INTER STAGE TAP-OFF P/RING,BFPFK4E36,P38",
+      "FEEDER MANAGEMENT RELAY -P44916J6M0710M"
+    ]
+  },
+  {
+    "material_group": "MPP",
+    "group_name": "MPP",
+    "count": 31,
+    "sample_descriptions": [
+      "COUPLING",
+      "BATTERY,VRLA 220V/300 AH",
+      "CS SEAMLESS PIPE88.9X5.49MM SA/A106G-B",
+      "ZA TANK 75 KL",
+      "ZA TANK 100 KL"
+    ]
+  },
+  {
+    "material_group": "MAT0363",
+    "group_name": "MAT0363",
+    "count": 31,
+    "sample_descriptions": [
+      "121-K-1001 A/B;121-K-2001A/B MainBlowers",
+      "121-K-1002 A/B  121-K-2002 A/B Incinerat",
+      "1807-K-111 N2Regeneration Recycle Blower",
+      "137-K-1101 Recycle Blower",
+      "M 24 HSFG WASHER"
+    ]
+  },
+  {
+    "material_group": "MAT0220",
+    "group_name": "MAT0220",
+    "count": 31,
+    "sample_descriptions": [
+      "MONITOR, T-LED, 42 IN",
+      "GALVANIZED MS GRATINGS 35 X 5 MM THK.",
+      "AUTO.SELF CLEA.FILTER,SA106B,65NB,50MM",
+      "AUTO.SELF CLEA.FILTER,SA106B,80NB,50MM",
+      "DUPLEX STRAINER,SA106B,80NB,150\u00ce\u00bcM,PN6"
+    ]
+  },
+  {
+    "material_group": "MAT0027",
+    "group_name": "CEMENT",
+    "count": 30,
+    "sample_descriptions": [
+      "GROUND GRANULATED BLAST SLAG (GGBS) BULK",
+      "FLY ASH",
+      "Wet Mix Macadam",
+      "MICRO FINE-SUYOG",
+      "CEMENT OPC  53 GRADE"
+    ]
+  },
+  {
+    "material_group": "MAT0083",
+    "group_name": "MAT0083",
+    "count": 30,
+    "sample_descriptions": [
+      "NANI TRAP JALLEY",
+      "PVC P-TRAP GREY 110MM",
+      "Trap-Bottle",
+      "COCROACH TRAP",
+      "PACKING STRAP VIRGIN- 0.6 MM X 15.00 MM"
+    ]
+  },
+  {
+    "material_group": "BRCK&BLCK",
+    "group_name": "BRICKS & BLOCKS",
+    "count": 30,
+    "sample_descriptions": [
+      "Bricks-Cement",
+      "RED BRICKS",
+      "FLYASH BRIKS",
+      "FLY ASH BRICKS 6IN X 8IN X 12IN",
+      "BRICKS"
+    ]
+  },
+  {
+    "material_group": "MAT0160",
+    "group_name": "MAT0160",
+    "count": 30,
+    "sample_descriptions": [
+      "DIAPHRAGM FOR25 NB PP DIAPHRAGM VALVE",
+      "NB PP DIAPHRAGM VALVE 25",
+      "DIAPHRAGM VALVE 1 IN 150 CLASS",
+      "DIAPHRAGM VALVE 2 IN 150#",
+      "DIAPHRAGM VALVE 3 IN 150#"
+    ]
+  },
+  {
+    "material_group": "MAT0454",
+    "group_name": "MAT0454",
+    "count": 30,
+    "sample_descriptions": [
+      "START GASKET PHE-TG AUXILIARY 3.6MM",
+      "CHANNEL GASKET PHE-SG AUXILIARY 3.6MM",
+      "START GASKET PHE-SG AUXILIARY 3.6MM",
+      "PLATE HEAT EXCHANGER CH.GASKET-FP40691NH",
+      "MINIMESS TEST COUPLING - 1/4 IN"
+    ]
+  },
+  {
+    "material_group": "MAT0110",
+    "group_name": "MAT0110",
+    "count": 29,
+    "sample_descriptions": [
+      "PLC MODULE,CPU1517F-3,6ES75173FPOOOABO",
+      "PLC MODULE,CPU1516F-3,6ES75163FN020ABO",
+      "SITOP PSU8200 24V/40A,6EP33378SBOOOAYO",
+      "DIGITAL INPUT MODULE 6ES71316BHO1OBAO",
+      "ELECTRONIC MODULE 6ES71366BA010CAO,ET200"
+    ]
+  },
+  {
+    "material_group": "MAT0050",
+    "group_name": "MAT0050",
+    "count": 28,
+    "sample_descriptions": [
+      "P.D.PUMP(MODEL NO-56-15534",
+      "P.D.PUMP(MODEL NO-F5-15535",
+      "VT PUMP,1373 M3/HR,HEAD-139M",
+      "VT PUMP,1550 M3/HR,HEAD-170.6M",
+      "VT PUMP,2709 M3/HR,HEAD-114.4M"
+    ]
+  },
+  {
+    "material_group": "MAT0055",
+    "group_name": "MAT0055",
+    "count": 28,
+    "sample_descriptions": [
+      "PLUG VAL,CS,CL800,SW,LVR,MOPD,0.75IN",
+      "PLUG VAL,CS,CL800,SW,LVR,MOPD,1IN",
+      "PLUG VAL,CS,CL800,SW,LVR,MOPD,1.5IN",
+      "PLUG VAL,CS,CL150,SW,LVR,MOPD,FLGD,2IN",
+      "PLUG VAL,CS,CL150,SW,LVR,MOPD,FLGD,3IN"
+    ]
+  },
+  {
+    "material_group": "HVAC",
+    "group_name": "HEATING VENTILATING",
+    "count": 28,
+    "sample_descriptions": [
+      "HYDROGEN COMPRESSOR 137-LZ-1501 A/B",
+      "DC COOLING FAN,6318/2 TDHHP-48VDC,128W",
+      "COOLING FAN,PUDC24U3CR-L38-24VDC",
+      "PWHT EQUIPMNET-HV-71210-75KV",
+      "FLAKE ICE PLANT - 10TPD"
+    ]
+  },
+  {
+    "material_group": "MAT0032",
+    "group_name": "MAT0032",
+    "count": 27,
+    "sample_descriptions": [
+      "BOX SPANAR 75MM",
+      "CREST SPAN 600X400MM",
+      "ACROW SPAN",
+      "TWDB 2 X 165 FT",
+      "PASTE CZH"
+    ]
+  },
+  {
+    "material_group": "GASSES",
+    "group_name": "GASSES",
+    "count": 27,
+    "sample_descriptions": [
+      "CYLINDER KEY - OXYGEN",
+      "OXYGEN CYLINDERS",
+      "OXYGEN CYLINDER FILLING",
+      "CYLINDER;OXYGEN GAS",
+      "CYLENDER;OXYGEN"
+    ]
+  },
+  {
+    "material_group": "MAT0256",
+    "group_name": "MAT0256",
+    "count": 27,
+    "sample_descriptions": [
+      "Tank-Coolant-Volvo 210",
+      "OIL LEVEL INDICATOR ALUMINIUM-14",
+      "BALANCING DRUM,C/F PUMP,WKVM 80/1+3,P603",
+      "BEARING BUSH,C/F PUMP,WKVM 80/1+3,P 529",
+      "CONSTANT LEVEL OILER"
+    ]
+  },
+  {
+    "material_group": "MAT0379",
+    "group_name": "MAT0379",
+    "count": 27,
+    "sample_descriptions": [
+      "MV VFD",
+      "DC DRIVE - MP210A4R",
+      "DI7529036002,HARD DRIVE 8GB DDR4 RAM ECC",
+      "DI7529036003,HARDDRIVE HDD PRO 8TB",
+      "DI7529036004,HARDDRIVE SSD 110960GB"
+    ]
+  },
+  {
+    "material_group": "MAT0451",
+    "group_name": "MAT0451",
+    "count": 27,
+    "sample_descriptions": [
+      "AIR HANDLING UNITS-HVAC",
+      "STRIP HEATERS-HVAC",
+      "CHILLED WATER PUMP-HVAC",
+      "CONDENSATE WATER PUMP-HVAC",
+      "PAN HUMIDIFIER UNIT-HVAC"
+    ]
+  },
+  {
+    "material_group": "MAT0030",
+    "group_name": "MAT0030",
+    "count": 26,
+    "sample_descriptions": [
+      "RESIN CAPSULE FS 40 X 300 MM",
+      "RESIN CAPSULE SS 40 X 300 MM",
+      "RESIN CAPSULE FS 25 X 300 MM",
+      "RESIN CAPSULE SS 25 X 300 MM",
+      "RESIN CAPSULE FS 32 X 300 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0356",
+    "group_name": "MAT0356",
+    "count": 26,
+    "sample_descriptions": [
+      "118-A-0001 AIR COOLERS",
+      "118-A-0002 AIR COOLERS",
+      "118-A-0003 AIR COOLERS",
+      "119-A-0001 AIR COOLERS",
+      "119-A-0002 AIR COOLERS"
+    ]
+  },
+  {
+    "material_group": "MAT0426",
+    "group_name": "MAT0426",
+    "count": 26,
+    "sample_descriptions": [
+      "136-TB-8141/8142/8143 Silos",
+      "136-TB-8441/8442/8443 Silos",
+      "136-TB-8021/8022/8023/8024 Silos",
+      "136-TB-8025/8026/8321/8322 Silos",
+      "136-TB-8323/8324/8325/8326 Silos"
+    ]
+  },
+  {
+    "material_group": "MAT0250",
+    "group_name": "MAT0250",
+    "count": 25,
+    "sample_descriptions": [
+      "VERTICAL TURBINE PUM-28408",
+      "VERTICAL TURBINE PUM-28508",
+      "HP TURBINE OIL GLAND",
+      "LP TURBINE THRUST PADS",
+      "RTDS WITH CABLES- TURBINE (DUPLEX TYPE)"
+    ]
+  },
+  {
+    "material_group": "MAT0278",
+    "group_name": "MAT0278",
+    "count": 25,
+    "sample_descriptions": [
+      "HVW SPRAY NOZZLES 20NB",
+      "FIRE ALARM FLASHER",
+      "ACP LOCKOUT STATION BLANK",
+      "8 ZONE MICROPROCES.BASED TALKBACK SYSTEM",
+      "CO2 DISCHARGE HORN"
+    ]
+  },
+  {
+    "material_group": "MAT0229",
+    "group_name": "MAT0229",
+    "count": 25,
+    "sample_descriptions": [
+      "SPEAKER WIRE 1.5SQMM",
+      "SPEAKER CABLE 0.5 SQMM 2 CORE",
+      "SPEAKER CABLE 1.5 SQMM 2 CORE",
+      "HAZARDOUS AREA LOUDSPEAKER 30W,120V AC",
+      "SPEAKER MNTG BRKT - 8003HAA07290N"
+    ]
+  },
+  {
+    "material_group": "MAT0404",
+    "group_name": "MAT0404",
+    "count": 25,
+    "sample_descriptions": [
+      "0.5\" VPCD11E04C Lift Check Valve",
+      "0.5\" VPCD11E04P Lift Check Valve",
+      "0.75\" VPCF33A02C Lift Check Valve",
+      "0.75\" VPCF33F04C Lift Check Valve",
+      "0.75\" VPCD11A02P Lift Check Valve"
+    ]
+  },
+  {
+    "material_group": "MAT0289",
+    "group_name": "MAT0289",
+    "count": 25,
+    "sample_descriptions": [
+      "17\" DISC CUTTER ASSY INCLUDING HD RING",
+      "BEARING STD - 9718PT1072",
+      "CYLINDEER HEAD GASKET - 1001280585825",
+      "CYLINDRICAL BOLT - 3360026883",
+      "ELEMENT - 2622402358"
+    ]
+  },
+  {
+    "material_group": "TRANSFORM",
+    "group_name": "TRANSFORMERS",
+    "count": 25,
+    "sample_descriptions": [
+      "POWER TRANSFORMER",
+      "TRANSFORMER 1600KVA, 11/0, 433KV",
+      "TRANSFORMER 500KVA, 11/0, 433KV",
+      "600 KVA TRANSFORMER",
+      "TRANSFORMER 1000 KVA"
+    ]
+  },
+  {
+    "material_group": "MAT0432",
+    "group_name": "MAT0432",
+    "count": 24,
+    "sample_descriptions": [
+      "4\" Swing Check Valve  ABD  UG Valves",
+      "6\" Swing Check Valve  ABD  UG Valves",
+      "6\" Swing Check Valve  CBD  UG Valves",
+      "2\" VSCA44A02U Swing Check Valve",
+      "2\" VSCA44B04P Swing Check Valve"
+    ]
+  },
+  {
+    "material_group": "MAT0299",
+    "group_name": "MAT0299",
+    "count": 23,
+    "sample_descriptions": [
+      "DIESEL ENGINE 5.0 HP-38508",
+      "DIESEL ENGINE CONTROL PANEL12V 180AH",
+      "ACCUMULATOR BLADDER FOR HPBP HPU",
+      "HEATING CONTROL PANEL415V3PH,100A-23X3KW",
+      "DE WATERING PUMP 5.0 HP WITH DIESEL ENGI"
+    ]
+  },
+  {
+    "material_group": "MAT0105",
+    "group_name": "MAT0105",
+    "count": 23,
+    "sample_descriptions": [
+      "FLOW COMPUTER UNIT P-75855",
+      "975MR MULTI-SPEC INFRARED FLAME DETECTOR",
+      "PLC",
+      "Gauge- Indicator",
+      "PLC - TGTI"
+    ]
+  },
+  {
+    "material_group": "MAT0206",
+    "group_name": "MAT0206",
+    "count": 23,
+    "sample_descriptions": [
+      "Mouse",
+      "Pendrive-16GB",
+      "Pendrive-8GB",
+      "Monitor",
+      "Mouse-Computer"
+    ]
+  },
+  {
+    "material_group": "MAT0029",
+    "group_name": "MAT0029",
+    "count": 23,
+    "sample_descriptions": [
+      "CEMENT CAPSULES-25X300MM",
+      "BACKER ROD 10MM",
+      "CEMENT CAPSULE;SZ:40X300MM",
+      "CEMENT CAPSULE FAST SET;SZ:25X300MM",
+      "CEMENT CAPSULE SLOW SET;SZ:25X300MM"
+    ]
+  },
+  {
+    "material_group": "MAT0414",
+    "group_name": "MAT0414",
+    "count": 23,
+    "sample_descriptions": [
+      "1806-X-002 CRS",
+      "136-LZ-6202/6502 Additive System Package",
+      "136-LC-5214 /5514 Refrigeration System",
+      "136-LZ-8100/8400 PBS Package",
+      "1807-PA-700 Pneumatic Conveying System"
+    ]
+  },
+  {
+    "material_group": "MAT0137",
+    "group_name": "MAT0137",
+    "count": 23,
+    "sample_descriptions": [
+      "ROTOR VANS PLATE",
+      "DISPENSER PCB AND CABLE",
+      "HARNESS CABLE - FG000183",
+      "LINER 1 - ID0067203",
+      "LINER 1 - ID0067215"
+    ]
+  },
+  {
+    "material_group": "MAT0461",
+    "group_name": "MAT0461",
+    "count": 23,
+    "sample_descriptions": [
+      "COPPER ALLOY PLATE 14X15000 X4500 MM",
+      "COPPER ALLOY PLATE 8X1250 X3000 MM",
+      "COPPER PLATE,SB171UNS71500-8X1250X3000MM",
+      "COPPER PLATESB171UNS71500-14X1500X4500MM",
+      "COPPER PLATE B171UNS71500-14X1500X4200MM"
+    ]
+  },
+  {
+    "material_group": "MAT0241",
+    "group_name": "MAT0241",
+    "count": 22,
+    "sample_descriptions": [
+      "PREHEATER",
+      "SS CERAMIC BAND HEATER-110MMX80MM-750W",
+      "SS CERAMIC BAND HEATER-125MMX65MM-1000W",
+      "SS CERAMIC BAND HEATER-250MMX45MM-1100W",
+      "SS CERAMIC BAND HEATER-250MMX30MM-500W"
+    ]
+  },
+  {
+    "material_group": "MAT0202",
+    "group_name": "MAT0202",
+    "count": 22,
+    "sample_descriptions": [
+      "CONNECTING TUBE 60 MM",
+      "AIR DISTRIB. SYSTEM BASE STAND, DUCTABLE",
+      "UPVC WINDOW FIXED",
+      "VENTILATOR,UPVC,650 X 400 MM",
+      "ALUMINIUM FRAME WINDOW 1.2 X 1.2"
+    ]
+  },
+  {
+    "material_group": "MAT0403",
+    "group_name": "MAT0403",
+    "count": 22,
+    "sample_descriptions": [
+      "1806-X-003 LIFT",
+      "136-LZ-6225/6525 Passenger Lift",
+      "Lift for Polymerisation Building",
+      "Lift forExtrusion Building",
+      "137-LZ-9991 PASSENGER LIFT"
+    ]
+  },
+  {
+    "material_group": "MAT0079",
+    "group_name": "MAT0079",
+    "count": 21,
+    "sample_descriptions": [
+      "TEXTURING BRUSH",
+      "CARBON BRUSH EG-8067",
+      "CARBON BRUSH EG-2365",
+      "CARBON BRUSH ASG1 HM100 VCP",
+      "DC CARBON BRUSHES - 40 MM X 32 MM X 16"
+    ]
+  },
+  {
+    "material_group": "CAP005",
+    "group_name": "CAP005",
+    "count": 21,
+    "sample_descriptions": [
+      "HDPE PIPE SCRAP",
+      "MDPE PIPE SCRAP",
+      "3LPE PIPE PATCH STRIP",
+      "MS MIXED SCRAP",
+      "MS BORING SCRAP"
+    ]
+  },
+  {
+    "material_group": "MAT0234",
+    "group_name": "MAT0234",
+    "count": 20,
+    "sample_descriptions": [
+      "PHOENIX CONTROLLER C-74946",
+      "ANNUNCIATOR",
+      "HSC PUMP SINGLE STAGE 45 KW - 4P",
+      "AC PCB BOARD;REF:2033329A0377",
+      "REGULATOR,COMMERICAL,4-100 MBAR,200 SCMH"
+    ]
+  },
+  {
+    "material_group": "MAT0257",
+    "group_name": "MAT0257",
+    "count": 20,
+    "sample_descriptions": [
+      "MAINTENANCE KIT, DRIVE ASSY,OTC 5-91-037",
+      "Filter-Oil-Catridge-LP6023802",
+      "Filter-Oil-71Q41311",
+      "Filter-Oil-75*85 A90915YZZ02",
+      "Element-Filter-Oil-(CFA) Z630779001"
+    ]
+  },
+  {
+    "material_group": "MAT0203",
+    "group_name": "MAT0203",
+    "count": 20,
+    "sample_descriptions": [
+      "DEADLINE ANTI VIBRATION SYSTEM",
+      "MS ROLLING SHUTTER 2300 X 3450 MM",
+      "MS ROLLING SHUTTER 2630 X 3200 MM",
+      "DOOR,WPC PU PAINTED,6.75 FT X 1.83 FT",
+      "DOOR,D/D,WPC PU PAINTED,6.75FT X 2.33FT"
+    ]
+  },
+  {
+    "material_group": "MAT0077",
+    "group_name": "MAT0077",
+    "count": 20,
+    "sample_descriptions": [
+      "2 1/2IN ROOFING NAILS 2.1KG PACKET",
+      "WIRE NAILS 3/4\" X 20G",
+      "HEADLESS NAILS 1 1/2",
+      "HEADLESS NAILS 2",
+      "CON.REDUCER , GAL 50 NB X 25 NB S"
+    ]
+  },
+  {
+    "material_group": "MAT0376",
+    "group_name": "MAT0376",
+    "count": 20,
+    "sample_descriptions": [
+      "118-LZ-0002",
+      "118-LZ-0003",
+      "119-LZ-0003 A/B",
+      "LZ-1001/LZ-2001",
+      "LZ-0202 Desuperheater"
+    ]
+  },
+  {
+    "material_group": "MAT0351",
+    "group_name": "MAT0351",
+    "count": 20,
+    "sample_descriptions": [
+      "SURVEY EQUIPMENT DGPS - LEICA",
+      "SURVEY EQUIPMENT T S LEICA TS-07",
+      "SURVEY SPARES GEB212 BATTERY",
+      "SURVEY SPARES GKL 311 CHARGER",
+      "SURVEY SPARES GPR111 CIRCULAR PRISM"
+    ]
+  },
+  {
+    "material_group": "MAT0036",
+    "group_name": "MAT0036",
+    "count": 20,
+    "sample_descriptions": [
+      "SCAFFOLDING CUPLOCK HORIZONTIAL 700MM",
+      "SCAFOLDING CLAMP FIXED 50/50 MM",
+      "PASCHAL SHUTTER BOARD LOCK PIN-15MM",
+      "MS COLUMN BOX 300X300X2100MM",
+      "MS SHUTTERING PLATE CURVED 350X1200MM"
+    ]
+  },
+  {
+    "material_group": "MAT0263",
+    "group_name": "MAT0263",
+    "count": 20,
+    "sample_descriptions": [
+      "BELT FEEDER CONVEYOR STRUCTURE",
+      "BELT FEEDER SKIRT ASSY.- BELT FEEDER",
+      "BELT FEEDER TRIPPER CHUTE WITH LINER",
+      "BEND PULLEY PLUMMER BLOCK BEARING ASSY",
+      "BEVEL HELICAL GEARED MOTOR WITH ENCODER"
+    ]
+  },
+  {
+    "material_group": "MAT0441",
+    "group_name": "MAT0441",
+    "count": 20,
+    "sample_descriptions": [
+      "SS EXPANSION BELLOW,PN1.6-1800MM",
+      "SS EXPANSION BELLOW,PN1.6-1600MM",
+      "SS EXPANSION BELLOW,PN1.6-1200MM",
+      "SS EXPANSION BELLOW,PN1.6-400MM",
+      "SS EXPANSION BELLOW,PN1.6-250MM"
+    ]
+  },
+  {
+    "material_group": "MAT0047",
+    "group_name": "MAT0047",
+    "count": 19,
+    "sample_descriptions": [
+      "Leads-High Tension-MDI CNG-030DB0010N",
+      "COOLING WATER PUMP SPARES",
+      "HS OIL PUMP WITH MOTOR",
+      "22KW END SUCTION PUMP DB 80/160 & MOTOR",
+      "7.5KW END SUCTION PUMP DB 50/160 & MOTOR"
+    ]
+  },
+  {
+    "material_group": "MAT0125",
+    "group_name": "MAT0125",
+    "count": 19,
+    "sample_descriptions": [
+      "SIM CARD",
+      "CAMCORDER, HANDY",
+      "GOOGLE PIXEL 7 PRO",
+      "TAS2000VOIP-EX 9K-7L-PTB 7134405",
+      "BOARD AND HOUSING WALKIE TALKIE-XIRP3688"
+    ]
+  },
+  {
+    "material_group": "MAT0134",
+    "group_name": "MAT0134",
+    "count": 18,
+    "sample_descriptions": [
+      "Temperature Probe Adaptor",
+      "PORTABLE TEMPERATURE CLAIBRATOR BENCH",
+      "CHLORINE AND TURBIDITY ANALYZER",
+      "GOVERNING - TOOTHED WHEEL",
+      "CONTROL DEVICES INSTALLATION"
+    ]
+  },
+  {
+    "material_group": "MAT0375",
+    "group_name": "MAT0375",
+    "count": 18,
+    "sample_descriptions": [
+      "1806-V-005 DEMISTERS (WIRE MESH TYPE)",
+      "1806-V-012 DEMISTERS (WIRE MESH TYPE)",
+      "1806-V-004 DEMISTERS (WIRE MESH TYPE)",
+      "1807-V-114 DEMISTER",
+      "1807-V-310 DEMISTER"
+    ]
+  },
+  {
+    "material_group": "CAP003",
+    "group_name": "CAP003",
+    "count": 18,
+    "sample_descriptions": [
+      "PREFABRICATED, CLIENT CAMP OFFICE",
+      "PREFABRICATED, SUPERVISOR STAFF BLOCK",
+      "PREFABRICATED, KITCHEN BLOCK",
+      "PREFABRICATED,TOILET BLOCK",
+      "PREFABRICATED, MANAGER S BLOCK"
+    ]
+  },
+  {
+    "material_group": "MAT0304",
+    "group_name": "MAT0304",
+    "count": 18,
+    "sample_descriptions": [
+      "ASHOK LEYLAND DOST",
+      "BRAKE DISC - KBXL97386",
+      "BRAKE LINERS SET - RD0011M2L",
+      "BRAKE PADS SET - 0204L89335",
+      "BRAKE PADS SET - KBXL89335"
+    ]
+  },
+  {
+    "material_group": "MAT0021",
+    "group_name": "MAT0021",
+    "count": 17,
+    "sample_descriptions": [
+      "BRAZING ROD - 2.5MM",
+      "BRAZING RODS",
+      "Rods-Brazing-2mm x 1m-Brass",
+      "PIN BRAZING PIN",
+      "BRAZING ROD 2 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0378",
+    "group_name": "MAT0378",
+    "count": 17,
+    "sample_descriptions": [
+      "118-LZ-0001 Chemisal Dosing Packages",
+      "119-LZ-0001 Chemisal Dosing Packages",
+      "119-LZ-0002 Chemisal Dosing Packages",
+      "120-LZ-0001 Chemisal Dosing Packages",
+      "120-LZ-0002 Chemisal Dosing Packages"
+    ]
+  },
+  {
+    "material_group": "POLY&RESN",
+    "group_name": "POLY&RESN",
+    "count": 17,
+    "sample_descriptions": [
+      "HIGH DENSITY POLYETHYLENE - NATURAL",
+      "HIGH DENSITY POLYETHYLENE - COMPOUNDED",
+      "TITANIUM,GR.2,SB265-2X8MTRX2MM THK",
+      "TITANIUM,GR.2,SB265-2X10MTRX8MM THK",
+      "SS PLATE,SS304-6X2000X6000MMM"
+    ]
+  },
+  {
+    "material_group": "MAT0318",
+    "group_name": "MAT0318",
+    "count": 16,
+    "sample_descriptions": [
+      "HIGH  PRESSURE HOSE PIPE 1IN -30BAR",
+      "L TYPE HOSE - 1 1/2\" X 7\"",
+      "CONNECTION CLIP",
+      "BWSC PIPE 600 MM X 16 KG/CM2",
+      "CASING COVER ASSEMBLY A.7"
+    ]
+  },
+  {
+    "material_group": "MAT0251",
+    "group_name": "MAT0251",
+    "count": 16,
+    "sample_descriptions": [
+      "PHOTO CELL LDR",
+      "SOFT STARTER REACTOR COILS 1800KW ,6.6KV",
+      "TEMPERATURE INDICATOR CONTROLLER",
+      "VENTILATION FAN 90 KW WITH VFD DRIVE",
+      "ADAM-4561CE1PORT ISOLATED USB CONVERTER"
+    ]
+  },
+  {
+    "material_group": "SER037",
+    "group_name": "SER037",
+    "count": 16,
+    "sample_descriptions": [
+      "CONSTRUCTION OF CONTROL ROOM",
+      "IDT FOUNDATION WORKS",
+      "LT PANEL FOUNDATION WORKS",
+      "HT PANEL FOUNDATION WORKS",
+      "PILE MARKING,DRILLING,ALIGN & CONCRETING"
+    ]
+  },
+  {
+    "material_group": "MAT0066",
+    "group_name": "MAT0066",
+    "count": 15,
+    "sample_descriptions": [
+      "CASING PIPE 7",
+      "PIPE,PPR,SDR11,PN10,32 MM",
+      "TEE,UNEQUAL,PPR,SDR11,PN10,25X32X25 MM",
+      "FTA,PPR,SDR11,PN10,25 MM X 3/4 IN",
+      "FTA,PPR,SDR11,PN10,32 MM X 3/4 IN"
+    ]
+  },
+  {
+    "material_group": "MAT0294",
+    "group_name": "MAT0294",
+    "count": 15,
+    "sample_descriptions": [
+      "FILTER INSERT 10\u00b5 80 1 - 2203192009",
+      "FILTER CARTRIDGE CPL.175 MUE-060277044",
+      "CIRCUIT BREAKER 10A SP-C6 EC30033",
+      "CIRCUIT BREAKER 3A DP-C6 EC30029",
+      "CIRCUIT BREAKER 6A DP-C6 EC30025"
+    ]
+  },
+  {
+    "material_group": "MAT0195",
+    "group_name": "MAT0195",
+    "count": 14,
+    "sample_descriptions": [
+      "Densometer-Nuclear",
+      "Depth Measuring Device-036050224-ECHO2S",
+      "MAGNETIC FLOW METER - 8732EMT2A1K1M4",
+      "MAGNETIC FLOW METER OPTIFLUX 4100F MTC3",
+      "MAGNETIC FLOW METER RANGE:0 - 7.5M3/HR"
+    ]
+  },
+  {
+    "material_group": "MAT0425",
+    "group_name": "MAT0425",
+    "count": 14,
+    "sample_descriptions": [
+      "121-LZ-1005/2005/ Second Seal Trap",
+      "121-LZ-1008/2008 Spare Sulphur Seal trap",
+      "121-LZ-1004/2004 First Seal Trap",
+      "121-LZ-1006/2006 Third Seal Trap",
+      "121-LZ-1007/2007 Fourth Seal Trap"
+    ]
+  },
+  {
+    "material_group": "MAT0121",
+    "group_name": "MAT0121",
+    "count": 14,
+    "sample_descriptions": [
+      "DLINK UNMANAGED SWITCH 24PORT",
+      "DLINK UNMANAGED SWITCH 48PORT",
+      "HDMI CABLE 3MTR",
+      "DOME CAMERA 2MP",
+      "ALLIEDTELESIS PATCH CABLE - SP10TW1"
+    ]
+  },
+  {
+    "material_group": "MAT0284",
+    "group_name": "MAT0284",
+    "count": 14,
+    "sample_descriptions": [
+      "ACCELERATOR CABLE - L110171",
+      "ACCELERATOR CABLE MTG PLATE - L106428",
+      "ADAPTOR - L110215",
+      "ADJUSTER - L030441",
+      "BRAKE VALVE - 9444316001 / A44432601"
+    ]
+  },
+  {
+    "material_group": "MAT0267",
+    "group_name": "MAT0267",
+    "count": 13,
+    "sample_descriptions": [
+      "DUCTING MATERIAL & SUPPORT STEEL",
+      "RVF ROTOR 9.1.2",
+      "RVF SHAFT 9.1.3",
+      "RVF BODY 9.2.1",
+      "MS SUPPORT FOR GI DUCTING"
+    ]
+  },
+  {
+    "material_group": "MAT0358",
+    "group_name": "MAT0358",
+    "count": 13,
+    "sample_descriptions": [
+      "137-LZ-7501 A/B/C Bagging Line",
+      "137-LZ-7601 A/B/C Bagging Line",
+      "137-LZ-7502 Big Bag Filling Station",
+      "137-LZ-7602 Big Bag Filling Station",
+      "1807-PA-751 Bagging Line"
+    ]
+  },
+  {
+    "material_group": "MAT0353",
+    "group_name": "MAT0353",
+    "count": 13,
+    "sample_descriptions": [
+      "M 36 X 120 MM LONG HSFG HALF THREAD\nBOLT",
+      "ALUMINIUM TUBE 3 IPS",
+      "66KV PT JUNCTION BOX",
+      "66KV ALU. FLEX PAD CLAMP 2.5IN IPS TUBE",
+      "66KV ALU. FLEX PAD CLAMP 3IN IPS TUBE"
+    ]
+  },
+  {
+    "material_group": "MAT0208",
+    "group_name": "MAT0208",
+    "count": 13,
+    "sample_descriptions": [
+      "FLAME SCANNER GUIDE PIPE ASSY-2504MM",
+      "SCANNER MICROTEK MII 900 PLUS",
+      "PNEUMATIC CYLINDER BORE:4INCH,STROKE:8",
+      "PNEUMATIC CYLINDER BRE:250MM,STRO:1110MM",
+      "PNEUMATIC CYLINDER BRE:305MM,STROK:720MM"
+    ]
+  },
+  {
+    "material_group": "MAT0332",
+    "group_name": "MAT0332",
+    "count": 12,
+    "sample_descriptions": [
+      "COMPRESSED NATURAL GAS (CNG)",
+      "PETROL",
+      "Diesel",
+      "M 20 X 45 MM LONG HSFG  HALF THREAD\nBOLT",
+      "DIESEL (HSD)"
+    ]
+  },
+  {
+    "material_group": "MAT0417",
+    "group_name": "MAT0417",
+    "count": 12,
+    "sample_descriptions": [
+      "MARSHALLING PLC PANEL",
+      "ET 200MP, IM 155 5 PN HF",
+      "S7 1500HF SYSTEM BUNDLE, CPU 1518HF",
+      "ET 200SP,IM155 6PN 2 HF",
+      "SCALANCE XC206 2SFP G"
+    ]
+  },
+  {
+    "material_group": "MAT0177",
+    "group_name": "MAT0177",
+    "count": 12,
+    "sample_descriptions": [
+      "CS PIPE 14IN SCH STD A106 GR.B NACE+HIC",
+      "E/WIRE ROLLER",
+      "ARTICULATE JOINT-11MT(BL)",
+      "JOINT CONDUCTOR PROTECTOR,400 KV",
+      "TURN TABLE 5 MT,400 KV"
+    ]
+  },
+  {
+    "material_group": "MAT0248",
+    "group_name": "MAT0248",
+    "count": 12,
+    "sample_descriptions": [
+      "LOCK NUT BEARING - 0502FAA01600N",
+      "NRV -100NB(SEAT E) WAFER TYPE",
+      "OIL SEAL -3MLT-150",
+      "PRESSING RING-3MTL-100",
+      "PRESSING RING-3MTL-150"
+    ]
+  },
+  {
+    "material_group": "MAT0442",
+    "group_name": "MAT0442",
+    "count": 12,
+    "sample_descriptions": [
+      "RG CYCLONE- 137-FC-3101",
+      "RG CYCLONE- 137-FC-3102",
+      "RG CYCLONE- 137-FC-4101",
+      "RG CYCLONE- 137-FC-4102",
+      "SHUTDOWN CYCLONE- 137-FC-3102"
+    ]
+  },
+  {
+    "material_group": "MAT0023",
+    "group_name": "MAT0023",
+    "count": 11,
+    "sample_descriptions": [
+      "EDGE MILLING TIPS - TT7800 - TAEGUTEC",
+      "ENDMILLING CUTTER C211.32.R.04-11-A25-40",
+      "REPAIR PATCH,PERP80\u00c3\u0192\u00e2\u20ac\u0161\u00c3\u00a2\u00e2\u20ac\u0161\u00c2\u00ac\u00c3\u201a\u00c2\u0090450X1",
+      "PAINT, PENGUARD E20 GREY",
+      "PAINT,PENGUARD E20 RED"
+    ]
+  },
+  {
+    "material_group": "MAT0395",
+    "group_name": "MAT0395",
+    "count": 11,
+    "sample_descriptions": [
+      "33 KV GIS",
+      "66 KV GIS Switchgear EHT -2411 EHT -2412",
+      "66 KV GIS Switchgear",
+      "33 KV GIS Switchgear",
+      "HV SWITCHGEAR,GIS,LCC-40KA,66KV,630A"
+    ]
+  },
+  {
+    "material_group": "MAT0402",
+    "group_name": "MAT0402",
+    "count": 11,
+    "sample_descriptions": [
+      "PWTP -T-119 A/B Injection Packages",
+      "PWTP -T-119 C/D Injection Packages",
+      "PWTP -T-121 A/B Injection Packages",
+      "PWTP -T-122 A/B Injection Packages",
+      "PWTP -T-123 A/B Injection Packages"
+    ]
+  },
+  {
+    "material_group": "MAT0106",
+    "group_name": "MAT0106",
+    "count": 11,
+    "sample_descriptions": [
+      "EXCITATION SYSTEM - PANEL",
+      "EXCITATION SYSTEM - TRANSFORMER",
+      "TRANSFORMER,4 OUTPUTS,FEMALE SOCKET",
+      "PHASE SEQUENCE CONTROLER,3PH AC,1NO,NC",
+      "TRAFO-15KVA, DYN11, LOAD TAP CHANGER"
+    ]
+  },
+  {
+    "material_group": "MAT0024",
+    "group_name": "MAT0024",
+    "count": 10,
+    "sample_descriptions": [
+      "BEVELING M/C OUTER CHAMFERING TOOLS",
+      "BEVELING M/C INSIDE CHAMFERING TOOLS",
+      "SPM2 TOP CHAMFERING CARTRIDGE RH",
+      "SPM2 TOP CHAMFERING CARTRIDGE LH",
+      "SPM2 BOTTOM CHAMFERING CARTRIDGE RH"
+    ]
+  },
+  {
+    "material_group": "MAT0281",
+    "group_name": "MAT0281",
+    "count": 10,
+    "sample_descriptions": [
+      "CONTACTOR - LC1D38M7",
+      "LOAD BREAK SWITCH 25A, FWD/REV - 61154",
+      "MIXING TIPS BIG - 1020223",
+      "MIXING TIPS MEDIUM - 1020222",
+      "MIXING TIPS SMALL - 1020221"
+    ]
+  },
+  {
+    "material_group": "MAT0215",
+    "group_name": "MAT0215",
+    "count": 9,
+    "sample_descriptions": [
+      "SC - SC PATCH CARD",
+      "SC - SC PATCH CARD SINGLE MODE",
+      "FIXED RFID READER4PORT WITH 4 SLIM IP67",
+      "UFH RFID GUN CIRCULAR 47 KEY,GMS 4GBRAM/",
+      "UHF RFID MOUNT TAGGIT/ METAL TAGS"
+    ]
+  },
+  {
+    "material_group": "MAT0025",
+    "group_name": "MAT0025",
+    "count": 9,
+    "sample_descriptions": [
+      "FACING TIPS -TNMG270616 - GR, KORLOY",
+      "SUPPLY OF SOIL",
+      "ROCK PANEL FIBER",
+      "LIME STONE,3-5MM,CACO3-53% CAO-53%",
+      "AGGREGATE,0 - 80 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0028",
+    "group_name": "MAT0028",
+    "count": 9,
+    "sample_descriptions": [
+      "ULTRA FINE CEMENT",
+      "Cement-GP2",
+      "CNG CASCADE 75LTR X 40NOS-3000 CAPACITY",
+      "SAW FILLER WIRE,EM4,4.0 MM",
+      "SAW WIRE ,EM12K ,2.00MM"
+    ]
+  },
+  {
+    "material_group": "MAT0406",
+    "group_name": "MAT0406",
+    "count": 9,
+    "sample_descriptions": [
+      "1807-MX-341 A/B Static Mixer",
+      "137-MX-2101 A/B Static Mixers",
+      "137-MX-3601 Static Mixer",
+      "137-MX-4601 Static Mixer",
+      "138-MX-0001 & 0002 STATIC MIXERS"
+    ]
+  },
+  {
+    "material_group": "MAT0392",
+    "group_name": "MAT0392",
+    "count": 9,
+    "sample_descriptions": [
+      "511-9B-STG-2001 Steam Turbine Generator",
+      "511-9B-STG-3001 Steam Turbine Generator",
+      "WALL GROOVE CUTTING M/C,220V,1800W",
+      "MECHANICAL FLOW METER 150 MM",
+      "ELECTRO MAGNETIC FLOWMETER DN1100 PN16"
+    ]
+  },
+  {
+    "material_group": "SER013",
+    "group_name": "SER013",
+    "count": 9,
+    "sample_descriptions": [
+      "Earthing",
+      "Supply of OPGW,HW fittings& accessories",
+      "SUPPLY OF ACSR PANTHER CONDUCTER",
+      "SUPPLY OF 7/3.15MM GS EARTHWIRE",
+      "SUPPLY OF MS STUBS WITH CLEATS"
+    ]
+  },
+  {
+    "material_group": "SER015",
+    "group_name": "SER015",
+    "count": 9,
+    "sample_descriptions": [
+      "SUPPLY REINFORCEMENT STEEL",
+      "HARD ROCK",
+      "WET SOIL",
+      "DRY FISSURED ROCK",
+      "M20 CONCRETE NOMINAL MIX 1:1,5:3"
+    ]
+  },
+  {
+    "material_group": "MAT0413",
+    "group_name": "MAT0413",
+    "count": 8,
+    "sample_descriptions": [
+      "Oil Lubrication System for Motor Bearing",
+      "REFRIGERANT OIL 20L-K02199",
+      "CORRUGATED TUBE OTC20- 0018-6656-100",
+      "CORRUGATED TUBE OTC5 - 0018-6820-100",
+      "RETURN LINE FILTER 2IN - S160148123"
+    ]
+  },
+  {
+    "material_group": "MAT0431",
+    "group_name": "MAT0431",
+    "count": 8,
+    "sample_descriptions": [
+      "T162 3/4\" 1000KG 13H2L SUPPORT BALLS",
+      "T162 3/4\" 25KG 5M1 SUPPORT BALLS",
+      "T162 1/4\" 1000KG 13H2 SUPPORT BALLS",
+      "T162 1/4\" 25KG 5M1 SUPPORT BALLS",
+      "T162 1/2\" 1000KG 13H2 SUPPORT BALLS"
+    ]
+  },
+  {
+    "material_group": "MAT0182",
+    "group_name": "MAT0182",
+    "count": 8,
+    "sample_descriptions": [
+      "CS COLUMN UC E350BR/BO,356X406X235",
+      "CS PIPE 14IN SCH XS A106 GR.B NACE",
+      "DISPLACEMENT LEVEL SWITCH",
+      "DP SWITCH 5-50MBAR",
+      "PRESSURE GAUGE 0-10 KG/CM2-RM003103"
+    ]
+  },
+  {
+    "material_group": "MAT0421",
+    "group_name": "MAT0421",
+    "count": 8,
+    "sample_descriptions": [
+      "BLOWER MOTOR-243-CZO-R-32",
+      "INDOOR COIL 35IN,C.PIPE1/4IN-50LSA5SP3DI",
+      "OUTDOOR COIL 24IN X 36 INCH,C.PIPE1/4IN",
+      "VENT RECOVERY REFRIGERATION SYSTEM",
+      "SS WATER COOLER-20L CAPACITY"
+    ]
+  },
+  {
+    "material_group": "SER012",
+    "group_name": "SER012",
+    "count": 8,
+    "sample_descriptions": [
+      "INSTALLATION COMMISSIONING CHARGES RIG",
+      "INSURANCE CHARGES SITE TIL INSTALLATION",
+      "TRAINING CHARGES AT OEM LOCATION",
+      "TRAINING CHARGE SMP/OEM FACILITY,RIGSITE",
+      "TRANSPORTATION CHARGES PER RIG TO ONGC"
+    ]
+  },
+  {
+    "material_group": "MAT0258",
+    "group_name": "MAT0258",
+    "count": 7,
+    "sample_descriptions": [
+      "GOVERNER PACKING SETS",
+      "SPEED GOVERNER-PT NO:2607230013",
+      "GOVERNOR LINK ROD",
+      "GOVERNER 324356",
+      "GOVERNER SUSPENSION ASSY."
+    ]
+  },
+  {
+    "material_group": "MAT0135",
+    "group_name": "MAT0135",
+    "count": 7,
+    "sample_descriptions": [
+      "SECONDARY EMBEDMENT OF TRASH RACK",
+      "BREAKER PROTECTION RELAY",
+      "BREAKER PROTECTION RELAY CT 800-6300A",
+      "BREAKER PROTECTION RELAY 1000A",
+      "32A FUSE FITTING FA"
+    ]
+  },
+  {
+    "material_group": "SER026",
+    "group_name": "SER026",
+    "count": 7,
+    "sample_descriptions": [
+      "EQUIPMENT RENTAL TO SUBCON",
+      "In operation (performance-based)",
+      "In operation (Time-based)",
+      "Nitrogen Cylinder 7 CUM",
+      "Oxygen Cylinder 7 CUM"
+    ]
+  },
+  {
+    "material_group": "MAT0222",
+    "group_name": "MAT0222",
+    "count": 7,
+    "sample_descriptions": [
+      "ACURUS MUSE AUDIO CONTROLLER",
+      "WIRELESS STREAMING PREAMPLIFIER WXC-50",
+      "NETWORKED AC RECEIVER NR 1509",
+      "SPX-800 PA SPEAKER SYSTEM",
+      "SRX-250 DXM PA SPEAKER SYSTEM"
+    ]
+  },
+  {
+    "material_group": "MAT0411",
+    "group_name": "MAT0411",
+    "count": 7,
+    "sample_descriptions": [
+      "042-NGR-101A/B NEUTRAL GROUNDING RESIST",
+      "046-NGR-101A/B NeutralGrounding Resistor",
+      "046-NGR-102A/B NeutralGrounding resistor",
+      "OHMIC NER-6.9KV,600A",
+      "OHMIC NER-6.6KV,600A"
+    ]
+  },
+  {
+    "material_group": "MAT0381",
+    "group_name": "MAT0381",
+    "count": 7,
+    "sample_descriptions": [
+      "1807-J-310 EDUCTOR",
+      "1807-J-320 EDUCTOR",
+      "137-J-3101 EDUCTOR",
+      "137-J-3201 EDUCTOR",
+      "137-J-4101 EDUCTOR"
+    ]
+  },
+  {
+    "material_group": "MAT0422",
+    "group_name": "MAT0422",
+    "count": 7,
+    "sample_descriptions": [
+      "PWTP-NER-01,02&03 N G Resistor",
+      "BRAKING RESISTOR-18KW,160 OHMS",
+      "BRAKING RESISTOR-75 OHMS,4500 WATT",
+      "BRAKING RESISTOR-32OHMS,9KW",
+      "BRAKING RESISTOR- 43OHMS,6500W"
+    ]
+  },
+  {
+    "material_group": "MAT0124",
+    "group_name": "MAT0124",
+    "count": 7,
+    "sample_descriptions": [
+      "HP DESKTOP, ALL IN ONE",
+      "KPT 28 SCREENS KTL-SCR-MGA-126",
+      "KPT 28 SCREENS KTL-SCR-MGA-149",
+      "LG PALSMA TV",
+      "PANASONIC LED TELEVISION TH-43E200DX"
+    ]
+  },
+  {
+    "material_group": "MAT0122",
+    "group_name": "MAT0122",
+    "count": 7,
+    "sample_descriptions": [
+      "ACP SHEET UV PRINTS 1.5 FEETX1.FEET",
+      "MS FRAME UV FLEX PRINTING 1 INCH",
+      "ACP SHEET UV PRINTS 2 FEET X 2 FEET",
+      "ACP SHEET UV PRINTS 3 FEET X 4 FEET",
+      "ACP SHEET UV PRINTS 2 FEET X 3 FEET"
+    ]
+  },
+  {
+    "material_group": "MAT0048",
+    "group_name": "MAT0048",
+    "count": 7,
+    "sample_descriptions": [
+      "AXIAL PISTON PUMP A10VO45DFR",
+      "SEAL KIT-31R-VSC62K01",
+      "CAST IRON GRADE 25 PUMP COVER",
+      "CARTRIDGE SEAL GROUP-942500217",
+      "RIDER RING-154101257"
+    ]
+  },
+  {
+    "material_group": "MAT0236",
+    "group_name": "MAT0236",
+    "count": 7,
+    "sample_descriptions": [
+      "DIAGONAIL MOTORIZED SCREEN 150 IN",
+      "BOOSTER AMPLIFIRE 240W",
+      "HDMI CABLE 10MTR",
+      "INTERACTIVE PANEL 65 INCH",
+      "LOUDSPEAKER -12-250W,1000W"
+    ]
+  },
+  {
+    "material_group": "MAT0213",
+    "group_name": "MAT0213",
+    "count": 6,
+    "sample_descriptions": [
+      "ANALOG PHONES",
+      "HT AD 3M RC STUB.",
+      "HT AD 4.5M RC STUB.",
+      "MS AD 3M RC STUB.",
+      "MS AD 4.5M RC STUB."
+    ]
+  },
+  {
+    "material_group": "MAT0217",
+    "group_name": "MAT0217",
+    "count": 6,
+    "sample_descriptions": [
+      "ST/PC - FC/PC PATCH CORD SM 3 MTR - 1814",
+      "PATCH CORD DRESSING CARD MANAGER",
+      "EPOXY INSULATOR 60MM",
+      "USB EXTENTION CABLE -5 MTR",
+      "FC/PC - FC/PC PATCH CORD SM 3 MTR - 1771"
+    ]
+  },
+  {
+    "material_group": "FUEL",
+    "group_name": "FUEL",
+    "count": 6,
+    "sample_descriptions": [
+      "DIESEL",
+      "DIGITAL BLOOD PRESSURE MONITOR",
+      "3 PARA MUTLIPARA MONITOR",
+      "FUEL TIN-200GMS",
+      "LSHS (PREMIUM)"
+    ]
+  },
+  {
+    "material_group": "MAT0419",
+    "group_name": "MAT0419",
+    "count": 6,
+    "sample_descriptions": [
+      "121-R-1001 Reactor",
+      "121-R-2001 Reactor",
+      "121-R-1101 Reactor",
+      "121-R-2101 Reactor",
+      "1807-R-310/320 Reactor"
+    ]
+  },
+  {
+    "material_group": "MAT0357",
+    "group_name": "MAT0357",
+    "count": 6,
+    "sample_descriptions": [
+      "M 24 HSFG NUT",
+      "SURGE VESSEL BLADDER 79CUM ,21KSC",
+      "SURGE VESSEL BLADDER 47CUM ,20KSC",
+      "KNXDALI GATEWAY TUNABL WHITE-WRKT22045NC",
+      "KNX MIX ACTUATOR - MX124 - 16A"
+    ]
+  },
+  {
+    "material_group": "MAT0143",
+    "group_name": "MAT0143",
+    "count": 6,
+    "sample_descriptions": [
+      "400KV NEUTRAL GROUNDING REACTOR",
+      "NANDATORY SPARE SET FOR TWIN CHANNEL PLC",
+      "PHASE TO GROUND COUPLING UNIT",
+      "TINNED COPPER BUS BAR 50MMX10MM X280 MM",
+      "33KV INTER CONNECTOR 4IN IPS AL.TUBE"
+    ]
+  },
+  {
+    "material_group": "MAT0370",
+    "group_name": "MAT0370",
+    "count": 6,
+    "sample_descriptions": [
+      "FLASH GAS ABSORBER,(TRAIN-1)-120-C-1001",
+      "FLASH GAS ABSORBER,(TRAIN-2)-120-C-2001",
+      "MDEA ABSORBER,(TRAIN-1)-121-C-1201",
+      "MDEA ABSORBER,(TRAIN-2)-121-C-2201",
+      "QUENCH TOWER,(TRAIN-1)-121-C-1101"
+    ]
+  },
+  {
+    "material_group": "EXPLOSIVE",
+    "group_name": "EXPLOSIVE",
+    "count": 6,
+    "sample_descriptions": [
+      "BLASTING CONTROLLER-5V,3MA",
+      "STARTER DETONATOR-2.0MTR",
+      "ELECTRONIC EXPLODER",
+      "MICRO DET-1ED,2.5 MTR",
+      "SINGLE SHOT BLASTER"
+    ]
+  },
+  {
+    "material_group": "MAT0216",
+    "group_name": "MAT0216",
+    "count": 5,
+    "sample_descriptions": [
+      "OFC SINGLE MODE MEDIA CONVERTER 10/100",
+      "Control System supply DRS1000SCMH G160/3",
+      "Control System Supply of 5000SCMH DRS",
+      "CHORPYRIFOS POWDER",
+      "CYBER SECURITY AUDIT (OT)"
+    ]
+  },
+  {
+    "material_group": "MAT0196",
+    "group_name": "MAT0196",
+    "count": 5,
+    "sample_descriptions": [
+      "D LINK F PC SM LC-LC 3M NCB-FS09D-LCLC-3",
+      "DRAIN OIL TEMPERATURE ELEMENT-FP-4074",
+      "BFP BARREL BOTTOM TPT ELEMENT-FP-4090",
+      "BFP BARREL TOP TEMPERTURE ELEMNT-FP-4058",
+      "HEATING ELEMENT,6KW,STAINLESS STEEL COIL"
+    ]
+  },
+  {
+    "material_group": "LMV",
+    "group_name": "LMV",
+    "count": 5,
+    "sample_descriptions": [
+      "Ambulance",
+      "MAHINDRA BOLERO PICK UP",
+      "CAMPER",
+      "FORCE-AMBULANCE",
+      "TYRE AND TUBE WITH FLAP-REAR-3.0X18"
+    ]
+  },
+  {
+    "material_group": "MAT0436",
+    "group_name": "MAT0436",
+    "count": 5,
+    "sample_descriptions": [
+      "VAPOUR ABSORPTION MACHINE WITHOUT VFD",
+      "Vapour Absorption Machine (VAM)",
+      "VAM for Substation 18 & 19",
+      "Vapour Absorption Machine (VAM)",
+      "VAM for Substation 17, 20 & 21"
+    ]
+  },
+  {
+    "material_group": "MAT0372",
+    "group_name": "MAT0372",
+    "count": 5,
+    "sample_descriptions": [
+      "Cooling Tower (CT) Package",
+      "136-K-2115 RN Compressor",
+      "COOLING TOWER-MN-1512.5-12-FR:54200M3/HR",
+      "COOLING TOWER PUMP SHED SRUCTURE",
+      "COOLING TOWER-MN-F41820M-18V-15"
+    ]
+  },
+  {
+    "material_group": "MAT0368",
+    "group_name": "MAT0368",
+    "count": 5,
+    "sample_descriptions": [
+      "1807-C-111 Catalyst for Dryer & Treater",
+      "1807-C-112A/BCatalyst forDryer & Treater",
+      "1807-C-113 Catalyst for Dryer & Treater",
+      "1807-C-150 Catalyst for Dryer & Treater",
+      "1807-C-160A/BCatalyst for Dryer &Treater"
+    ]
+  },
+  {
+    "material_group": "MAT0377",
+    "group_name": "MAT0377",
+    "count": 5,
+    "sample_descriptions": [
+      "511-10A-LM-1001 CFBC Boiler",
+      "511-10A-LM-2001 CFBC Boiler",
+      "511-10A-LM-3001 CFBC Boiler",
+      "511-10A-LM-4001 CFBC Boiler",
+      "BAG PELLETIZE ADDTIVE DISCHRGE-137LZ2204"
+    ]
+  },
+  {
+    "material_group": "MAT0360",
+    "group_name": "MAT0360",
+    "count": 5,
+    "sample_descriptions": [
+      "PWTP-DCUPS-01 Boost battery charger",
+      "M 12 PLAIN WASHER",
+      "AUTOMATIC CVCC BATTERY CHARGER-230V",
+      "HDE22, BATTERY B22-55, CHARGER",
+      "BATTERY CHARGER TRANSFORMER-110V,20A/30A"
+    ]
+  },
+  {
+    "material_group": "MAT0393",
+    "group_name": "MAT0393",
+    "count": 5,
+    "sample_descriptions": [
+      "PWTP-GD-1001-12 IR Gas Detector",
+      "PWTP-HD-1001-02 Point Type Gas Detector",
+      "RAW TAMARIND",
+      "GAS DETECTOR-LEL-0-100%-SPXCDALMRX",
+      "PORTABE TRI GAS ANALYZER-380K"
+    ]
+  },
+  {
+    "material_group": "MAT0184",
+    "group_name": "MAT0184",
+    "count": 5,
+    "sample_descriptions": [
+      "CS PIPE 10IN SCH XS A106 GR.B NACE+HIC",
+      "CS PIPE 8IN SCH XS A106 GR.B NACE+HIC",
+      "THERMOCOUPLE HEATER - K TYPE,110L1X3M LG",
+      "THERMOCOUPLE HEATER - K TYPE,170L1X2M LG",
+      "P4841P-6R-A57WKP255 INSERT"
+    ]
+  },
+  {
+    "material_group": "MAT0235",
+    "group_name": "MAT0235",
+    "count": 5,
+    "sample_descriptions": [
+      "FIREWALL, 40F ROUTER",
+      "16 CHANNEL ANALOG INPUT MODULE - SAI143",
+      "16 CHANNEL ANALOG INPUT MODULE AAI143",
+      "16 CHANNEL DIGITAL OUTPUT MODULE -SDV541",
+      "SKYLINE E90 NB-IOT/GPRS MODEM"
+    ]
+  },
+  {
+    "material_group": "MAT0265",
+    "group_name": "MAT0265",
+    "count": 5,
+    "sample_descriptions": [
+      "PANEL FOR BOTTOM ASH SILO UNLOADING",
+      "ROTARY VANE FEEDER WITH DRIVE 200TPH",
+      "ASH CONDITIONER WITH DRIVE 200 TPH",
+      "POP UP O-RING LARGE 3 IN",
+      "PU SHEET 4000X200X15 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0193",
+    "group_name": "MAT0193",
+    "count": 5,
+    "sample_descriptions": [
+      "ELECTROMAGNETIC FLOW METER 25MM WITH RMD",
+      "ELECTROMAGNETIC FLOW METER 40MM WITH RMD",
+      "ELECTROMAGNETIC FLOW METER 50MM WITH RMD",
+      "ELECTROMAGNETIC FLOW METER 80MM WITH RMD",
+      "FLOW METER,GAS 8 IN,8.50 SCMH 4 PATH"
+    ]
+  },
+  {
+    "material_group": "HMV",
+    "group_name": "HMV",
+    "count": 5,
+    "sample_descriptions": [
+      "CNG LCV-EICHER PRO 2114XPL 22FT CBC BS6",
+      "WATER JACKET 24\" X 11 FT",
+      "WATER JACKET 20\" X 8 FT",
+      "LNG DISPENSING SYSTEM WITH VJ LINE",
+      "LNG DISPENSER WITH FLOW RATE-150LPM"
+    ]
+  },
+  {
+    "material_group": "MAT0058",
+    "group_name": "MAT0058",
+    "count": 4,
+    "sample_descriptions": [
+      "LDPE PIPE 6 IN",
+      "LDPE PIPE 4 IN",
+      "PLUMBER BLOCK,P212",
+      "WATER CRASH BARRIER,PVC,1000LX800HX500W"
+    ]
+  },
+  {
+    "material_group": "MAT0361",
+    "group_name": "MAT0361",
+    "count": 4,
+    "sample_descriptions": [
+      "VRLA Battery Set",
+      "M 16 HSFG WASHER",
+      "RECHARGABLE BATTERYPACK-10/RX-BATPACK-V2",
+      "BATTERY SOUTH BTNFL408W,7.4V,3400MAH"
+    ]
+  },
+  {
+    "material_group": "MAT0433",
+    "group_name": "MAT0433",
+    "count": 4,
+    "sample_descriptions": [
+      "TEST TORCH (F&G Devices)",
+      "UV TORCH 18W",
+      "ARGON TORCH-250AMP",
+      "ARGON TORCH-300AMP"
+    ]
+  },
+  {
+    "material_group": "MAT0118",
+    "group_name": "MAT0118",
+    "count": 4,
+    "sample_descriptions": [
+      "BELT TENSIONER 332/3344",
+      "RUBBER RING # 421868-5",
+      "ALTERNATOR F002G90482 12V,90A",
+      "ARMATURE # WRN-000017"
+    ]
+  },
+  {
+    "material_group": "MAT0214",
+    "group_name": "MAT0214",
+    "count": 4,
+    "sample_descriptions": [
+      "OPTICAL (IR) VEHICLE SEPERATOR",
+      "RFID ETC TRANCEIVER",
+      "DI7529036001,SERVERNAS RS1619XS SYNOLOGY",
+      "AREC SERVER"
+    ]
+  },
+  {
+    "material_group": "MAT0212",
+    "group_name": "MAT0212",
+    "count": 4,
+    "sample_descriptions": [
+      "TUBE CLEANING BRUSH 1000X150X20MM",
+      "OVER HEAD ALUMINIUM DOOR CLOSER",
+      "WOOD CUTTING BLADE-9IN",
+      "CIRCULAR SAW BLADE-630DX192ZX44.45B"
+    ]
+  },
+  {
+    "material_group": "SCRAP",
+    "group_name": "SCRAP",
+    "count": 4,
+    "sample_descriptions": [
+      "TYRE WITH TUBE 165D13LT SVR N8 FRONT",
+      "TYRE WITH TUBE 165D13LT SVL N8 REAR",
+      "ELECTRICAL CABLE SCRAP",
+      "MOTOR SCRAP"
+    ]
+  },
+  {
+    "material_group": "MAT0312",
+    "group_name": "MAT0312",
+    "count": 3,
+    "sample_descriptions": [
+      "SINGLE GIRDER HOT CRANE WITH RAIL 10TON",
+      "SINGLE GIRDER HOT CRANE 3TON CAPACITY SP",
+      "SINGLE GIRDER HOT CRANE WITH RAIL 5TON"
+    ]
+  },
+  {
+    "material_group": "MAT0254",
+    "group_name": "MAT0254",
+    "count": 3,
+    "sample_descriptions": [
+      "BLADDER, LP BYPASS ACCUMULATOR",
+      "HOSE 4SP,DN20, 1500MM, 215 BAR, 301SN-16",
+      "INTERNAL GEAR PUMP ASSY., LP BYPASS HPSU"
+    ]
+  },
+  {
+    "material_group": "MAT0382",
+    "group_name": "MAT0382",
+    "count": 3,
+    "sample_descriptions": [
+      "121-J-1001 A/B  Ejectors (IBR)",
+      "121-J-2001 A/B Ejectors (IBR)",
+      "121-J-1101 & 121-J-2101 Ejectors (IBR)"
+    ]
+  },
+  {
+    "material_group": "MAT0439",
+    "group_name": "MAT0439",
+    "count": 3,
+    "sample_descriptions": [
+      "511-10A-P-5001 A/B/C/D/E/F BFW PUMPS",
+      "EOT CRANE For\u00c3\u201a\u00c2\u00a0Deaerator\u00c3\u201a\u00c2\u00a0Building",
+      "511-9B-STG-1001 Steam  Generator"
+    ]
+  },
+  {
+    "material_group": "MAT0366",
+    "group_name": "MAT0366",
+    "count": 3,
+    "sample_descriptions": [
+      "CANOPY MEDIUM (F&G Devices)",
+      "MOTOR CANOPY",
+      "INSTRUMENT CANOPY"
+    ]
+  },
+  {
+    "material_group": "MAT0365",
+    "group_name": "MAT0365",
+    "count": 3,
+    "sample_descriptions": [
+      "METHANE CALIBRATION KIT (F&G Devices)",
+      "H2 CALIBRATION KIT (F&G Devices)",
+      "M 36 HSFG WASHER"
+    ]
+  },
+  {
+    "material_group": "MAT0178",
+    "group_name": "MAT0178",
+    "count": 3,
+    "sample_descriptions": [
+      "LT 2 line Cross Arms",
+      "CS PIPE 8IN SCH STD A106 GR.B NACE+HIC",
+      "TOP CLAMP - 33KV"
+    ]
+  },
+  {
+    "material_group": "MAT0233",
+    "group_name": "MAT0233",
+    "count": 3,
+    "sample_descriptions": [
+      "NVR 128 CHANNEL",
+      "TYCO CCTV STARTIP-EVIP START IP LICENSE",
+      "TYCO FAILOVER LICENSE"
+    ]
+  },
+  {
+    "material_group": "MAT0308",
+    "group_name": "MAT0308",
+    "count": 3,
+    "sample_descriptions": [
+      "COOLING TOWER 54200 M3/HR,CELL:4200M3/HR",
+      "HDPE TARPAULIN 24FT X 40FT 200GSM",
+      "HD POLYETHYLENE PIPE EXTRUSION MHPC7700M"
+    ]
+  },
+  {
+    "material_group": "MAT0224",
+    "group_name": "MAT0224",
+    "count": 3,
+    "sample_descriptions": [
+      "10.2 CM SPEAKER SET COMMERCIAL - BMT0060",
+      "MUSIC SYSTEM WITH FM USB BT - BMT00589",
+      "BOOSTER AMPLIFIRE 120W"
+    ]
+  },
+  {
+    "material_group": "MAT0255",
+    "group_name": "MAT0255",
+    "count": 3,
+    "sample_descriptions": [
+      "125MVAR REACTOR",
+      "125MVAR, 420KV SHUNT REACTORS - BUS",
+      "GEAR BOX ASSEMBLY N1000C FOR TDBFP"
+    ]
+  },
+  {
+    "material_group": "MAT0221",
+    "group_name": "MAT0221",
+    "count": 3,
+    "sample_descriptions": [
+      "ATMOS HOME THEATHER & ACCESSORIES",
+      "GUILFORD OF MAINE FABRIC 100 YARDS",
+      "PROPORTIONAL VALVE ASSY-65LPM"
+    ]
+  },
+  {
+    "material_group": "MAT0031",
+    "group_name": "MAT0031",
+    "count": 3,
+    "sample_descriptions": [
+      "MS KICKER SHUT. PLATE-H-0.30XW-0.711MTR",
+      "MS KICKER SHUTTER PLATE,H-0.60XW-0.60MTR",
+      "MS KICKER SHUTTER PLATE,H-0.40XW-0.40MTR"
+    ]
+  },
+  {
+    "material_group": "BITUMEN",
+    "group_name": "BITUMEN",
+    "count": 3,
+    "sample_descriptions": [
+      "MASTIC ASPHALT",
+      "WBM",
+      "READY MIX ROAD REPAIR PATCHING COMPOUND"
+    ]
+  },
+  {
+    "material_group": "MAT0205",
+    "group_name": "MAT0205",
+    "count": 2,
+    "sample_descriptions": [
+      "VIBRATION MONITORING SYSTEM",
+      "VIBRATION MONITORING SYSTEM-SWARM V2.2C"
+    ]
+  },
+  {
+    "material_group": "MAT0272",
+    "group_name": "MAT0272",
+    "count": 2,
+    "sample_descriptions": [
+      "ACE EXTERIOR EMULSION JUNGLE TRAIL 7565",
+      "POLYMER MODIFIED BITUMEN-PMB 64-10V"
+    ]
+  },
+  {
+    "material_group": "MAT0007",
+    "group_name": "MAT0007",
+    "count": 2,
+    "sample_descriptions": [
+      "Texture Curing Machi",
+      "CUTLERY SET,PORCELAIN"
+    ]
+  },
+  {
+    "material_group": "MAT0384",
+    "group_name": "MAT0384",
+    "count": 2,
+    "sample_descriptions": [
+      "136-LZ-7001/7301 Extruder",
+      "EXTRUDER M/C SCREW-80MM DIA X 2.45MTR"
+    ]
+  },
+  {
+    "material_group": "MAT0407",
+    "group_name": "MAT0407",
+    "count": 2,
+    "sample_descriptions": [
+      "511-9B-STG-4001 Steam Turbine Generator",
+      "511-9B-STG-5001 Steam Turbine Generator"
+    ]
+  },
+  {
+    "material_group": "MAT0362",
+    "group_name": "MAT0362",
+    "count": 2,
+    "sample_descriptions": [
+      "130 KVA Dual Redundant UPS System",
+      "M 20 HSFG WASHER"
+    ]
+  },
+  {
+    "material_group": "MAT0424",
+    "group_name": "MAT0424",
+    "count": 2,
+    "sample_descriptions": [
+      "137-FH-3402 SCREW FEEDER",
+      "137-FH-4402 SCREW FEEDER"
+    ]
+  },
+  {
+    "material_group": "MAT0373",
+    "group_name": "MAT0373",
+    "count": 2,
+    "sample_descriptions": [
+      "PWTP-CPI-01A/B/C CPI UNIT",
+      "PWTP-CPI-02 CPI - 2"
+    ]
+  },
+  {
+    "material_group": "MAT0359",
+    "group_name": "MAT0359",
+    "count": 2,
+    "sample_descriptions": [
+      "Battery Cell Booster",
+      "M 36 HSFG NUT"
+    ]
+  },
+  {
+    "material_group": "MAT0396",
+    "group_name": "MAT0396",
+    "count": 2,
+    "sample_descriptions": [
+      "PWTP-HE-1001-10 ADD. HEAT DETECTOR",
+      "HEAT EXCHANGER-0709000"
+    ]
+  },
+  {
+    "material_group": "MAT0427",
+    "group_name": "MAT0427",
+    "count": 2,
+    "sample_descriptions": [
+      "PWTP-SD-1001-22 ADD. SMOKE DETECTOR",
+      "PWTP-ASD-1001-08Aspirator Smoke Detector"
+    ]
+  },
+  {
+    "material_group": "MAT0405",
+    "group_name": "MAT0405",
+    "count": 2,
+    "sample_descriptions": [
+      "PWTP-MCP-1001-08 MANUAL CALL POINT",
+      "PWTP-MCP-1009-012 ADD. MANUAL CALL POINT"
+    ]
+  },
+  {
+    "material_group": "MAT0391",
+    "group_name": "MAT0391",
+    "count": 2,
+    "sample_descriptions": [
+      "PWTP-XA-1001A/B FLASHING BEACON",
+      "PWTP-XA-1002A/B FLASHING BEACON"
+    ]
+  },
+  {
+    "material_group": "MAT0352",
+    "group_name": "MAT0352",
+    "count": 2,
+    "sample_descriptions": [
+      "MIXER PEDAL - 1467370",
+      "M 36 X 110 MM LONG HSFG  HALF THREAD\nBOL"
+    ]
+  },
+  {
+    "material_group": "MAT0228",
+    "group_name": "MAT0228",
+    "count": 2,
+    "sample_descriptions": [
+      "SS CHANNEL 250X80X4380 MM",
+      "JET MIXER REFORMAT STORAGE TANK - J200"
+    ]
+  },
+  {
+    "material_group": "MAT0244",
+    "group_name": "MAT0244",
+    "count": 2,
+    "sample_descriptions": [
+      "FLAT RETURN IDLERFOR BELT FEEDR CONVY.",
+      "TEE,AF,CI,150 X 150 X 250 MM"
+    ]
+  },
+  {
+    "material_group": "MAT0314",
+    "group_name": "MAT0314",
+    "count": 2,
+    "sample_descriptions": [
+      "DISPOSAL,OF HAZARDOUS WASTE",
+      "DISPOSAL,OF NON-HAZARDOUS WASTE"
+    ]
+  },
+  {
+    "material_group": "MAT0219",
+    "group_name": "MAT0219",
+    "count": 2,
+    "sample_descriptions": [
+      "DOME CAMERA 4MP",
+      "PROJECTOR CEILING MOUNT KIT"
+    ]
+  },
+  {
+    "material_group": "MAT0429",
+    "group_name": "MAT0429",
+    "count": 2,
+    "sample_descriptions": [
+      "PLATE HEAT EXCHANGER START GASKET",
+      "MS TD TRAP MODULE-15MM"
+    ]
+  },
+  {
+    "material_group": "MAT0455",
+    "group_name": "MAT0455",
+    "count": 2,
+    "sample_descriptions": [
+      "DI7525026004,AXIAL RAD.BRG.EQ 575 TO 375",
+      "SIMATIC ET200MP.PROFINET IO IM 155-5 P"
+    ]
+  },
+  {
+    "material_group": "JEWELLERY",
+    "group_name": "JEWELLERY",
+    "count": 2,
+    "sample_descriptions": [
+      "SILVER KANTABHARANAM",
+      "SILVER BINDE"
+    ]
+  },
+  {
+    "material_group": "MAT0394",
+    "group_name": "MAT0394",
+    "count": 1,
+    "sample_descriptions": [
+      "1806-EE-001 RGS HEATER"
+    ]
+  },
+  {
+    "material_group": "MAT0440",
+    "group_name": "MAT0440",
+    "count": 1,
+    "sample_descriptions": [
+      "1806-E-007 A/B/C/D WIELAND TUBES"
+    ]
+  },
+  {
+    "material_group": "MAT0416",
+    "group_name": "MAT0416",
+    "count": 1,
+    "sample_descriptions": [
+      "136-TH-7133/7433 Pellet Mass Flow Meters"
+    ]
+  },
+  {
+    "material_group": "MAT0385",
+    "group_name": "MAT0385",
+    "count": 1,
+    "sample_descriptions": [
+      "1807-PA-660 Extruder Vacuum Unit"
+    ]
+  },
+  {
+    "material_group": "MAT0428",
+    "group_name": "MAT0428",
+    "count": 1,
+    "sample_descriptions": [
+      "138-LZ-006 A/B/C/D Spargers"
+    ]
+  },
+  {
+    "material_group": "MAT0401",
+    "group_name": "MAT0401",
+    "count": 1,
+    "sample_descriptions": [
+      "PWTP-IGF-01A/B/C Indused gas Floation"
+    ]
+  },
+  {
+    "material_group": "MAT0409",
+    "group_name": "MAT0409",
+    "count": 1,
+    "sample_descriptions": [
+      "PWTP-MSP-01 Multi Screw Press"
+    ]
+  },
+  {
+    "material_group": "MAT0389",
+    "group_name": "MAT0389",
+    "count": 1,
+    "sample_descriptions": [
+      "PWTP-FD-1001-009 Flame Detector"
+    ]
+  },
+  {
+    "material_group": "MAT0399",
+    "group_name": "MAT0399",
+    "count": 1,
+    "sample_descriptions": [
+      "PWTP-XL-1001-02 HOOTER/SOUNDER"
+    ]
+  },
+  {
+    "material_group": "MAT0400",
+    "group_name": "MAT0400",
+    "count": 1,
+    "sample_descriptions": [
+      "PWTP-XAL-1002-005 Hooters/Flashing Light"
+    ]
+  },
+  {
+    "material_group": "MAT0175",
+    "group_name": "MAT0175",
+    "count": 1,
+    "sample_descriptions": [
+      "CS PIPE 10IN SCH STD A106 GR.B NACE+HIC"
+    ]
+  },
+  {
+    "material_group": "MAT0179",
+    "group_name": "MAT0179",
+    "count": 1,
+    "sample_descriptions": [
+      "CS PIPE 8IN SCH XS A106GR IBRCERTIFICATE"
+    ]
+  },
+  {
+    "material_group": "MAT0307",
+    "group_name": "MAT0307",
+    "count": 1,
+    "sample_descriptions": [
+      "WRAPPING BAND-CZH-200MM X 20 MTRS"
+    ]
+  },
+  {
+    "material_group": "MAT0126",
+    "group_name": "MAT0126",
+    "count": 1,
+    "sample_descriptions": [
+      "E - HOUSE CONTAINER 5.3MX5.45MX4M"
+    ]
+  },
+  {
+    "material_group": "MAT0270",
+    "group_name": "MAT0270",
+    "count": 1,
+    "sample_descriptions": [
+      "OIL LEVEL INDICATOR -YP-65180155"
+    ]
+  },
+  {
+    "material_group": "MAT0245",
+    "group_name": "MAT0245",
+    "count": 1,
+    "sample_descriptions": [
+      "PNEUMATIC POWER CYLINDER,PCLT14 X18.5IN"
+    ]
+  },
+  {
+    "material_group": "MAT0209",
+    "group_name": "MAT0209",
+    "count": 1,
+    "sample_descriptions": [
+      "ROTOR - 51020162"
+    ]
+  },
+  {
+    "material_group": "MAT0225",
+    "group_name": "MAT0225",
+    "count": 1,
+    "sample_descriptions": [
+      "POWER DISTRIBUTION PCB2-041802"
+    ]
+  },
+  {
+    "material_group": "SER030",
+    "group_name": "SER030",
+    "count": 1,
+    "sample_descriptions": [
+      "Packing and Forwarding"
+    ]
+  },
+  {
+    "material_group": "MAT0261",
+    "group_name": "MAT0261",
+    "count": 1,
+    "sample_descriptions": [
+      "DIVERTER FIXED CONTACT-MSPR00000004"
+    ]
+  },
+  {
+    "material_group": "MAT0223",
+    "group_name": "MAT0223",
+    "count": 1,
+    "sample_descriptions": [
+      "10 CH NVR WITH 2 SATA"
+    ]
+  },
+  {
+    "material_group": "SER009",
+    "group_name": "SER009",
+    "count": 1,
+    "sample_descriptions": [
+      "Royalty Charges"
+    ]
+  },
+  {
+    "material_group": "CNG-BIO",
+    "group_name": "CNG-Bio Gas for SD",
+    "count": 1,
+    "sample_descriptions": [
+      "Compressed Bio Gas"
+    ]
+  },
+  {
+    "material_group": "SER048",
+    "group_name": "SER048",
+    "count": 1,
+    "sample_descriptions": [
+      "SUPPLY CHARGES"
+    ]
+  },
+  {
+    "material_group": "SER031",
+    "group_name": "SER031",
+    "count": 1,
+    "sample_descriptions": [
+      "INSTALLATION CHARGES"
+    ]
+  },
+  {
+    "material_group": "PNG-IND",
+    "group_name": "PNG Industrial",
+    "count": 1,
+    "sample_descriptions": [
+      "DCU RENTAL CHARGES"
+    ]
+  }
+]

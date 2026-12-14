@@ -1,0 +1,14 @@
+/* Light Fiori Horizon blue/white accents for the PoC */
+.attrCard {
+  min-width: 14rem;
+  max-width: 18rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--sapGroup_ContentBorderColor, #d9dde0);
+  border-radius: 0.5rem;
+  background: var(--sapTile_Background, #ffffff);
+  box-shadow: 0 0 0 1px rgba(0, 112, 242, 0.04);
+}
+
+.sapUiBody {
+  background: var(--sapBackgroundColor, #f5f6f7);
+}

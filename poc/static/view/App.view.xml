@@ -1,0 +1,169 @@
+<mvc:View
+  controllerName="mygo.materialreco.controller.App"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:f="sap.f"
+  xmlns:core="sap.ui.core"
+  xmlns:form="sap.ui.layout.form"
+  displayBlock="true"
+  height="100%">
+
+  <f:ShellBar
+    title="Material Attribute Recommendation"
+    secondTitle="Mygo BTP PoC"
+    showNotifications="false"
+    homeIcon="sap-icon://sap-logo-shape">
+    <f:additionalContent>
+      <HBox alignItems="Center" class="sapUiTinyMarginEnd">
+        <ObjectStatus
+          class="sapUiTinyMarginEnd"
+          text="{= ${app>/rptEnabled} ? 'RPT enabled' : 'Heuristic mode' }"
+          state="{= ${app>/rptEnabled} ? 'Success' : 'Indication05' }" />
+        <Text text="Min confidence: {app>/minConfidence}" class="sapUiTinyMarginBegin" />
+      </HBox>
+    </f:additionalContent>
+  </f:ShellBar>
+
+  <App id="appControl" class="sapUiSizeCompact">
+    <Page showHeader="false" enableScrolling="true" class="sapUiContentPadding">
+      <content>
+        <VBox class="sapUiSmallMargin">
+
+          <VBox class="sapUiSmallMarginBottom">
+            <Title text="Recommend material attributes" level="H2" />
+            <Text
+              text="Enter a free-text description. Recommendations for Material Type, Material Group, and Base Unit of Measure are derived from Material Master (RPT-1.6 when configured)."
+              class="sapUiTinyMarginTop" />
+          </VBox>
+
+          <Panel headerText="Input" expandable="false" class="sapUiResponsiveMargin" width="auto">
+            <content>
+              <form:SimpleForm editable="true" layout="ColumnLayout" columnsM="1" columnsL="1" columnsXL="1">
+                <Label text="Material description" />
+                <TextArea
+                  id="queryArea"
+                  rows="4"
+                  width="100%"
+                  placeholder="e.g. TMT BARS 12MM"
+                  value="{app>/query}"
+                  growing="true"
+                  growingMaxLines="8" />
+              </form:SimpleForm>
+
+              <HBox alignItems="Center" wrap="Wrap" class="sapUiSmallMarginTop">
+                <Button
+                  text="Get Recommendations"
+                  type="Emphasized"
+                  icon="sap-icon://inspect"
+                  press=".onRecommend"
+                  class="sapUiTinyMarginEnd" />
+                <Button
+                  text="Clear"
+                  type="Default"
+                  press=".onClear"
+                  class="sapUiTinyMarginEnd" />
+                <CheckBox
+                  text="Use RPT-1.6 when available"
+                  selected="{app>/useRpt}"
+                  class="sapUiTinyMarginBegin" />
+              </HBox>
+
+              <HBox wrap="Wrap" class="sapUiSmallMarginTop" items="{path: 'app>/sampleQueries'}">
+                <Button
+                  text="{app>text}"
+                  type="Transparent"
+                  press=".onSamplePress"
+                  class="sapUiTinyMarginEnd sapUiTinyMarginBottom" />
+              </HBox>
+            </content>
+          </Panel>
+
+          <MessageStrip
+            text="{app>/note}"
+            type="Warning"
+            showIcon="true"
+            class="sapUiSmallMarginBottom"
+            visible="{= !!${app>/note} }" />
+
+          <Panel
+            headerText="Recommended attributes"
+            expandable="false"
+            class="sapUiResponsiveMargin"
+            width="auto"
+            visible="{app>/hasResults}">
+            <headerToolbar>
+              <OverflowToolbar>
+                <Title text="Recommended attributes" level="H2" />
+                <ToolbarSpacer />
+                <ObjectStatus text="Engine: {app>/engine}" state="Information" />
+              </OverflowToolbar>
+            </headerToolbar>
+            <content>
+              <HBox wrap="Wrap" items="{app>/attributes}" class="sapUiTinyMargin">
+                <VBox class="sapUiSmallMarginEnd sapUiSmallMarginBottom attrCard">
+                  <Label text="{app>label}" design="Bold" />
+                  <Title text="{app>value}" level="H3" />
+                  <Text text="{app>group_name}" visible="{= !!${app>group_name} }" class="sapUiTinyMarginTop" />
+                  <ObjectStatus
+                    class="sapUiTinyMarginTop"
+                    text="{= ${app>valid} ? 'Valid' : 'Below threshold' } · {= Math.round((${app>confidence} || 0) * 100) + '%' }"
+                    state="{= ${app>valid} ? 'Success' : 'Warning' }" />
+                </VBox>
+              </HBox>
+            </content>
+          </Panel>
+
+          <Panel
+            headerText="Matching materials from inventory"
+            expandable="false"
+            class="sapUiResponsiveMargin"
+            width="auto"
+            visible="{app>/hasResults}">
+            <headerToolbar>
+              <OverflowToolbar>
+                <Title text="Matching materials from inventory" level="H2" />
+                <ToolbarSpacer />
+                <Button
+                  text="Push selected to MDG (stub)"
+                  type="Transparent"
+                  icon="sap-icon://journey-change"
+                  press=".onPushMdg" />
+              </OverflowToolbar>
+            </headerToolbar>
+            <content>
+              <Table
+                id="materialsTable"
+                items="{app>/materials}"
+                mode="MultiSelect"
+                growing="true"
+                growingThreshold="20"
+                noDataText="No valid inventory rows to display."
+                busy="{app>/busy}"
+                busyIndicatorDelay="0">
+                <columns>
+                  <Column width="8rem"><Text text="Material" /></Column>
+                  <Column><Text text="Description" /></Column>
+                  <Column width="7rem"><Text text="Material Type" /></Column>
+                  <Column width="8rem"><Text text="Material Group" /></Column>
+                  <Column width="5rem"><Text text="Base UoM" /></Column>
+                </columns>
+                <items>
+                  <ColumnListItem>
+                    <cells>
+                      <Text text="{app>material}" />
+                      <Text text="{app>description}" />
+                      <Text text="{app>material_type}" />
+                      <Text text="{app>material_group}" />
+                      <Text text="{app>uom}" />
+                    </cells>
+                  </ColumnListItem>
+                </items>
+              </Table>
+            </content>
+          </Panel>
+
+        </VBox>
+      </content>
+    </Page>
+  </App>
+</mvc:View>
