@@ -48,6 +48,7 @@ def health():
     return {
         "ok": True,
         "rpt_enabled": rpt.enabled,
+        "rpt_mode": rpt.mode,
         "rpt_url": rpt.url,
         "min_confidence": float(os.getenv("MIN_CONFIDENCE", "0.35")),
     }
