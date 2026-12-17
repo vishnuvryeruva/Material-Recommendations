@@ -15,12 +15,26 @@ _TOKEN_CACHE: dict[str, Any] = {"token": None, "exp": 0.0}
 
 
 def load_aicore_creds() -> dict[str, Any] | None:
-    if not CREDS_PATH.exists():
+    """Local creds.json, or Cloud Foundry env vars if the file is not deployed."""
+    if CREDS_PATH.exists():
+        data = json.loads(CREDS_PATH.read_text(encoding="utf-8"))
+        if data.get("clientid") and data.get("clientsecret"):
+            return data
+
+    client_id = os.getenv("AICORE_CLIENT_ID", "").strip()
+    client_secret = os.getenv("AICORE_CLIENT_SECRET", "").strip()
+    auth_url = os.getenv("AICORE_AUTH_URL", "").strip()
+    api_url = os.getenv("AICORE_BASE_URL", "").strip()
+    if not (client_id and client_secret and auth_url and api_url):
         return None
-    data = json.loads(CREDS_PATH.read_text(encoding="utf-8"))
-    if not data.get("clientid") or not data.get("clientsecret"):
-        return None
-    return data
+    return {
+        "clientid": client_id,
+        "clientsecret": client_secret,
+        "url": auth_url,
+        "serviceurls": {"AI_API_URL": api_url},
+        "resourceGroup": os.getenv("AICORE_RESOURCE_GROUP", "default").strip() or "default",
+        "deploymentId": os.getenv("AICORE_DEPLOYMENT_ID", "").strip(),
+    }
 
 
 class RPTClient:
